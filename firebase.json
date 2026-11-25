@@ -1,0 +1,36 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "scripts/**",
+      "content/**",
+      "sources/**",
+      "README.md",
+      "LICENSE",
+      "EDITING.md",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/assets/**",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/2021",
+        "destination": "/2017/",
+        "type": 301
+      },
+      {
+        "source": "/2021/:rest*",
+        "destination": "/2017/:rest*",
+        "type": 301
+      }
+    ]
+  }
+}
