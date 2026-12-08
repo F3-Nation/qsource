@@ -16,7 +16,9 @@ import shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 SITE_NAME = "QSource"
-BASE_URL = "https://f3qsource.com"
+# Canonical URL for pages, sitemap and robots.txt. Switch to
+# https://f3qsource.com when that domain goes live (see README, "Custom domains").
+BASE_URL = "https://qsource.f3nation.com"
 
 EDITIONS = [
     dict(id="2017", file="2017-handbook.json",
