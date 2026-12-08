@@ -15,7 +15,7 @@ install anything. After every change, GitHub rebuilds the site for you.
 3. After a minute or two a comment appears on the pull request with a
    **preview link**. Open it and check your change.
 4. If it looks right, click **Merge pull request**. The live site
-   (https://f3qsource.com) updates in about two minutes.
+   (https://qsource.f3nation.com) updates in about two minutes.
 
 If anything looks wrong, close the pull request without merging. The live
 site is not affected.

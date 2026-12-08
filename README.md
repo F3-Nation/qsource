@@ -1,8 +1,9 @@
 # QSource
 
 Static site for QSource, the F3 leadership manual, published at
-**https://f3qsource.com** (Firebase Hosting site `f3-qsource.web.app`, project
-`f3-qsource`). It presents each version of the text unedited and clearly
+**https://qsource.f3nation.com** (Firebase Hosting site `f3-qsource.web.app`,
+project `f3-qsource`). It will move to **https://f3qsource.com** later; see
+[Custom domains](#custom-domains). It presents each version of the text unedited and clearly
 labelled, so readers can compare versions. Plain HTML/CSS, full-text search by
 [Pagefind](https://pagefind.app/), deployed with Firebase Hosting.
 
@@ -87,8 +88,28 @@ User**, which the Firebase CLI's `init hosting:github` sets up for you).
    the Firebase CLI, run `firebase init hosting:github` in this repo and point
    it at `F3-Nation/qsource`. Rename the secret it creates to
    `FIREBASE_SERVICE_ACCOUNT_F3_QSOURCE`, or change the workflows to match.
-3. Custom domain: in Firebase console → Hosting → *Add custom domain* →
-   `f3qsource.com`. Add the DNS records it gives you in Cloudflare with the
-   proxy **off** (grey cloud, "DNS only") until Firebase shows the domain as
-   connected and the certificate is issued. Add `www.f3qsource.com` as a
-   redirect to `f3qsource.com` the same way.
+3. Custom domain: see below.
+
+## Custom domains
+
+Domains are managed in Firebase console → Hosting → `f3-qsource` site. DNS is
+in Cloudflare, with every Firebase record set to **DNS only** (grey cloud):
+Firebase cannot issue its certificate through Cloudflare's proxy.
+
+**Now:** `qsource.f3nation.com` serves the site, and `BASE_URL` in
+`scripts/build.py` points to it.
+
+**Later, moving to `f3qsource.com`:**
+
+1. In Firebase, *Add custom domain* → `f3qsource.com`. Add its DNS records in
+   the f3qsource.com Cloudflare zone (grey cloud) and wait until Firebase shows
+   it as connected with a certificate. Add `www.f3qsource.com` as a redirect to
+   `f3qsource.com`.
+2. In Firebase, edit `qsource.f3nation.com` and set it to redirect to
+   `f3qsource.com`. Firebase sends a 301 and keeps the path. Leave its DNS
+   records in place: Firebase still has to answer on that name to redirect.
+3. Change `BASE_URL` in `scripts/build.py` to `https://f3qsource.com`, update
+   the URLs in this README and `EDITING.md`, and merge to `main`.
+4. In Google Search Console, verify both domains and use *Change of Address*
+   from `qsource.f3nation.com` to `f3qsource.com`.
+5. Keep the `qsource.f3nation.com` redirect permanently so old links work.
