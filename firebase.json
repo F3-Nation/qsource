@@ -10,6 +10,7 @@
       "README.md",
       "LICENSE",
       "EDITING.md",
+      "CLAUDE.md",
       "**/.*",
       "**/node_modules/**"
     ],
