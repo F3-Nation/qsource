@@ -1,0 +1,15 @@
+{
+  "name": "qsource-archive",
+  "version": "1.0.0",
+  "description": "Archive the QSource pages from f3nation.com",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scrape": "node scrape.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

@@ -6,6 +6,7 @@
       "scripts/**",
       "content/**",
       "sources/**",
+      "tools/**",
       "README.md",
       "LICENSE",
       "EDITING.md",
