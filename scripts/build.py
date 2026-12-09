@@ -337,7 +337,12 @@ def home_page(intro, by_section, posters, section_pages, versions_html=""):
         groups.append(f'<section class="home-group"><h2><a href="{link}">{esc(sec["name"])}</a>'
                       f'{f" <span>{esc(lead["subtitle"])}</span>" if lead and lead["subtitle"] else ""}</h2>'
                       f'{tiles(pages, posters)}</section>')
-    body = f"""<header class="hero"><div class="wrap hero-grid">
+    body = f"""<header class="hero hero-video">
+<video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-poster.jpg" aria-hidden="true">
+<source src="/assets/video/hero.webm" type="video/webm">
+<source src="/assets/video/hero.mp4" type="video/mp4">
+</video>
+<div class="wrap hero-grid">
 <img class="hero-logo" src="/assets/img/f3-logo-white.svg" width="160" height="160" alt="F3 Nation logo">
 <div>
 <p class="eyebrow">F3 Nation</p>

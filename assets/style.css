@@ -263,3 +263,14 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
 .qp-head .other-versions { margin-top: 12px; }
 .versions-home .lede { max-width: 720px; }
 .versions-home .more { font: 15px Inter, system-ui, sans-serif; margin-top: 16px; }
+
+/* home page video banner */
+.hero-video { position: relative; overflow: hidden; min-height: min(72vh, 640px); display: flex; align-items: center;
+  background: #000 url(/assets/video/hero-poster.jpg) center / cover no-repeat; }
+.hero-video .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-video::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.45) 55%, rgba(0,0,0,.25) 100%); }
+.hero-video .hero-grid { position: relative; z-index: 1; width: 100%; }
+.hero-video h1, .hero-video .sub { text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+@media (max-width: 600px) { .hero-video { min-height: 420px; } }
+@media (prefers-reduced-motion: reduce) { .hero-video .hero-bg { display: none; } }
