@@ -287,3 +287,8 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
 .site-footer a.f3-back { color: #fff; margin-left: auto; flex-shrink: 0; }
 @media (max-width: 600px) { .site-footer .wrap { flex-wrap: wrap; } .site-footer a.f3-back { margin-left: 0; } }
 .about-more { font: 15px Inter, system-ui, sans-serif; margin: 32px 0 48px; }
+
+/* Pagefind leaves the search box's text colour to the browser (black), which
+   vanished on the dark background in dark mode. */
+.search-page #search input { color: var(--ink); background-color: var(--paper); }
+.search-page #search input::placeholder { color: var(--muted); opacity: 1; }
