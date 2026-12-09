@@ -5,7 +5,7 @@
 
 One page per QSource page, at the same address it had on f3nation.com
 (/queen/, /get-right/ ...), plus the home page, a Foundations page and
-search. The text comes from the Markdown files untouched: see EDITING.md.
+search. The text comes from the Markdown files as written: see EDITING.md.
 
 The earlier 2017 Handbook and 2018 Manual are published too, at /2017/...
 and /2018/..., from content/*.json via scripts/build_2017_2018.py; the home
@@ -244,7 +244,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
-    <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The text is reproduced as published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
+    <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The current version is based on the text published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
   </div>
 </footer>
 </body>
@@ -442,7 +442,7 @@ def earlier_versions(eds):
 def versions_section(eds):
     cards = [f'<a class="ed-card" href="/"><span class="tag">Current</span>'
              f'<b>QSource: The F3 Manual of Virtuous Leadership</b>'
-             f'<span>The current version, as published on f3nation.com, with all five parts: Foundations, Get Right, Live Right, Lead Right and Leave Right.</span>'
+             f'<span>The current version, based on f3nation.com and open to future edits, with all five parts: Foundations, Get Right, Live Right, Lead Right and Leave Right.</span>'
              f'<span class="count">You are here</span></a>']
     for e in sorted(eds, key=lambda e: e["id"], reverse=True):
         cards.append(f'<a class="ed-card" href="/{e["id"]}/"><span class="tag">{esc(e["short"])}</span>'
@@ -466,7 +466,7 @@ def versions_page(eds, count):
 <h2>How the versions differ</h2>
 <p>The <b>2017 Handbook</b> came first (the PDF was saved in January 2017). It opens with a StartEx introduction (QSource, Groups, Leadership Development Process, Four Quadrants), begins Quadrant 1 with a QPoint on the Q himself, and covers all four quadrants, including <i>Group Leadership</i> and <i>Legacy</i>. Each QPoint has a Statement, Scripture, Socratic questions, a Synthesis and a Spur.</p>
 <p>The <b>2018 Manual</b> (May 2018) reworks the opening into a five-part Foundation (Disruption, Language, Group, LDP, Preparedness), renames the first two quadrants <i>Get Right</i> and <i>Live Right</i>, and covers those two quadrants only. It adds red highlighting for new terms and an appendix lexicon.</p>
-<p>The <b>current version</b> grew out of the 2018 Manual. It is the text that was published on f3nation.com, covering all four quadrants (Get Right, Live Right, Lead Right and Leave Right) with Socratics, Spurs and podcasts for each QPoint.</p>
+<p>The <b>current version</b> grew out of the 2018 Manual. It began as the text published on f3nation.com and is kept up to date with approved edits. It covers all four quadrants (Get Right, Live Right, Lead Right and Leave Right) with Socratics, Spurs and podcasts for each QPoint.</p>
 <p>The 2017 and 2018 texts are reproduced exactly as written, mistakes included. Where the same QPoint appears in more than one version, its pages link to each other.</p>
 </div>"""
     return "/versions/", page("About these versions — QSource", body, "Which versions of QSource are on this site and how they differ.", "/versions/",

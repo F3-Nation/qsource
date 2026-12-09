@@ -3,9 +3,10 @@
 You can do everything below in a web browser on github.com. You don't need to
 install anything. After every change, GitHub rebuilds the site for you.
 
-> **Before changing any QSource text:** the site reproduces QSource exactly as it
-> was published, including its typos. Only change wording if it was copied
-> wrong, not to improve it.
+> **Before changing any QSource text:** only the current version
+> (`content/qsource/`) can be edited, and wording changes there should be
+> approved ones. The 2017 Handbook and 2018 Manual (`content/*.json`) are kept
+> exactly as written, typos included: don't change them.
 
 ## How a change goes live
 

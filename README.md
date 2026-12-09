@@ -13,11 +13,14 @@ Based on the original site by SoleKIDsRunning
 
 **Want to fix a typo or change a picture?** See [EDITING.md](EDITING.md).
 
-## The text must not be edited
+## Which text can be edited
 
-The original wording is the point of this site. Misspellings, typos and slips
-are kept deliberately: they are part of the author's voice. Do not correct,
-normalise or "clean up" the text in `content/`.
+- **The current version** (`content/qsource/`) is a living text. It can be
+  edited, for example to make approved corrections from the editors.
+- **The earlier versions** never change. The 2017 Handbook and 2018 Manual
+  (`content/*.json`) and the f3nation.com archive (`archive/`) are kept
+  exactly as written: misspellings, typos and slips included, as part of the
+  author's voice. Do not correct, normalise or "clean up" them.
 
 ## Pages
 
