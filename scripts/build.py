@@ -202,6 +202,12 @@ def image_id(src):
 
 # ---------------------------------------------------------------- page shell
 
+# Changes whenever style.css changes, so browsers never pair new pages with an
+# old cached stylesheet (/assets is cached for an hour, see firebase.json).
+import hashlib
+CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
+
+
 def page(title, body, desc, path, crumbs="", head_extra=""):
     url = BASE_URL + path
     nav = "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
@@ -225,7 +231,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
 {head_extra}</head>
 <body>
 <header class="site-header">
