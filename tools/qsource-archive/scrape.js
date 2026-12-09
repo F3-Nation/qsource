@@ -73,6 +73,18 @@ const findRef = (...texts) => {
   return null;
 };
 
+// Every page in the QSource menu as of Dec 2026 (taken from saved copies of
+// /queen and /lizard-building). The crawl starts from these, so it does not
+// depend on finding the menu; pages it finds in the menu are added too.
+const KNOWN_PAGES = [
+  'q-source', 'q-source-index',
+  'disruption', 'language', 'group', 'ldp', 'preparedness',
+  'get-right', 'drp', 'king', 'queen', 'jester', 'm', 'shorties', 'shield-lock', 'whetstone', 'mammon', 'prayer', 'study', 'meeting',
+  'live-right', 'impact', 'influence', 'missionality', 'pht', 'accountability', 'correction', 'targeting',
+  'lead-right-q3', 'shared-leadership', 'mutual-competence', 'trust', 'vision', 'articulation', 'persuasion', 'exhortation', 'candor', 'commitment', 'consistency', 'contentment', 'courage',
+  'leave-right', 'sua', 'schooling', 'apprenticeship', 'opp', 'failure', 'team-development', 'equip', 'accountability-team', 'missionality-team', 'lizard-building',
+];
+
 const MEDIA_EXT = /\.(png|jpe?g|gif|webp|svg|avif|bmp|ico|mp3|m4a|wav|ogg|aac|mp4|m4v|webm|mov|pdf|docx?|pptx?|xlsx?|zip|epub)(\?|#|$)/i;
 const PODCAST = /(soundcloud|podcasts\.apple|spotify|anchor\.fm|podbean|buzzsprout|libsyn|simplecast|captivate|transistor\.fm|megaphone|stitcher|overcast|pocketcasts|youtube\.com|youtu\.be|vimeo)/i;
 
@@ -258,14 +270,20 @@ function makeTurndown(baseUrl, mediaMap) {
 // ---------- page loading ----------
 async function loadLive(page, url) {
   const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await waitPastChallenge(page, url);
+  if (!(await waitPastChallenge(page, url))) throw new Error('Cloudflare check did not clear (run with --headed and tick the box)');
   await page.waitForLoadState('networkidle', { timeout: 30000 }).catch(() => {});
   await page.evaluate(async () => { // trigger lazy images
     for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
     window.scrollTo(0, 0);
   });
   await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
-  return { status: resp ? resp.status() : 0, finalUrl: normalize(page.url()) };
+  // After a Cloudflare check the first response was the check page (403);
+  // what matters is the page that ended up loaded.
+  let status = resp ? resp.status() : 0;
+  if (status === 403 || status === 503) status = 200;
+  const title = await page.title().catch(() => '');
+  if (/page not found|404/i.test(title)) status = 404;
+  return { status, finalUrl: normalize(page.url()) };
 }
 
 // ---------- main ----------
@@ -318,7 +336,8 @@ async function loadLive(page, url) {
     }
   } else {
     // ---- crawl: start page, then every page in the QSource menu ----
-    const queue = [normalize(START)];
+    const origin = new URL(START).origin;
+    const queue = [...new Set([normalize(START), ...KNOWN_PAGES.map((p) => normalize(origin + '/' + p))])];
     const seen = new Set(queue);
     const enqueue = (u) => { if (u && isSite(u) && !seen.has(u)) { seen.add(u); queue.push(u); } };
     while (queue.length && pages.length < MAX_PAGES) {
@@ -521,5 +540,6 @@ async function loadLive(page, url) {
   write(path.join(OUT, 'crawl-log.txt'), log.join('\n') + '\n');
 
   await browser.close();
+  for (const f of failures) say(`  failed: ${f.type} ${f.url} ${f.status ? 'HTTP ' + f.status : f.error}`);
   say(`Done. ${pages.length} pages, ${failures.length} failures${LINK_CHECK ? ', ' + brokenLinks.length + ' broken links' : ''}. See ${path.join(OUT, 'MIGRATION-REPORT.md')}`);
 })().catch((e) => { console.error(e); process.exit(1); });
