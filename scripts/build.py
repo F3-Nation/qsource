@@ -243,6 +243,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
     <nav class="top-nav" aria-label="Main">
       {nav}
       <a class="search-link" href="/search/" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a>
+      <a class="f3-link" href="https://f3nation.com/">F3 Nation <span aria-hidden="true">&#8599;</span></a>
     </nav>
   </div>
 </header>
@@ -254,6 +255,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
     <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The current version is based on the text published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
+    <a class="button f3-back" href="https://f3nation.com/">Back to F3Nation.com</a>
   </div>
 </footer>
 </body>

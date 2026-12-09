@@ -280,3 +280,9 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
 .button-alt { background: #111; }
 .button-soon { background: transparent; color: var(--muted); border: 2px dashed var(--rule); padding: 9px 16px; cursor: default; }
 .button-soon:hover { filter: none; }
+
+/* links back to f3nation.com */
+.top-nav a.f3-link { opacity: 1; font-weight: 700; border: 1px solid rgba(255,255,255,.5); border-radius: 6px; padding: 4px 10px; }
+.top-nav a.f3-link:hover { background: #fff; color: #000; text-decoration: none; }
+.site-footer a.f3-back { color: #fff; margin-left: auto; flex-shrink: 0; }
+@media (max-width: 600px) { .site-footer .wrap { flex-wrap: wrap; } .site-footer a.f3-back { margin-left: 0; } }
