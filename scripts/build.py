@@ -28,6 +28,9 @@ BASE_URL = "https://qsource.f3nation.com"
 # The printed book: cover image and where to buy it (home page and footer).
 BOOK_URL = "https://www.amazon.com/dp/1698352611"
 BOOK_COVER = "/assets/qsource/6633bddddbf066d3f638085b-81d45ba9e7.webp"
+# The Kindle edition. While this is empty the home page shows a "coming soon"
+# placeholder; put the Amazon Kindle link here when it is ready.
+KINDLE_URL = ""
 
 # The five parts of QSource, in reading order. `prefix` matches the start of
 # a page's reference number (F1, Q1.3 ...). `slug` is the section's page.
@@ -366,7 +369,8 @@ def home_page(intro, by_section, posters, section_pages, versions_html=""):
 <a href="{BOOK_URL}"><img src="{BOOK_COVER}" alt="Cover of QSource: The F3 Manual of Virtuous Leadership, by David &ldquo;Dredd&rdquo; Redding" width="691" height="1033"></a>
 <div><p class="eyebrow">The book</p><h2>QSource: The F3 Manual of Virtuous Leadership</h2>
 <p>Every QPoint from Foundations to Leave Right, in print.</p>
-<a class="button" href="{BOOK_URL}">Click here to buy on Amazon</a></div>
+<div class="book-buttons"><a class="button" href="{BOOK_URL}">Click here to buy on Amazon</a>
+{f'<a class="button button-alt" href="{KINDLE_URL}">Get it on Kindle</a>' if KINDLE_URL else '<span class="button button-soon" aria-disabled="true">Kindle edition coming soon</span>'}</div></div>
 </aside>
 {"".join(groups)}
 {versions_html}

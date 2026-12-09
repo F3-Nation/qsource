@@ -274,3 +274,9 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
 .hero-video h1, .hero-video .sub { text-shadow: 0 2px 12px rgba(0,0,0,.6); }
 @media (max-width: 600px) { .hero-video { min-height: 420px; } }
 @media (prefers-reduced-motion: reduce) { .hero-video .hero-bg { display: none; } }
+
+/* book buttons: paperback and Kindle */
+.book-buttons { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.button-alt { background: #111; }
+.button-soon { background: transparent; color: var(--muted); border: 2px dashed var(--rule); padding: 9px 16px; cursor: default; }
+.button-soon:hover { filter: none; }
