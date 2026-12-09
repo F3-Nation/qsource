@@ -7,9 +7,9 @@ One page per QSource page, at the same address it had on f3nation.com
 (/queen/, /get-right/ ...), plus the home page, a Foundations page and
 search. The text comes from the Markdown files untouched: see EDITING.md.
 
-The earlier 2017 Handbook and 2018 Manual pages are no longer published.
-Their old addresses (/2017/..., /2018/...) now forward to the matching page.
-Their text is still in content/*.json and scripts/build_2017_2018.py.
+The earlier 2017 Handbook and 2018 Manual are published too, at /2017/...
+and /2018/..., from content/*.json via scripts/build_2017_2018.py; the home
+page links to them under "Other versions".
 """
 import html
 import json
@@ -269,7 +269,7 @@ def tiles(pages, posters):
 
 # ---------------------------------------------------------------- pages
 
-def qpoint_page(p, sec, order, posters, children):
+def qpoint_page(p, sec, order, posters, children, earlier=()):
     main_bl, study_bl = split_study(p["body"])
     i = order.index(p)
     prev_p = order[i - 1] if i > 0 else None
@@ -282,11 +282,16 @@ def qpoint_page(p, sec, order, posters, children):
     in_section = ""
     if is_section and children:
         in_section = f'<section class="in-section"><h2>In {esc(sec["name"])}</h2>{tiles(children, posters)}</section>'
+    earlier_html = ""
+    if earlier:
+        links = "".join(f'<a href="{esc(h)}">{esc(ed)}: {esc(code)}</a>' for ed, h, code in earlier)
+        earlier_html = f'<p class="other-versions"><b>Earlier versions</b>{links}</p>'
     body = f"""<div class="wrap qp">
 <header class="qp-head">
 <p class="code">{esc(p["ref"])}</p>
 <h1 data-pagefind-meta="title:{esc(p["ref"])} {esc(p["name"])}">{esc(p["name"])}</h1>
 {f'<p class="subtitle">{esc(p["subtitle"])}</p>' if p["subtitle"] else ""}
+{earlier_html}
 </header>
 <div class="qp-grid">
 <article class="essay" data-pagefind-body data-pagefind-filter="Section:{esc(sec["name"])}">
@@ -313,7 +318,7 @@ def foundations_page(sec, pages, posters):
                       crumbs_html([("QSource", "/"), ("Foundations", None)]))
 
 
-def home_page(intro, by_section, posters, section_pages):
+def home_page(intro, by_section, posters, section_pages, versions_html=""):
     poster_ids = {image_id(v) for v in posters.values()}
     # The f3nation.com Q Source page ends with every QPoint's poster; the
     # index below shows those, linked, so they are left out of the intro.
@@ -353,6 +358,7 @@ def home_page(intro, by_section, posters, section_pages):
 <a class="button" href="{BOOK_URL}">Click here to buy on Amazon</a></div>
 </aside>
 {"".join(groups)}
+{versions_html}
 <article class="essay intro" data-pagefind-body>
 <h2 data-pagefind-meta="title:QSource">About QSource</h2>
 {render(intro_bl)}
@@ -389,34 +395,82 @@ window.addEventListener("DOMContentLoaded", function () {
                             crumbs_html([("QSource", "/"), ("Search", None)]), head)
 
 
-def forward_page(path, to):
-    """Small page that sends an old address on to its new one."""
-    return path, f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Moved — QSource</title>
-<meta name="robots" content="noindex"><link rel="canonical" href="{BASE_URL}{to}">
-<meta http-equiv="refresh" content="0; url={to}"></head>
-<body><p>This page has moved to <a href="{to}">{BASE_URL}{to}</a>.</p></body></html>
-"""
-
-
-def old_edition_forwards(by_name):
-    """/2017/... and /2018/... (the earlier editions) -> matching new page."""
+def load_old():
+    """The earlier editions' builder (scripts/build_2017_2018.py), using this site's page shell."""
     import importlib.util
     spec = importlib.util.spec_from_file_location("old", os.path.join(ROOT, "scripts", "build_2017_2018.py"))
     old = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
-    group_home = {"I": "/", "EndEx": "/", "F": "/foundations/", "Q1": "/get-right/",
-                  "Q2": "/live-right/", "Q3": "/lead-right-q3/", "Q4": "/leave-right/"}
-    out = [forward_page("/versions/", "/"), forward_page("/about-the-author/", "/")]
-    for e in old.load_editions():
-        out.append(forward_page(f'/{e["id"]}/', "/"))
-        if e.get("lexicon"):
-            out.append(forward_page(f'/{e["id"]}/lexicon/', "/"))
-        for s in e["sections"]:
-            new = by_name.get(squash(s["key"]))
-            to = f'/{new["slug"]}/' if new else group_home.get(s["group_id"], "/")
-            out.append(forward_page(f'/{e["id"]}/{s["slug"]}/', to))
+    old.page = page
+    old.BASE_URL = BASE_URL
+    return old
+
+
+def old_edition_pages(old, eds, by_name):
+    """Every page of the 2017 Handbook and 2018 Manual at /2017/... and /2018/...,
+    each linking to the matching page of the current version."""
+    out = [toc for e in eds for toc in [old.toc_page(e)]]
+    for e in eds:
+        if e.get("lexicon_rows"):
+            out.append(old.lexicon_page(e, eds))
+        for i, s in enumerate(e["sections"]):
+            path, text = old.section_page(e, i, eds)
+            cur = by_name.get(squash(s["key"]))
+            if cur:
+                link = (f'<p class="current-link">Read this in the current version: '
+                        f'<a href="/{cur["slug"]}/">{esc(cur["ref"])} {esc(cur["name"])}</a></p>')
+                i_badge = text.index('<div class="edition-badge">')
+                i_end = text.index("</div>", i_badge) + len("</div>")
+                text = text[:i_end] + link + text[i_end:]
+            # Label search results with the version they come from.
+            text = re.sub(r'data-pagefind-meta="title:([^"]*)"',
+                          lambda m: f'data-pagefind-meta="title:{m.group(1)} ({esc(e["short"])})"', text, count=1)
+            out.append((path, text))
+    out.append(old.author_page(eds))
     return out
+
+
+def earlier_versions(eds):
+    """squashed QPoint name -> [(edition short name, path)] in the earlier editions."""
+    found = {}
+    for e in eds:
+        for s in e["sections"]:
+            found.setdefault(squash(s["key"]), []).append((e["short"], f'/{e["id"]}/{s["slug"]}/', s["code"]))
+    return found
+
+
+def versions_section(eds):
+    cards = [f'<a class="ed-card" href="/"><span class="tag">Current</span>'
+             f'<b>QSource: The F3 Manual of Virtuous Leadership</b>'
+             f'<span>The current version, as published on f3nation.com, with all five parts: Foundations, Get Right, Live Right, Lead Right and Leave Right.</span>'
+             f'<span class="count">You are here</span></a>']
+    for e in sorted(eds, key=lambda e: e["id"], reverse=True):
+        cards.append(f'<a class="ed-card" href="/{e["id"]}/"><span class="tag">{esc(e["short"])}</span>'
+                     f'<b>{esc(e["title"])}</b><span>{esc(e["note"])}</span>'
+                     f'<span class="count">{len(e["sections"])} sections &rarr;</span></a>')
+    return f"""<section class="home-group versions-home" id="versions"><h2>Other versions</h2>
+<p class="lede">QSource has been published more than once. The earlier versions are here too, each reproduced exactly as written.</p>
+<div class="ed-grid">{"".join(cards)}</div>
+<p class="more"><a href="/versions/">How the versions differ &rarr;</a> &nbsp;·&nbsp; <a href="/about-the-author/">About the author &rarr;</a></p>
+</section>"""
+
+
+def versions_page(eds, count):
+    rows = [f'<tr><th scope="row"><a href="/">Current</a></th><td><i>QSource: The F3 Manual of Virtuous Leadership</i></td><td>{count}</td>'
+            f'<td>The version published on f3nation.com (updated 2025), with the editors&rsquo; corrections. Covers all four quadrants.</td></tr>']
+    for e in sorted(eds, key=lambda e: e["id"], reverse=True):
+        rows.append(f'<tr><th scope="row"><a href="/{e["id"]}/">{esc(e["short"])}</a></th><td><i>{esc(e["title"])}</i></td><td>{len(e["sections"])}</td><td>{esc(e["note"])}</td></tr>')
+    body = f"""<div class="wrap narrow"><h1>About these versions</h1>
+<p>QSource has been published in several versions. Every page on this site says which version its text comes from.</p>
+<div class="table-wrap"><table class="versions"><thead><tr><th>Version</th><th>Title</th><th>Pages</th><th>Notes</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+<h2>How the versions differ</h2>
+<p>The <b>2017 Handbook</b> came first (the PDF was saved in January 2017). It opens with a StartEx introduction (QSource, Groups, Leadership Development Process, Four Quadrants), begins Quadrant 1 with a QPoint on the Q himself, and covers all four quadrants, including <i>Group Leadership</i> and <i>Legacy</i>. Each QPoint has a Statement, Scripture, Socratic questions, a Synthesis and a Spur.</p>
+<p>The <b>2018 Manual</b> (May 2018) reworks the opening into a five-part Foundation (Disruption, Language, Group, LDP, Preparedness), renames the first two quadrants <i>Get Right</i> and <i>Live Right</i>, and covers those two quadrants only. It adds red highlighting for new terms and an appendix lexicon.</p>
+<p>The <b>current version</b> grew out of the 2018 Manual. It is the text that was published on f3nation.com, covering all four quadrants (Get Right, Live Right, Lead Right and Leave Right) with Socratics, Spurs and podcasts for each QPoint.</p>
+<p>The 2017 and 2018 texts are reproduced exactly as written, mistakes included. Where the same QPoint appears in more than one version, its pages link to each other.</p>
+</div>"""
+    return "/versions/", page("About these versions — QSource", body, "Which versions of QSource are on this site and how they differ.", "/versions/",
+                              crumbs_html([("QSource", "/"), ("Versions", None)]))
 
 
 def squash(name):
@@ -449,20 +503,25 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
 
-    pages = [home_page(intro, by_section, posters, section_pages), search_page()]
+    old = load_old()
+    eds = old.load_editions()
+    earlier = earlier_versions(eds)
+    by_name = {squash(p["name"]): p for p in qpages}
+    pages = [home_page(intro, by_section, posters, section_pages, versions_section(eds)), search_page(),
+             versions_page(eds, len(qpages) + 1)]
     for sec in SECTIONS:
         if not section_pages[sec["name"]]:
             pages.append(foundations_page(sec, by_section[sec["name"]], posters))
     for p in qpages:
         sec = sec_of[p["slug"]]
         children = [c for c in by_section[sec["name"]] if c is not p]
-        pages.append(qpoint_page(p, sec, qpages, posters, children))
+        pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), [])))
     for path, text in pages:
         write(path, text)
-    by_name = {squash(p["name"]): p for p in qpages}
-    forwards = old_edition_forwards(by_name)
-    for path, text in forwards:
+    old_pages = old_edition_pages(old, eds, by_name)
+    for path, text in old_pages:
         write(path, text)
+    pages += old_pages
 
     not_found = page("Page not found — QSource",
                      '<div class="wrap narrow"><h1>Page not found</h1><p>That page isn’t here. Try the <a href="/">home page</a> '
@@ -475,7 +534,7 @@ def main():
     urls = "".join(f"<url><loc>{BASE_URL}{p}</loc></url>" for p, _ in pages if p != "/search/")
     with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
-    print(f"wrote {len(pages)} pages and {len(forwards)} forwarding pages to public/")
+    print(f"wrote {len(pages)} pages to public/")
 
 
 if __name__ == "__main__":

@@ -36,11 +36,11 @@ forwarded by swapping the domain (`f3nation.com/queen` → `/queen/`):
 `/q-source`, `/q-source-index` and `/lead-right` redirect (see
 `firebase.json`).
 
-The earlier editions, the 2017 Handbook and 2018 Manual, are no longer
-published. Their old addresses (`/2017/…`, `/2018/…`, `/versions/`,
-`/about-the-author/`) forward to the matching new page. Their text is still in
-`content/*.json`, and `scripts/build_2017_2018.py` is the build that
-published them.
+The earlier editions, the 2017 Handbook and 2018 Manual, are published too,
+at `/2017/…` and `/2018/…`, with `/versions/` and `/about-the-author/`. The
+home page links to them under "Other versions", and each QPoint links to its
+counterparts in the other versions. Their text is in `content/*.json`;
+`scripts/build.py` renders it with the page code in `scripts/build_2017_2018.py`.
 
 ## Layout
 

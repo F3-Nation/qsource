@@ -256,3 +256,10 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
   .tiles { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 12px; }
   .book { flex-direction: column; align-items: flex-start; }
 }
+
+/* links between versions */
+.current-link { font: 15px/1.5 Inter, system-ui, sans-serif; margin: 8px 0 0; }
+.current-link a { font-weight: 600; }
+.qp-head .other-versions { margin-top: 12px; }
+.versions-home .lede { max-width: 720px; }
+.versions-home .more { font: 15px Inter, system-ui, sans-serif; margin-top: 16px; }
