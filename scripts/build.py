@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Generate the static QSource site from the JSON in content/.
+"""Generate the static QSource site from content/qsource/*.md.
 
-    python3 scripts/build.py          # writes into the repo root
+    python3 scripts/build.py          # writes the site into public/
 
-Each edition gets /<edition>/ (table of contents) and /<edition>/<slug>/ (one
-page per section). Every page is labelled with the edition it comes from and
-links to the same section in the other editions.
+One page per QSource page, at the same address it had on f3nation.com
+(/queen/, /get-right/ ...), plus the home page, a Foundations page and
+search. The text comes from the Markdown files untouched: see EDITING.md.
+
+The earlier 2017 Handbook and 2018 Manual pages are no longer published.
+Their old addresses (/2017/..., /2018/...) now forward to the matching page.
+Their text is still in content/*.json and scripts/build_2017_2018.py.
 """
 import html
 import json
@@ -14,99 +18,193 @@ import re
 import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONTENT = os.path.join(ROOT, "content")
+CONTENT = os.path.join(ROOT, "content", "qsource")
+OUT = os.path.join(ROOT, "public")
 SITE_NAME = "QSource"
 # Canonical URL for pages, sitemap and robots.txt. Switch to
 # https://f3qsource.com when that domain goes live (see README, "Custom domains").
 BASE_URL = "https://qsource.f3nation.com"
 
-EDITIONS = [
-    dict(id="2017", file="2017-handbook.json",
-         title="QSource: The F3 Leadership Handbook",
-         short="2017 Handbook",
-         note="Original, unedited text of the complete handbook (all four quadrants), saved January 2017. "
-              "The earliest version on this site.",
-         groups=[("I", "StartEx"), ("Q1", "The First Quadrant: DRP"),
-                 ("Q2", "The Second Quadrant: IMPACT"),
-                 ("Q3", "The Third Quadrant: Group Leadership"),
-                 ("Q4", "The Fourth Quadrant: Legacy"), ("EndEx", "EndEx")]),
-    dict(id="2018", file="2018-manual.json",
-         title="QSource: The F3 Manual Of Leadership",
-         short="2018 Manual",
-         note="Original, unedited text of the May 2018 manual (Foundation, Quadrant 1 and Quadrant 2), a rework of the 2017 Handbook. "
-              "New terms appear in red, as in the original.",
-         groups=[("F", "Foundation"), ("Q1", "The First Quadrant: Get Right"),
-                 ("Q2", "The Second Quadrant: Live Right")],
-         lexicon="2018-lexicon.json"),
+# The printed book: cover image and where to buy it (home page and footer).
+BOOK_URL = "https://www.amazon.com/dp/1698352611"
+BOOK_COVER = "/assets/qsource/6633bddddbf066d3f638085b-81d45ba9e7.webp"
+
+# The five parts of QSource, in reading order. `prefix` matches the start of
+# a page's reference number (F1, Q1.3 ...). `slug` is the section's page.
+SECTIONS = [
+    dict(name="Foundations", prefix="F", slug="foundations", blurb="The five Foundations of QSource."),
+    dict(name="Get Right", prefix="Q1", slug="get-right", blurb="The first quadrant: the pursuit of proper personal alignment."),
+    dict(name="Live Right", prefix="Q2", slug="live-right", blurb="The second quadrant."),
+    dict(name="Lead Right", prefix="Q3", slug="lead-right-q3", blurb="The third quadrant."),
+    dict(name="Leave Right", prefix="Q4", slug="leave-right", blurb="The fourth quadrant."),
 ]
-
-# Section names that differ between editions but are the same QPoint.
-ALIASES = {
-    "GROUPS": "GROUP", "THE VIRTUOUS LEADER": "VIRTUOUS LEADER",
-    "DEVELOPING TEAMS": "TEAM DEVELOPMENT", "SUA SPONTE LEADERSHIP": "SUA SPONTE LEADER",
-    "LEADERSHIP DEVELOPMENT PROCESS": "LDP", "MAMMOM": "MAMMON",
-}
-
-PART_TITLES = [("scripture", "Scripture"), ("socratic", "Socratic"),
-               ("synthesis", "Synthesis"), ("spur", "Spur")]
 
 
 def esc(s):
     return html.escape(s, quote=True)
 
 
-def slugify(s):
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+# ---------------------------------------------------------------- content
+
+def read_page(path):
+    text = open(path, encoding="utf-8").read()
+    _, fm, body = text.split("---\n", 2)
+    meta = {}
+    for line in fm.strip().splitlines():
+        k, v = line.split(":", 1)
+        v = v.strip()
+        meta[k.strip()] = json.loads(v) if v.startswith('"') else v
+    meta["slug"] = os.path.splitext(os.path.basename(path))[0]
+    meta["body"] = body
+    meta["name"] = re.sub(r"\s*\([^)]*\)\s*$", "", meta["title"]).strip()  # "QUEEN (Q1.3)" -> "QUEEN"
+    return meta
 
 
-def match_key(name):
-    n = re.sub(r"\s+", " ", name.upper().replace("§", "")).strip()
-    return ALIASES.get(n, n)
+def ref_key(ref):
+    """F1 < F5 < Q1 < Q1.1 < Q1.12 < Q2 ..."""
+    m = re.match(r"([FQ])(\d+)(?:\.(\d+))?", ref or "")
+    if not m:
+        return (9, 0, 0)
+    letter, a, b = m.groups()
+    return (0, int(a), 0) if letter == "F" else (int(a), 0 if b is None else 1, int(b or 0))
 
 
-def display_name(name):
-    if name in ("EndEx",):
-        return name
-    small = {"and", "of", "the", "a", "to"}
-    words = name.replace("(TEAM)", "(Team)").split()
+def section_of(page):
+    for s in SECTIONS:
+        if page["ref"] and re.match(rf"{s['prefix']}(\b|\.|\d)", page["ref"]) and (s["prefix"] != "Q1" or not page["ref"].startswith("Q1") or True):
+            if s["prefix"] == "F" and page["ref"].startswith("F"):
+                return s
+            if s["prefix"] != "F" and (page["ref"] == s["prefix"] or page["ref"].startswith(s["prefix"] + ".")):
+                return s
+    return None
+
+
+# ---------------------------------------------------------------- Markdown
+# The page files use a small part of Markdown: headings, paragraphs, lists,
+# **bold**, *italic*, links and images. This renders exactly that.
+
+ESCAPED = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|>~])")
+
+
+def inline(text):
+    keep = []
+
+    def hold(s):
+        keep.append(s)
+        return f"\x00{len(keep) - 1}\x00"
+    text = ESCAPED.sub(lambda m: hold(esc(m.group(1))), text)
+    text = esc(text)
+
+    def img(alt, src):
+        return f'<img src="{src}" alt="{alt}" loading="lazy">'
+    text = re.sub(r"\[!\[([^\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)",
+                  lambda m: hold(f'<a class="img-link" href="{m.group(3)}">{img(m.group(1), m.group(2))}</a>'), text)
+    text = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", lambda m: hold(img(m.group(1), m.group(2))), text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)(?: &quot;[^&]*&quot;)?\)",
+                  lambda m: hold(f'<a href="{m.group(2)}">{m.group(1)}</a>'), text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<![*\w])\*(?![\s*])(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", text)
+    while "\x00" in text:
+        text = re.sub(r"\x00(\d+)\x00", lambda m: keep[int(m.group(1))], text)
+    return text
+
+
+LIST_ITEM = re.compile(r"^(-|\*|\d+\.)\s+(.*)$")
+
+
+def blocks(md):
+    """Markdown -> list of (kind, data): ("h", level, text) / ("p", text) / ("ul"|"ol", [items])."""
     out = []
-    for i, w in enumerate(words):
-        if w == "QSOURCE":
-            w = "QSource"
-        elif w.isupper() and len(w) > 1 and w not in ("DRP", "LDP", "IMPACT", "M"):
-            w = w.capitalize() if not (i and w.lower() in small) else w.lower()
-        out.append(w)
-    return " ".join(out)
+    para = []
+
+    def flush():
+        if para:
+            out.append(("p", " ".join(para)))
+            para.clear()
+    for raw in md.splitlines():
+        line = raw.rstrip()
+        if not line.strip():
+            flush()
+            continue
+        h = re.match(r"^(#{1,6})\s+(.*)$", line)
+        li = LIST_ITEM.match(line.strip())
+        if h:
+            flush()
+            out.append(("h", len(h.group(1)), h.group(2).strip()))
+        elif li and not para:
+            kind = "ol" if li.group(1)[0].isdigit() else "ul"
+            if out and out[-1][0] == kind:
+                out[-1][1].append(li.group(2))
+            else:
+                out.append((kind, [li.group(2)]))
+        else:
+            para.append(line.strip())
+    flush()
+    # Drop headings with nothing under them (e.g. an empty "Additional Resources").
+    keep = []
+    for i, b in enumerate(out):
+        if b[0] == "h":
+            nxt = out[i + 1] if i + 1 < len(out) else None
+            if nxt is None or (nxt[0] == "h" and nxt[1] <= b[1]):
+                continue
+        keep.append(b)
+    return keep
 
 
-def group_of(code):
-    if code == "EndEx":
-        return "EndEx"
-    if code.startswith("I."):
-        return "I"
-    if code.startswith("F"):
-        return "F"
-    return code.split(".")[0]
+HEADING_TAG = {1: "h2", 2: "h2", 3: "h2", 4: "h3", 5: "h4", 6: "h5"}
 
 
-def load_editions():
-    eds = []
-    for e in EDITIONS:
-        secs = json.load(open(os.path.join(CONTENT, e["file"]), encoding="utf-8"))
-        for s in secs:
-            s["slug"] = slugify(f'{s["code"]} {s["name"]}') if s["code"] != "EndEx" else "endex"
-            s["title"] = display_name(s["name"])
-            s["key"] = match_key(s["name"])
-            s["group_id"] = group_of(s["code"])
-        e = dict(e, sections=secs)
-        if e.get("lexicon"):
-            e["lexicon_rows"] = json.load(open(os.path.join(CONTENT, e["lexicon"]), encoding="utf-8"))
-        eds.append(e)
-    return eds
+def render(bl):
+    html_out = []
+    for b in bl:
+        if b[0] == "h":
+            tag = HEADING_TAG[b[1]]
+            html_out.append(f"<{tag}>{inline(b[2])}</{tag}>")
+        elif b[0] == "p":
+            t = b[1]
+            cls = ' class="updated"' if re.match(r"updated:", t, re.I) else ""
+            only_img = re.fullmatch(r"(\[?!\[[^\]]*\]\([^)]+\)(\]\([^)]+\))?\s*)+", t)
+            if only_img:
+                cls = ' class="figure"'
+            html_out.append(f"<p{cls}>{inline(t)}</p>")
+        else:
+            items = "".join(f"<li>{inline(i)}</li>" for i in b[1])
+            html_out.append(f"<{b[0]}>{items}</{b[0]}>")
+    return "\n".join(html_out)
 
+
+def split_study(md):
+    """Split a page into the main text and its "Additional Study Materials"
+    column (poster, Socratic, Spur, podcasts, resources)."""
+    bl = blocks(md)
+    at = next((i for i, b in enumerate(bl) if b[0] == "h" and re.fullmatch(r"additional study materials", b[2], re.I)), None)
+    if at is None:
+        return bl, []
+    # The QPoint's poster image sits just before that heading on some pages.
+    if at > 0 and bl[at - 1][0] == "p" and re.fullmatch(r"!\[[^\]]*\]\([^)]+\)", bl[at - 1][1]):
+        at -= 1
+    return bl[:at], bl[at:]
+
+
+def first_image(bl):
+    for b in bl:
+        if b[0] == "p":
+            m = re.search(r"!\[[^\]]*\]\(([^)\s]+)\)", b[1])
+            if m:
+                return m.group(1)
+    return None
+
+
+def image_id(src):
+    """media file "668bfb55...-c9a9a5f761.webp" -> "668bfb55..." (same picture, other copy)."""
+    return re.sub(r"-[0-9a-f]{10}$", "", os.path.splitext(os.path.basename(src or ""))[0])
+
+
+# ---------------------------------------------------------------- page shell
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
     url = BASE_URL + path
+    nav = "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -132,12 +230,9 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/img/f3-logo-white.svg" width="44" height="44" alt=""><span class="brand-text"><b>QSource</b><span>The F3 leadership manual</span></span></a>
+    <a class="brand" href="/"><img src="/assets/img/f3-logo-white.svg" width="44" height="44" alt=""><span class="brand-text"><b>QSource</b><span>The F3 Manual of Virtuous Leadership</span></span></a>
     <nav class="top-nav" aria-label="Main">
-      <a href="/2017/">2017 Handbook</a>
-      <a href="/2018/">2018 Manual</a>
-      <a href="/about-the-author/">Author</a>
-      <a href="/versions/">Versions</a>
+      {nav}
       <a class="search-link" href="/search/" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a>
     </nav>
   </div>
@@ -149,7 +244,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
-    <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>. Text is reproduced exactly as it appears in each version; see <a href="/versions/">About these versions</a>.</p>
+    <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The text is reproduced as published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
   </div>
 </footer>
 </body>
@@ -162,165 +257,87 @@ def crumbs_html(items):
     return '<nav class="crumbs wrap">' + " &rsaquo; ".join(parts) + "</nav>"
 
 
-def tidy(text):
-    """Merge formatting runs split across PDF text items (e.g. <dfn>P</dfn><dfn>urpose</dfn>)."""
-    for tag in ("dfn", "em"):
-        text = re.sub(rf"</{tag}>(\s*)<{tag}>", r"\1", text)
-    return text
+def tile(p, poster):
+    img = f'<img src="{esc(poster)}" alt="" loading="lazy" width="988" height="1394">' if poster else '<span class="no-img"></span>'
+    return (f'<li><a class="tile" href="/{p["slug"]}/">{img}'
+            f'<span class="ref">{esc(p["ref"])}</span><span class="t">{esc(p["name"])}</span></a></li>')
 
 
-def render_part(items):
-    out, in_list = [], False
-    for kind, text in items:
-        text = tidy(text)
-        if kind == "li":
-            if not in_list:
-                out.append("<ul>")
-                in_list = True
-            out.append(f"<li>{text}</li>")
-            continue
-        if in_list:
-            out.append("</ul>")
-            in_list = False
-        if kind == "h":
-            out.append(f"<h3>{text}</h3>")
-        elif kind == "cite":
-            out.append(f'<p class="cite">{text}</p>')
-        else:
-            out.append(f"<p>{text}</p>")
-    if in_list:
-        out.append("</ul>")
-    return "\n".join(out)
+def tiles(pages, posters):
+    return '<ul class="tiles">' + "".join(tile(p, posters.get(p["slug"])) for p in pages) + "</ul>"
 
 
-def edition_badge(e):
-    return (f'<div class="edition-badge"><span class="tag">{esc(e["short"])}</span>'
-            f'<span>From <i>{esc(e["title"])}</i>. {esc(e["note"])}</span></div>')
+# ---------------------------------------------------------------- pages
 
-
-def section_page(e, idx, eds):
-    s = e["sections"][idx]
-    secs = e["sections"]
-    others = []
-    for o in eds:
-        if o is e:
-            continue
-        for t in o["sections"]:
-            if t["key"] == s["key"]:
-                others.append(f'<a href="/{o["id"]}/{t["slug"]}/">{esc(o["short"])}: {esc(t["code"])} {esc(t["title"])}</a>')
-    other_html = ('<aside class="other-versions"><b>This section in other versions</b>'
-                  + "".join(others) + "</aside>") if others else ""
-    body = [f'<article class="qpoint" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">', edition_badge(e),
-            f'<p class="code">{esc(s["code"]) if s["code"] != "EndEx" else ""}</p>',
-            f'<h1 data-pagefind-meta="title:{esc(s["code"]) + " " if s["code"] != "EndEx" else ""}{esc(s["title"])}">{esc(s["title"])}</h1>']
-    if s["statement"]:
-        body.append(f'<p class="statement"><span>Statement</span>{esc(s["statement"])}</p>')
-    body.append(other_html)
-    for key, label in PART_TITLES:
-        items = s["parts"].get(key)
-        if not items:
-            continue
-        if key == "synthesis" and len(s["parts"]) == 1:
-            body.append(f'<section class="part part-{key}">{render_part(items)}</section>')
-        else:
-            body.append(f'<section class="part part-{key}"><h2>{label}</h2>{render_part(items)}</section>')
-    if s["footnotes"]:
-        fns = "".join(f'<li id="fn{esc(n)}" value="{esc(n)}">{t} <a href="#r{esc(n)}" class="back" aria-label="Back to text">&#8617;</a></li>'
-                      for n, t in s["footnotes"])
-        body.append(f'<section class="footnotes"><h2>Notes</h2><ol>{fns}</ol></section>')
-    prev_l = f'<a class="prev" href="/{e["id"]}/{secs[idx-1]["slug"]}/"><small>Previous</small>{esc(secs[idx-1]["code"])} {esc(secs[idx-1]["title"])}</a>' if idx > 0 else "<span></span>"
-    next_l = f'<a class="next" href="/{e["id"]}/{secs[idx+1]["slug"]}/"><small>Next</small>{esc(secs[idx+1]["code"])} {esc(secs[idx+1]["title"])}</a>' if idx + 1 < len(secs) else "<span></span>"
-    body.append(f'<nav class="pager">{prev_l}{next_l}</nav></article>')
-    title = f'{s["code"]} {s["title"]} — {e["short"]} — QSource' if s["code"] != "EndEx" else f'EndEx — {e["short"]} — QSource'
-    desc = s["statement"] or f'{s["title"]} from {e["title"]}.'
-    path = f'/{e["id"]}/{s["slug"]}/'
-    cr = crumbs_html([("QSource", "/"), (e["short"], f'/{e["id"]}/'), (f'{s["code"]} {s["title"]}' if s["code"] != "EndEx" else "EndEx", None)])
-    return path, page(title, "\n".join(body), desc, path, cr)
-
-
-def toc_page(e):
-    groups = []
-    for gid, gname in e["groups"]:
-        items = [s for s in e["sections"] if s["group_id"] == gid]
-        if not items:
-            continue
-        lis = "".join(
-            f'<li><a href="/{e["id"]}/{s["slug"]}/"><span class="c">{esc(s["code"]) if s["code"] != "EndEx" else ""}</span>'
-            f'<span class="t">{esc(s["title"])}</span>'
-            f'{"<span class=s>" + esc(s["statement"]) + "</span>" if s["statement"] else ""}</a></li>'
-            for s in items)
-        groups.append(f'<section class="toc-group"><h2>{esc(gname)}</h2><ul class="toc">{lis}</ul></section>')
-    if e.get("lexicon_rows"):
-        groups.append(f'<section class="toc-group"><h2>Appendix</h2><ul class="toc"><li><a href="/{e["id"]}/lexicon/"><span class="c">A</span><span class="t">Lexicon</span><span class="s">Every defined term and the QPoint where it first appears</span></a></li></ul></section>')
-    body = f'<div class="wrap narrow">{edition_badge(e)}<h1>{esc(e["title"])}</h1>{"".join(groups)}</div>'
-    path = f'/{e["id"]}/'
-    return path, page(f'{e["short"]} — QSource', body, e["note"], path,
-                      crumbs_html([("QSource", "/"), (e["short"], None)]))
-
-
-def lexicon_page(e, eds):
-    by_code = {s["code"]: s for s in e["sections"]}
-    def code_link(c):
-        k = c if c in by_code else c.replace("F", "F") if False else c
-        s = by_code.get(k)
-        return f'<a href="/{e["id"]}/{s["slug"]}/">{esc(c)}</a>' if s else esc(c)
-    rows = "".join(f'<tr><th scope="row">{esc(w)}</th><td>{code_link(c)}</td><td>{esc(d)}</td></tr>'
-                   for w, c, d in e["lexicon_rows"])
-    body = (f'<div class="wrap" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">{edition_badge(e)}<h1>Lexicon</h1>'
-            f'<p class="lede">Appendix A of the 2018 manual: each word, the QPoint where it is first defined, and its definition.</p>'
-            f'<div class="table-wrap"><table class="lexicon"><thead><tr><th>Word</th><th>First QPoint</th><th>Definition</th></tr></thead><tbody>{rows}</tbody></table></div></div>')
-    path = f'/{e["id"]}/lexicon/'
-    return path, page(f'Lexicon — {e["short"]} — QSource', body, "The QSource lexicon of defined terms.", path,
-                      crumbs_html([("QSource", "/"), (e["short"], f'/{e["id"]}/'), ("Lexicon", None)]))
-
-
-# Passages in which the author describes himself, quoted verbatim from the 2017 Handbook.
-AUTHOR_QUOTES = [
-    ("EndEx", "When I left that small town of my feckless youth to find my fortune"),
-    ("EndEx", "It would have been easier. For if I had been in search"),
-    ("I.1", "If that is your first reaction, it would be a fair one."),
-    ("Q4.10", "F3 could not function without Q"),
-    ("Q4.10", "We didn’t realize it at the time, because we lacked a Leadership philosophy"),
-    ("Q3.5", "When I was a young infantry lieutenant"),
-]
-
-
-def author_page(eds):
-    hb = next(e for e in eds if e["id"] == "2017")
-    by_code = {s["code"]: s for s in hb["sections"]}
-    quotes = []
-    for code, start in AUTHOR_QUOTES:
-        s = by_code[code]
-        para = next(t for k, v in s["parts"].items() for kind, t in v
-                    if kind == "p" and re.sub(r"<[^>]+>", "", t).startswith(start))
-        label = "EndEx" if code == "EndEx" else f'{code} {s["title"]}'
-        quotes.append(f'<figure class="author-quote"><blockquote><p>{tidy(para)}</p></blockquote>'
-                      f'<figcaption>From <a href="/{hb["id"]}/{s["slug"]}/">{esc(label)}</a>, {esc(hb["short"])}</figcaption></figure>')
-    body = f"""<div class="wrap narrow author" data-pagefind-body>
-<div class="author-head">
-<img src="/assets/img/author.jpg" width="360" height="360" alt="Portrait of David Redding, author of QSource, smiling with arms crossed in front of shelves of law books, wearing an F3 T-shirt">
-<div><p class="code">About the author</p><h1>David Redding</h1>
-<p class="lede">Author of QSource. Below, in his own words from the books, is how he describes himself.</p></div>
+def qpoint_page(p, sec, order, posters, children):
+    main_bl, study_bl = split_study(p["body"])
+    i = order.index(p)
+    prev_p = order[i - 1] if i > 0 else None
+    next_p = order[i + 1] if i + 1 < len(order) else None
+    is_section = p["ref"] == sec["prefix"]
+    pager = (
+        (f'<a class="prev" href="/{prev_p["slug"]}/"><small>Previous</small>{esc(prev_p["ref"])} {esc(prev_p["name"])}</a>' if prev_p else "<span></span>")
+        + (f'<a class="next" href="/{next_p["slug"]}/"><small>Next</small>{esc(next_p["ref"])} {esc(next_p["name"])}</a>' if next_p else "<span></span>"))
+    study = f'<aside class="study" data-pagefind-body>{render(study_bl)}</aside>' if study_bl else ""
+    in_section = ""
+    if is_section and children:
+        in_section = f'<section class="in-section"><h2>In {esc(sec["name"])}</h2>{tiles(children, posters)}</section>'
+    body = f"""<div class="wrap qp">
+<header class="qp-head">
+<p class="code">{esc(p["ref"])}</p>
+<h1 data-pagefind-meta="title:{esc(p["ref"])} {esc(p["name"])}">{esc(p["name"])}</h1>
+{f'<p class="subtitle">{esc(p["subtitle"])}</p>' if p["subtitle"] else ""}
+</header>
+<div class="qp-grid">
+<article class="essay" data-pagefind-body data-pagefind-filter="Section:{esc(sec["name"])}">
+{render(main_bl)}
+</article>
+{study}
 </div>
-<h2>In his own words</h2>
-{''.join(quotes)}
+{in_section}
+<nav class="pager">{pager}</nav>
 </div>"""
-    return "/about-the-author/", page("About the author — QSource", body,
-                                      "David Redding, author of QSource, in his own words.", "/about-the-author/",
-                                      crumbs_html([("QSource", "/"), ("About the author", None)]))
+    desc = p["subtitle"] or f'{p["name"]}, {sec["name"]}, QSource.'
+    path = f'/{p["slug"]}/'
+    crumbs = [("QSource", "/")] + ([] if is_section else [(sec["name"], f'/{sec["slug"]}/')]) + [(f'{p["ref"]} {p["name"]}', None)]
+    return path, page(f'{p["ref"]} {p["name"]} — QSource', body, desc, path, crumbs_html(crumbs))
 
 
-def home_page(eds):
-    cards = "".join(
-        f'<a class="ed-card" href="/{e["id"]}/"><span class="tag">{esc(e["short"])}</span>'
-        f'<b>{esc(e["title"])}</b><span>{esc(e["note"])}</span>'
-        f'<span class="count">{len(e["sections"])} sections</span></a>' for e in eds)
+def foundations_page(sec, pages, posters):
+    body = f"""<div class="wrap qp">
+<header class="qp-head"><p class="code">F</p><h1>Foundations</h1></header>
+{tiles(pages, posters)}
+</div>"""
+    path = "/foundations/"
+    return path, page("Foundations — QSource", body, sec["blurb"], path,
+                      crumbs_html([("QSource", "/"), ("Foundations", None)]))
+
+
+def home_page(intro, by_section, posters, section_pages):
+    poster_ids = {image_id(v) for v in posters.values()}
+    # The f3nation.com Q Source page ends with every QPoint's poster; the
+    # index below shows those, linked, so they are left out of the intro.
+    intro_bl = []
+    for b in blocks(intro["body"]):
+        if b[0] == "p":
+            imgs = re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", b[1])
+            if imgs and all(image_id(s) in poster_ids for s in imgs) and re.fullmatch(r"(!\[[^\]]*\]\([^)]+\)\s*)+", b[1]):
+                continue
+        intro_bl.append(b)
+    groups = []
+    for sec in SECTIONS:
+        pages = by_section[sec["name"]]
+        lead = section_pages.get(sec["name"])
+        link = f'/{sec["slug"]}/'
+        groups.append(f'<section class="home-group"><h2><a href="{link}">{esc(sec["name"])}</a>'
+                      f'{f" <span>{esc(lead["subtitle"])}</span>" if lead and lead["subtitle"] else ""}</h2>'
+                      f'{tiles(pages, posters)}</section>')
     body = f"""<header class="hero"><div class="wrap hero-grid">
 <img class="hero-logo" src="/assets/img/f3-logo-white.svg" width="160" height="160" alt="F3 Nation logo">
 <div>
 <p class="eyebrow">F3 Nation</p>
 <h1>QSource</h1>
-<p class="sub">The F3 manual of leadership: getting right, living right, leading right and leaving right.</p>
+<p class="sub">{esc(intro["subtitle"])}</p>
 <form class="hero-search" action="/search/" method="get" role="search">
 <label class="visually-hidden" for="q">Search QSource</label>
 <input id="q" name="q" type="search" placeholder="Search QSource" autocomplete="off">
@@ -329,30 +346,20 @@ def home_page(eds):
 </div>
 </div></header>
 <div class="wrap">
-<section class="home-section"><h2>Choose a version</h2>
-<p class="lede">QSource has been published in more than one version. Each is reproduced here exactly as written and clearly labelled, so you can read the original and compare.</p>
-<div class="ed-grid">{cards}</div>
-<p class="more"><a href="/versions/">About these versions &rarr;</a> &nbsp;·&nbsp; <a href="/about-the-author/">About the author &rarr;</a></p>
-</section></div>"""
-    return "/", page("QSource — The F3 Manual Of Leadership", body,
-                     "QSource, the F3 leadership manual, in its original 2017 and 2018 versions.", "/")
-
-
-def versions_page(eds):
-    rows = []
-    for e in eds:
-        rows.append(f'<tr><th scope="row"><a href="/{e["id"]}/">{esc(e["short"])}</a></th><td><i>{esc(e["title"])}</i></td><td>{len(e["sections"])}</td><td>{esc(e["note"])}</td></tr>')
-    body = f"""<div class="wrap narrow"><h1>About these versions</h1>
-<p>Every page on this site says which version its text comes from. The text is reproduced exactly as it appears in that version: wording, capitalization and punctuation are unchanged. Only page layout (line breaks and page numbers) has been removed.</p>
-<p><b>Mistakes are kept on purpose.</b> Misspellings, typos and slips in the originals (for example &ldquo;Ecclesiastics 4:12&rdquo; or &ldquo;TGalations 5:22-23&rdquo;) are part of the author&rsquo;s voice and are preserved exactly as written. Please do not correct them.</p>
-<div class="table-wrap"><table class="versions"><thead><tr><th>Version</th><th>Title</th><th>Sections</th><th>Notes</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-<h2>How the versions differ</h2>
-<p>The <b>2017 Handbook</b> came first (the PDF was saved in January 2017). It opens with a StartEx introduction (QSource, Groups, Leadership Development Process, Four Quadrants), begins Quadrant 1 with a QPoint on the Q himself, and covers all four quadrants, including <i>Group Leadership</i> and <i>Legacy</i>. Each QPoint has a Statement, Scripture, Socratic questions, a Synthesis and a Spur.</p>
-<p>The <b>2018 Manual</b> (May 2018) reworks the opening into a five-part Foundation (Disruption, Language, Group, LDP, Preparedness), renames the first two quadrants <i>Get Right</i> and <i>Live Right</i>, and covers those two quadrants only. It adds red highlighting for new terms and an appendix lexicon. The 2025 web edits on f3nation.com were made from this text.</p>
-<p>Where the same QPoint appears in more than one version, its page links to the others under <i>This section in other versions</i>.</p>
+<aside class="book">
+<a href="{BOOK_URL}"><img src="{BOOK_COVER}" alt="Cover of QSource: The F3 Manual of Virtuous Leadership, by David &ldquo;Dredd&rdquo; Redding" width="691" height="1033"></a>
+<div><p class="eyebrow">The book</p><h2>QSource: The F3 Manual of Virtuous Leadership</h2>
+<p>Every QPoint from Foundations to Leave Right, in print.</p>
+<a class="button" href="{BOOK_URL}">Click here to buy on Amazon</a></div>
+</aside>
+{"".join(groups)}
+<article class="essay intro" data-pagefind-body>
+<h2 data-pagefind-meta="title:QSource">About QSource</h2>
+{render(intro_bl)}
+</article>
 </div>"""
-    return "/versions/", page("About these versions — QSource", body, "Which versions of QSource are on this site and how they differ.", "/versions/",
-                              crumbs_html([("QSource", "/"), ("Versions", None)]))
+    return "/", page("QSource — The F3 Manual of Virtuous Leadership", body,
+                     "QSource, the F3 Manual of Virtuous Leadership: Foundations, Get Right, Live Right, Lead Right and Leave Right.", "/")
 
 
 def search_page():
@@ -360,9 +367,9 @@ def search_page():
             '<script src="/pagefind/pagefind-ui.js"></script>\n')
     body = """<div class="wrap narrow search-page">
 <h1>Search QSource</h1>
-<p class="lede">Search every section of both versions, the lexicon and the author page.</p>
+<p class="lede">Search the text of every QSource page, including the Socratic questions and Spurs.</p>
 <div id="search"></div>
-<noscript><p>Search needs JavaScript. You can browse the <a href="/2017/">2017 Handbook</a> or the <a href="/2018/">2018 Manual</a> instead.</p></noscript>
+<noscript><p>Search needs JavaScript. You can browse from the <a href="/">home page</a> instead.</p></noscript>
 </div>
 <script>
 window.addEventListener("DOMContentLoaded", function () {
@@ -382,40 +389,93 @@ window.addEventListener("DOMContentLoaded", function () {
                             crumbs_html([("QSource", "/"), ("Search", None)]), head)
 
 
+def forward_page(path, to):
+    """Small page that sends an old address on to its new one."""
+    return path, f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved — QSource</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{BASE_URL}{to}">
+<meta http-equiv="refresh" content="0; url={to}"></head>
+<body><p>This page has moved to <a href="{to}">{BASE_URL}{to}</a>.</p></body></html>
+"""
+
+
+def old_edition_forwards(by_name):
+    """/2017/... and /2018/... (the earlier editions) -> matching new page."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("old", os.path.join(ROOT, "scripts", "build_2017_2018.py"))
+    old = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(old)
+    group_home = {"I": "/", "EndEx": "/", "F": "/foundations/", "Q1": "/get-right/",
+                  "Q2": "/live-right/", "Q3": "/lead-right-q3/", "Q4": "/leave-right/"}
+    out = [forward_page("/versions/", "/"), forward_page("/about-the-author/", "/")]
+    for e in old.load_editions():
+        out.append(forward_page(f'/{e["id"]}/', "/"))
+        if e.get("lexicon"):
+            out.append(forward_page(f'/{e["id"]}/lexicon/', "/"))
+        for s in e["sections"]:
+            new = by_name.get(squash(s["key"]))
+            to = f'/{new["slug"]}/' if new else group_home.get(s["group_id"], "/")
+            out.append(forward_page(f'/{e["id"]}/{s["slug"]}/', to))
+    return out
+
+
+def squash(name):
+    return re.sub(r"[^A-Z0-9]", "", name.upper())
+
+
 def write(path, text):
-    out = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
+    out = os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(text)
 
 
 def main():
-    eds = load_editions()
-    for e in eds:
-        d = os.path.join(ROOT, e["id"])
-        if os.path.isdir(d):
-            shutil.rmtree(d)
-    pages = [home_page(eds), versions_page(eds), author_page(eds), search_page()]
-    for e in eds:
-        pages.append(toc_page(e))
-        if e.get("lexicon_rows"):
-            pages.append(lexicon_page(e, eds))
-        for i in range(len(e["sections"])):
-            pages.append(section_page(e, i, eds))
+    all_pages = [read_page(os.path.join(CONTENT, f)) for f in sorted(os.listdir(CONTENT)) if f.endswith(".md")]
+    intro = next(p for p in all_pages if p["slug"] == "q-source")
+    qpages = sorted((p for p in all_pages if p is not intro), key=lambda p: ref_key(p["ref"]))
+    by_section = {s["name"]: [] for s in SECTIONS}
+    sec_of = {}
+    for p in qpages:
+        s = section_of(p)
+        if not s:
+            raise SystemExit(f'{p["slug"]}.md: reference "{p["ref"]}" does not belong to any section')
+        sec_of[p["slug"]] = s
+        by_section[s["name"]].append(p)
+    section_pages = {s["name"]: next((p for p in by_section[s["name"]] if p["ref"] == s["prefix"]), None) for s in SECTIONS}
+    posters = {p["slug"]: first_image(split_study(p["body"])[1]) for p in qpages}
+
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
+
+    pages = [home_page(intro, by_section, posters, section_pages), search_page()]
+    for sec in SECTIONS:
+        if not section_pages[sec["name"]]:
+            pages.append(foundations_page(sec, by_section[sec["name"]], posters))
+    for p in qpages:
+        sec = sec_of[p["slug"]]
+        children = [c for c in by_section[sec["name"]] if c is not p]
+        pages.append(qpoint_page(p, sec, qpages, posters, children))
     for path, text in pages:
         write(path, text)
+    by_name = {squash(p["name"]): p for p in qpages}
+    forwards = old_edition_forwards(by_name)
+    for path, text in forwards:
+        write(path, text)
+
     not_found = page("Page not found — QSource",
-                     '<div class="wrap narrow"><h1>Page not found</h1><p>That page isn’t here. Try the <a href="/">home page</a>, '
-                     '<a href="/search/">search</a>, the <a href="/2017/">2017 Handbook</a> or the <a href="/2018/">2018 Manual</a>.</p></div>',
+                     '<div class="wrap narrow"><h1>Page not found</h1><p>That page isn’t here. Try the <a href="/">home page</a> '
+                     'or <a href="/search/">search</a>.</p></div>',
                      "Page not found.", "/404.html")
-    with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "404.html"), "w", encoding="utf-8") as f:
         f.write(not_found)
-    with open(os.path.join(ROOT, "robots.txt"), "w") as f:
+    with open(os.path.join(OUT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
     urls = "".join(f"<url><loc>{BASE_URL}{p}</loc></url>" for p, _ in pages if p != "/search/")
-    with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
+    with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
-    print(f"wrote {len(pages)} pages")
+    print(f"wrote {len(pages)} pages and {len(forwards)} forwarding pages to public/")
 
 
 if __name__ == "__main__":

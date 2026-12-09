@@ -1,10 +1,11 @@
 # QSource
 
-Static site for QSource, the F3 leadership manual, published at
+Static site for QSource, the F3 Manual of Virtuous Leadership, published at
 **https://qsource.f3nation.com** (Firebase Hosting site `f3-qsource.web.app`,
 project `f3-qsource`). It will move to **https://f3qsource.com** later; see
-[Custom domains](#custom-domains). It presents each version of the text unedited and clearly
-labelled, so readers can compare versions. Plain HTML/CSS, full-text search by
+[Custom domains](#custom-domains). The content is the QSource section of
+f3nation.com, moved here in December 2026 when that site (Genie Rocket) was
+discontinued. Plain HTML/CSS, full-text search by
 [Pagefind](https://pagefind.app/), deployed with Firebase Hosting.
 
 Based on the original site by SoleKIDsRunning
@@ -15,58 +16,59 @@ Based on the original site by SoleKIDsRunning
 ## The text must not be edited
 
 The original wording is the point of this site. Misspellings, typos and slips
-in the source PDFs (e.g. "Ecclesiastics 4:12", "TGalations 5:22-23",
-"12Timothy 2:4") are kept deliberately: they are part of the author's voice.
-Do not correct, normalise or "clean up" anything in `content/`. Only layout
-(line breaks, page numbers, page headers) is removed during conversion.
+are kept deliberately: they are part of the author's voice. Do not correct,
+normalise or "clean up" the text in `content/`.
 
-## Versions on the site
+## Pages
 
-| Path    | Source                                                       |
-|---------|--------------------------------------------------------------|
-| `/2017/` | *QSource: The F3 Leadership Handbook* (PDF saved Jan 2017): StartEx, Q1–Q4, EndEx |
-| `/2018/` | *QSource: The F3 Manual Of Leadership* (PDF created May 2018): Foundation, Q1, Q2, plus the Appendix A lexicon |
+Every page keeps the address it had on f3nation.com, so old links can be
+forwarded by swapping the domain (`f3nation.com/queen` → `/queen/`):
 
-Every section page names its version and links to the same QPoint in the other
-versions (matched by name; see `ALIASES` in `scripts/build.py`).
+| Path | What |
+|------|------|
+| `/` | Home: the Q Source introduction, an index of every QPoint, the book |
+| `/foundations/` | Index of F1–F5 (new; f3nation.com had no such page) |
+| `/disruption/` … `/preparedness/` | Foundations F1–F5 |
+| `/get-right/`, `/live-right/`, `/lead-right-q3/`, `/leave-right/` | The four quadrants (Q1–Q4) |
+| `/drp/`, `/queen/` … `/lizard-building/` | The 46 QPoints |
+| `/search/` | Search |
+
+`/q-source`, `/q-source-index` and `/lead-right` redirect (see
+`firebase.json`).
+
+The earlier editions, the 2017 Handbook and 2018 Manual, are no longer
+published. Their old addresses (`/2017/…`, `/2018/…`, `/versions/`,
+`/about-the-author/`) forward to the matching new page. Their text is still in
+`content/*.json`, and `scripts/build_2017_2018.py` is the build that
+published them.
 
 ## Layout
 
-- `content/*.json`: the text, one record per section, extracted from the PDFs.
-  This is the source of truth for the pages.
-- `scripts/pdf_to_sections.py`: PDF → JSON converter. Text is kept verbatim.
-- `scripts/build.py`: JSON → HTML. Generates `index.html`, `404.html`,
-  `robots.txt`, `sitemap.xml`, `search/`, `versions/`, `about-the-author/`,
-  `2017/` and `2018/`. The page template (header, footer, fonts) is the
-  `page()` function. Old `/2021/` URLs redirect to `/2017/` (see
-  `firebase.json`).
+- `content/qsource/<page>.md`: one file per page. A header (title, subtitle,
+  QSource reference, section, original f3nation.com address) and the text in
+  Markdown. This is the source of truth for the pages.
+- `assets/qsource/`: the posters and other pictures the pages use.
+- `scripts/build.py`: Markdown → HTML, into `public/` (not committed). The
+  page template (header, footer, fonts), the section list and the book link
+  are at the top of the file.
 - `assets/style.css`: the one stylesheet. Brand colours are the variables at
   the top.
-- `assets/img/`: F3 logo (from F3 Nation's own repositories), social-share
-  image, phone icon and the author photo.
-- `pagefind/` (not committed): the search index, built at deploy time.
+- `archive/f3nation-qsource/`: the untouched archive of the f3nation.com pages
+  the content came from (see `archive/README.md`); not published.
+- `scripts/import_f3nation.py`: made `content/qsource/` from that archive
+  (one-time; running it again overwrites edits).
+- `tools/qsource-archive/`: the tool that made the archive.
 
 ## Building locally
 
 ```
-python3 scripts/build.py              # regenerate the HTML
-npx pagefind@1.4.0 --site .           # build the search index (needs Node)
-python3 -m http.server 8000           # then open http://localhost:8000
+python3 scripts/build.py                  # writes the site into public/
+npx pagefind@1.4.0 --site public          # build the search index (needs Node)
+python3 -m http.server 8000 -d public     # then open http://localhost:8000
 ```
 
-The generated pages are not committed (see `.gitignore`): the deploy
-workflows run `build.py` and Pagefind, so the live site always matches
+The deploy workflows run the same steps, so the live site always matches
 `content/` and `scripts/`.
-
-## Regenerating content from the PDFs
-
-```
-pdftohtml -xml -i -q "QSource The F3 Leadership Handbook.pdf" h21   # poppler-utils
-python3 scripts/pdf_to_sections.py h21.xml 2017 > content/2017-handbook.json
-pdftotext -layout "QSource.Quadrants 1+2 (2018).pdf" q18.txt
-python3 scripts/pdf_to_sections.py --glossary q18.txt > content/2018-lexicon.json
-python3 scripts/build.py
-```
 
 ## Deploying
 

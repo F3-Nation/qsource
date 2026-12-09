@@ -3,9 +3,9 @@
 You can do everything below in a web browser on github.com. You don't need to
 install anything. After every change, GitHub rebuilds the site for you.
 
-> **Before changing any QSource text:** the site reproduces the original books
-> exactly, including their typos. Only change wording if the original was
-> copied wrong, not to improve it.
+> **Before changing any QSource text:** the site reproduces QSource exactly as it
+> was published, including its typos. Only change wording if it was copied
+> wrong, not to improve it.
 
 ## How a change goes live
 
@@ -22,34 +22,33 @@ site is not affected.
 
 ## Fix a word or sentence
 
-The words live in three files in the `content` folder:
-
-| File | What's in it |
-|---|---|
-| `content/2017-handbook.json` | the 2017 Handbook |
-| `content/2018-manual.json` | the 2018 Manual |
-| `content/2018-lexicon.json` | the 2018 lexicon (Appendix A) |
+Each page has its own file in the `content/qsource` folder, named after the
+page's address: `queen.md` is https://qsource.f3nation.com/queen/,
+`get-right.md` is the Get Right page, `q-source.md` is the introduction on
+the home page.
 
 1. Open the file on GitHub and click the **pencil** icon (Edit).
 2. Press **Ctrl+F** (**Cmd+F** on a Mac) and search for a few words near the
    change.
-3. Change only the words. Leave the punctuation around them alone: the quote
-   marks `"`, commas, square brackets `[ ]` and tags like `<em>` or `<dfn>`
-   hold the file together.
-4. Save as described above. If the preview link doesn't appear and the
-   pull request shows a red ✗, a quote mark or comma was probably deleted by
-   mistake. Close the pull request and try again.
+3. Change only the words. Leave the symbols alone: `#` at the start of a line
+   makes a heading, `-` a list item, `**…**` bold, and `[text](link)` a link.
+   The lines between the two `---` at the top are the page's title, subtitle
+   and reference number.
+4. Save as described above.
 
-There are no page files to edit: every page is built from these files
-automatically when the site is published.
+The page's poster is the picture just before the "Additional Study Materials"
+heading; everything from that heading down is the column beside the text
+(Socratic, Spur, podcasts, resources).
 
 ## Replace a picture
 
-Pictures are in `assets/img/`:
+Pictures are in two folders. `assets/qsource/` holds the posters and other
+pictures used in the pages (a page file names its pictures, e.g.
+`/assets/qsource/668bfb55….webp`; to swap one, upload a new picture and change
+that name in the page file). `assets/img/` holds the site's own pictures:
 
 | File | Where it shows |
 |---|---|
-| `author.jpg` | About the author page (square photo works best) |
 | `f3-logo-white.svg` | logo in the black header and on the home page |
 | `f3-logo.svg` | logo in the footer and the browser tab icon |
 | `og.png` | preview image when someone shares a link (1200 × 630) |
@@ -77,6 +76,6 @@ give you one) and save as described above.
 ## Change wording around the text (home page, footer, menu)
 
 These are in `scripts/build.py`. Search it for the words you want to change
-(for example "Choose a version" or "leadership manual of"), edit them, and
+(for example "Click here to buy" or "leadership manual of"), edit them, and
 save as above. Change only the words between the quote marks. If you're
 unsure, ask someone comfortable with code to look over the pull request.

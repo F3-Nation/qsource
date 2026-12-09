@@ -1,20 +1,7 @@
 {
   "hosting": {
-    "public": ".",
-    "ignore": [
-      "firebase.json",
-      "scripts/**",
-      "content/**",
-      "sources/**",
-      "tools/**",
-      "archive/**",
-      "README.md",
-      "LICENSE",
-      "EDITING.md",
-      "CLAUDE.md",
-      "**/.*",
-      "**/node_modules/**"
-    ],
+    "public": "public",
+    "ignore": ["**/.*"],
     "cleanUrls": true,
     "trailingSlash": true,
     "headers": [
@@ -24,16 +11,11 @@
       }
     ],
     "redirects": [
-      {
-        "source": "/2021",
-        "destination": "/2017/",
-        "type": 301
-      },
-      {
-        "source": "/2021/:rest*",
-        "destination": "/2017/:rest*",
-        "type": 301
-      }
+      { "source": "/q-source", "destination": "/", "type": 301 },
+      { "source": "/q-source-index", "destination": "/", "type": 301 },
+      { "source": "/lead-right", "destination": "/lead-right-q3/", "type": 301 },
+      { "source": "/2021", "destination": "/2017/", "type": 301 },
+      { "source": "/2021/:rest*", "destination": "/2017/:rest*", "type": 301 }
     ]
   }
 }
