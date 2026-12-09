@@ -213,7 +213,7 @@ CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb")
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
     url = BASE_URL + path
-    nav = "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
+    nav = '<a href="/about/">About</a>' + "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -376,13 +376,26 @@ def home_page(intro, by_section, posters, section_pages, versions_html=""):
 </aside>
 {"".join(groups)}
 {versions_html}
+</div>"""
+    home = ("/", page("QSource — The F3 Manual of Virtuous Leadership", body,
+                      "QSource, the F3 Manual of Virtuous Leadership: Foundations, Get Right, Live Right, Lead Right and Leave Right.", "/"))
+    return home, about_page(intro, intro_bl)
+
+
+def about_page(intro, intro_bl):
+    """The introduction from the f3nation.com Q Source page, linked from the menu."""
+    body = f"""<div class="wrap qp">
+<header class="qp-head"><p class="code">QSource</p><h1>About QSource</h1>
+{f'<p class="subtitle">{esc(intro["subtitle"])}</p>' if intro["subtitle"] else ""}</header>
 <article class="essay intro" data-pagefind-body>
-<h2 data-pagefind-meta="title:QSource">About QSource</h2>
+<span data-pagefind-meta="title:About QSource"></span>
 {render(intro_bl)}
 </article>
+<p class="more about-more"><a href="/versions/">Other versions of QSource &rarr;</a> &nbsp;·&nbsp; <a href="/about-the-author/">About the author &rarr;</a></p>
 </div>"""
-    return "/", page("QSource — The F3 Manual of Virtuous Leadership", body,
-                     "QSource, the F3 Manual of Virtuous Leadership: Foundations, Get Right, Live Right, Lead Right and Leave Right.", "/")
+    path = "/about/"
+    return path, page("About QSource — QSource", body, "What QSource is and how to use it.", path,
+                      crumbs_html([("QSource", "/"), ("About", None)]))
 
 
 def search_page():
@@ -524,7 +537,8 @@ def main():
     eds = old.load_editions()
     earlier = earlier_versions(eds)
     by_name = {squash(p["name"]): p for p in qpages}
-    pages = [home_page(intro, by_section, posters, section_pages, versions_section(eds)), search_page(),
+    home, about = home_page(intro, by_section, posters, section_pages, versions_section(eds))
+    pages = [home, about, search_page(),
              versions_page(eds, len(qpages) + 1)]
     for sec in SECTIONS:
         if not section_pages[sec["name"]]:

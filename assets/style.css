@@ -286,3 +286,4 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
 .top-nav a.f3-link:hover { background: #fff; color: #000; text-decoration: none; }
 .site-footer a.f3-back { color: #fff; margin-left: auto; flex-shrink: 0; }
 @media (max-width: 600px) { .site-footer .wrap { flex-wrap: wrap; } .site-footer a.f3-back { margin-left: 0; } }
+.about-more { font: 15px Inter, system-ui, sans-serif; margin: 32px 0 48px; }
