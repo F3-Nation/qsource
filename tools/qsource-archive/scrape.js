@@ -133,6 +133,7 @@ function extractInPage() {
     for (const a of links) {
       const top = a.closest('li.nav-menu-item, ul.nav-menu > li, nav ul > li');
       const groupA = top && top.querySelector(':scope > a');
+      if ((a.getAttribute('href') || '').includes('#')) continue; // menu headings that only open a submenu
       qnav.push({ href: abs(a.getAttribute('href')), text: text(a), group: groupA && groupA !== a ? text(groupA) : text(a) });
     }
     break;
@@ -193,9 +194,14 @@ function extractInPage() {
   const saved = (document.documentElement.outerHTML.match(/saved from url=\(\d+\)(\S+)/) || [])[1]
     || [...document.childNodes].filter((n) => n.nodeType === 8).map((n) => (n.textContent.match(/saved from url=\(\d+\)(\S+)/) || [])[1]).find(Boolean) || null;
 
+  // A long title can be split over two headings ("ACCOUNTABILITY." /
+  // "TEAM (Q4.8)"); the browser tab title has it whole.
+  let title = h1s[0] || document.title, subtitle = h1s[1] || '';
+  if (!refLike.test(title) && refLike.test(document.title) && h1s.length > 1 && refLike.test(h1s[1])) {
+    title = document.title.trim(); subtitle = h1s[2] || '';
+  }
   return {
-    title: h1s[0] || document.title,
-    subtitle: h1s[1] || '',
+    title, subtitle,
     docTitle: document.title,
     canonical: document.querySelector('link[rel="canonical"]')?.href || '',
     savedFrom: saved,

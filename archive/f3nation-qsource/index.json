@@ -1,0 +1,2338 @@
+{
+  "source": "saved files in /tmp/claude-0/s/626389159481/scratchpad/saved-clean2",
+  "archived_at": "2026-12-09T01:58:14.124Z",
+  "page_count": 51,
+  "qsource_menu_count": 50,
+  "sections": [
+    {
+      "name": "Foundations",
+      "folder": "01-foundations",
+      "pages": 5
+    },
+    {
+      "name": "Get Right",
+      "folder": "02-get-right",
+      "pages": 13
+    },
+    {
+      "name": "Live Right",
+      "folder": "03-live-right",
+      "pages": 8
+    },
+    {
+      "name": "Lead Right",
+      "folder": "04-lead-right",
+      "pages": 13
+    },
+    {
+      "name": "Leave Right",
+      "folder": "05-leave-right",
+      "pages": 11
+    },
+    {
+      "name": "Overview",
+      "folder": "00-overview",
+      "pages": 1
+    }
+  ],
+  "pages": [
+    {
+      "title": "DISRUPTION (F1)",
+      "subtitle": "Disturbance To The Status-quo",
+      "qsource_ref": "F1",
+      "section": "Foundations",
+      "original_url": "https://f3nation.com/disruption",
+      "nav_label": "DISRUPTION (F1)",
+      "nav_group": "FOUNDATIONS",
+      "updated": null,
+      "html_file": "01-foundations/f1-disruption.html",
+      "markdown_file": "01-foundations/f1-disruption.md",
+      "source_file": "Disruption.html",
+      "media_files": [
+        "media/668bedc474ee2ee9d370f178-69b2d5f952.webp",
+        "media/668bee948e395d363cd492ef-d8813fd7b8.png",
+        "media/668bee94350bac439cd9508e-e66a977d3d.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 723,
+      "sections_kept": [
+        "section-IBR-l97im",
+        "section-Bf36x1io-Q"
+      ]
+    },
+    {
+      "title": "LANGUAGE (F2)",
+      "subtitle": "The Lexicon Of Virtuous Leadership",
+      "qsource_ref": "F2",
+      "section": "Foundations",
+      "original_url": "https://f3nation.com/language",
+      "nav_label": "LANGUAGE (F2)",
+      "nav_group": "FOUNDATIONS",
+      "updated": "2025.03.10",
+      "html_file": "01-foundations/f2-language.html",
+      "markdown_file": "01-foundations/f2-language.md",
+      "source_file": "Language.html",
+      "media_files": [
+        "media/668bf38d125af629547cc31a-6580ae1a13.webp",
+        "media/668bf428350bac2520d95576-39459e148f.png",
+        "media/668bf4425181ef053b0cec62-5897631746.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 635,
+      "sections_kept": [
+        "section-BRX1cUBjD",
+        "section-jrgvKJafey"
+      ]
+    },
+    {
+      "title": "GROUP (F3)",
+      "subtitle": "A Voluntary Combination Of Two Or More People",
+      "qsource_ref": "F3",
+      "section": "Foundations",
+      "original_url": "https://f3nation.com/group",
+      "nav_label": "GROUP (F3)",
+      "nav_group": "FOUNDATIONS",
+      "updated": "2025.03.10",
+      "html_file": "01-foundations/f3-group.html",
+      "markdown_file": "01-foundations/f3-group.md",
+      "source_file": "Group.html",
+      "media_files": [
+        "media/668bf4fff8043acd1d45bb16-0bad0e0557.webp",
+        "media/668bf5ee125af622727cc452-ad5db0e72c.png",
+        "media/668bf5ffba223d0d86f80e7b-9e4fcfe2c2.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2322,
+      "sections_kept": [
+        "section-nD8s2gcmX",
+        "section-i-8mZX38My"
+      ]
+    },
+    {
+      "title": "LDP (F4)",
+      "subtitle": "The Process Employed By A Group To Develop New Leaders",
+      "qsource_ref": "F4",
+      "section": "Foundations",
+      "original_url": "https://f3nation.com/ldp",
+      "nav_label": "LDP (F4)",
+      "nav_group": "FOUNDATIONS",
+      "updated": "2025.03.10",
+      "html_file": "01-foundations/f4-ldp.html",
+      "markdown_file": "01-foundations/f4-ldp.md",
+      "source_file": "LDP.html",
+      "media_files": [
+        "media/668bf820ad1e64753c2ea235-42f4afef9c.webp",
+        "media/668bf8b17d25a7d2b748406c-a8bdfd7e18.png",
+        "media/668bf8b1ad1e64043d2ea25e-f1ac2eab3f.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 705,
+      "sections_kept": [
+        "section-jIiL0ges3",
+        "section-0ApnOi59ON"
+      ]
+    },
+    {
+      "title": "PREPAREDNESS (F5)",
+      "subtitle": "Getting Ready For The Expected While Being Ready For The Unexpected",
+      "qsource_ref": "F5",
+      "section": "Foundations",
+      "original_url": "https://f3nation.com/preparedness",
+      "nav_label": "PREPAREDNESS (F5)",
+      "nav_group": "FOUNDATIONS",
+      "updated": "2025.03.0",
+      "html_file": "01-foundations/f5-preparedness.html",
+      "markdown_file": "01-foundations/f5-preparedness.md",
+      "source_file": "Preparedness.html",
+      "media_files": [
+        "media/668bf936f73577296b3b03ee-ff886ffc42.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1202,
+      "sections_kept": [
+        "section-0YTWtN58J",
+        "section-XtcyraT0Sb"
+      ]
+    },
+    {
+      "title": "GET RIGHT (Q1)",
+      "subtitle": "The Pursuit Of Proper Personal Alignment",
+      "qsource_ref": "Q1",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/get-right",
+      "nav_label": "GET RIGHT (Q1)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-get-right.html",
+      "markdown_file": "02-get-right/q1-get-right.md",
+      "source_file": "GET RIGHT (Q1).html",
+      "media_files": [
+        "media/669682d4e1b5597bf17108df-3b1ed69233.webp",
+        "media/669683182477efadd3fec791-0deabb4c1b.png",
+        "media/669683181050125f0ee63a95-50cd93ace9.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 801,
+      "sections_kept": [
+        "section-kzZ-enP9N",
+        "section-WJLAxJg-uC"
+      ]
+    },
+    {
+      "title": "DRP (Q1.1)",
+      "subtitle": "The Daily Commitment To Accelerate Fitness Fellowship And Faith",
+      "qsource_ref": "Q1.1",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/drp",
+      "nav_label": "DRP (Q1.1)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-1-drp.html",
+      "markdown_file": "02-get-right/q1-1-drp.md",
+      "source_file": "DRP.html",
+      "media_files": [
+        "media/668bfa01350bac6b1cd965c3-d324dd23bd.webp",
+        "media/668bfad0ba223da6bff8103f-bd635b2b45.png",
+        "media/668bfad0ad1e6454fb2eb071-e216507067.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-daily-commitments-known-in-f3-as-the-drp-episode-81",
+        "https://soundcloud.com/f3nation/q11-the-drp-episode-34-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1663,
+      "sections_kept": [
+        "section-QRmjYRY7y",
+        "section-qPGks-QVHq"
+      ]
+    },
+    {
+      "title": "KING (Q1.2)",
+      "subtitle": "The Daily Discipline Of Physically Training The Body",
+      "qsource_ref": "Q1.2",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/king",
+      "nav_label": "KING (Q1.2)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-2-king.html",
+      "markdown_file": "02-get-right/q1-2-king.md",
+      "source_file": "KING.html",
+      "media_files": [
+        "media/668bfb5574ee2e67c170f955-c9a9a5f761.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-king-episode-82",
+        "https://soundcloud.com/f3nation/the-king-q12-episode-35-43feet-a-leadership-podcast"
+      ],
+      "word_count": 786,
+      "sections_kept": [
+        "section-KvG3th2co",
+        "section-hWXogcLj0T"
+      ]
+    },
+    {
+      "title": "QUEEN (Q1.3)",
+      "subtitle": "The Daily Discipline Over What Is Put Into The Body",
+      "qsource_ref": "Q1.3",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/queen",
+      "nav_label": "QUEEN (Q1.3)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-3-queen.html",
+      "markdown_file": "02-get-right/q1-3-queen.md",
+      "source_file": "QUEEN (Q1.3).html",
+      "media_files": [
+        "media/tmpoj2rvog6-c7c06ba592.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-queen-episode-83",
+        "https://soundcloud.com/f3nation/the-queen-q13-episode-36-43feet-a-leadership-podcast"
+      ],
+      "word_count": 2020,
+      "sections_kept": [
+        "section-pyM_mNtZ9",
+        "section-mllh9d491M"
+      ]
+    },
+    {
+      "title": "JESTER (Q1.4)",
+      "subtitle": "The Daily Discipline Over The Temptation Of The Flesh That Hinders Acceleration",
+      "qsource_ref": "Q1.4",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/jester",
+      "nav_label": "JESTER (Q1.4)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-4-jester.html",
+      "markdown_file": "02-get-right/q1-4-jester.md",
+      "source_file": "JESTER (Q1.4).html",
+      "media_files": [
+        "media/668c0463ba223d1479f815d4-f8b15571d7.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-jester-episode-84",
+        "https://soundcloud.com/f3nation/the-jester-q14-episode-37-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1703,
+      "sections_kept": [
+        "section-IK6nG9jga",
+        "section-S62GBR-jwp"
+      ]
+    },
+    {
+      "title": "M (Q1.5)",
+      "subtitle": "The Transformative Relationship Between A Man And A Woman",
+      "qsource_ref": "Q1.5",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/m",
+      "nav_label": "M (Q1.5)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.10",
+      "html_file": "02-get-right/q1-5-m.html",
+      "markdown_file": "02-get-right/q1-5-m.md",
+      "source_file": "M (Q1.5).html",
+      "media_files": [
+        "media/668c0594ad1e64490a2eba16-e768478cef.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-m-episode-86",
+        "https://soundcloud.com/f3nation/the-m-q15-episode-38-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1564,
+      "sections_kept": [
+        "section-RhpvGUpr7",
+        "section-z3AmWc3_l6"
+      ]
+    },
+    {
+      "title": "SHORTIES (Q1.6)",
+      "subtitle": "The Sacrificial Relationship Between A Man And His Children",
+      "qsource_ref": "Q1.6",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/shorties",
+      "nav_label": "SHORTIES (Q1.6)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.11",
+      "html_file": "02-get-right/q1-6-shorties.html",
+      "markdown_file": "02-get-right/q1-6-shorties.md",
+      "source_file": "SHORTIES (Q1.6).html",
+      "media_files": [
+        "media/668c083a8e395d4910d4b061-bd5b891112.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-shorties-episode-87",
+        "https://soundcloud.com/f3nation/shorties-q16-episode-39-43feet-a-leadership-podcast"
+      ],
+      "word_count": 537,
+      "sections_kept": [
+        "section-1gY8aucbf",
+        "section-fpg8AI51lJ"
+      ]
+    },
+    {
+      "title": "SHIELD LOCK (Q1.7)",
+      "subtitle": "The Horizontal Relationship Between Men",
+      "qsource_ref": "Q1.7",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/shield-lock",
+      "nav_label": "SHIELD LOCK (Q1.7)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.11",
+      "html_file": "02-get-right/q1-7-shield-lock.html",
+      "markdown_file": "02-get-right/q1-7-shield-lock.md",
+      "source_file": "SHIELD LOCK (Q1.7).html",
+      "media_files": [
+        "media/668c095df8cd221ee19dea78-3a83a56467.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-1st-virtual-43f-podcast-talking-shield-lock-episode-89",
+        "https://soundcloud.com/f3nation/shield-lock-q17-episode-40-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1471,
+      "sections_kept": [
+        "section-ja1KfUBiR",
+        "section-tdXpNtmSVN"
+      ]
+    },
+    {
+      "title": "WHETSTONE (Q1.8)",
+      "subtitle": "The Vertical Relationship Between Men",
+      "qsource_ref": "Q1.8",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/whetstone",
+      "nav_label": "WHETSTONE (Q1.8)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.11",
+      "html_file": "02-get-right/q1-8-whetstone.html",
+      "markdown_file": "02-get-right/q1-8-whetstone.md",
+      "source_file": "WHETSTONE (Q1.8).html",
+      "media_files": [
+        "media/668c0bda0ec020a08ce136c8-2d439aa0fe.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-dredd-and-dark-helmet-talking-whetstones-episode-90",
+        "https://soundcloud.com/f3nation/whetstone-q18-episode-41-43feet-a-leadership-podcast"
+      ],
+      "word_count": 980,
+      "sections_kept": [
+        "section-M9lZ0k6ef",
+        "section-doFxoAvoBI"
+      ]
+    },
+    {
+      "title": "MAMMON (Q1.9)",
+      "subtitle": "The Sustaining Relationship Between A Man And His Work",
+      "qsource_ref": "Q1.9",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/mammon",
+      "nav_label": "MAMMON (Q1.9)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.13",
+      "html_file": "02-get-right/q1-9-mammon.html",
+      "markdown_file": "02-get-right/q1-9-mammon.md",
+      "source_file": "MAMMON (Q1.9).html",
+      "media_files": [
+        "media/668c0cda7655a821962be96a-3f6ab84faf.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-the-sustaining-relationship-between-a-man-and-his-work-episode-91",
+        "https://soundcloud.com/f3nation/mammon-q19-episode-42-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1247,
+      "sections_kept": [
+        "section-evGOaO8Vu",
+        "section--ppFn-7uNG"
+      ]
+    },
+    {
+      "title": "PRAYER (Q1.10)",
+      "subtitle": "The Daily Discipline Of Talking With The Creator In Order To Build Faith",
+      "qsource_ref": "Q1.10",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/prayer",
+      "nav_label": "PRAYER (Q1.10)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.13",
+      "html_file": "02-get-right/q1-10-prayer.html",
+      "markdown_file": "02-get-right/q1-10-prayer.md",
+      "source_file": "PRAYER (Q1.10).html",
+      "media_files": [
+        "media/668c0db75181ef1f5f0cfce5-659962a6bd.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-q-point-prayer-and-a-little-tiger-king-chatter-episode-92",
+        "https://soundcloud.com/f3nation/prayer-q110-episode-43-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1852,
+      "sections_kept": [
+        "section-RPAEgkv29",
+        "section-kYpWWzDi7S"
+      ]
+    },
+    {
+      "title": "STUDY (Q1.11)",
+      "subtitle": "The Daily Exploration Into The Foundations Of Faith",
+      "qsource_ref": "Q1.11",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/study",
+      "nav_label": "STUDY (Q1.11)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.13",
+      "html_file": "02-get-right/q1-11-study.html",
+      "markdown_file": "02-get-right/q1-11-study.md",
+      "source_file": "STUDY (Q1.11).html",
+      "media_files": [
+        "media/668c0e78ad1e6416782ec01a-2eba083621.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/study-q111-episode-44-43feet-a-leadership-podcast"
+      ],
+      "word_count": 2231,
+      "sections_kept": [
+        "section-slooAW8EY",
+        "section-0U3OunUjOq"
+      ]
+    },
+    {
+      "title": "MEETING (Q1.12)",
+      "subtitle": "The Public Manifestation Of Faith",
+      "qsource_ref": "Q1.12",
+      "section": "Get Right",
+      "original_url": "https://f3nation.com/meeting",
+      "nav_label": "MEETING (Q1.12)",
+      "nav_group": "GET RIGHT (Q1)",
+      "updated": "2025.03.13",
+      "html_file": "02-get-right/q1-12-meeting.html",
+      "markdown_file": "02-get-right/q1-12-meeting.md",
+      "source_file": "MEETING (Q1.12).html",
+      "media_files": [
+        "media/668c0f49f73577e8aa3b114f-ab3e8a08d2.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-dredd-and-dark-helmet-talking-q112-meeting-episode-93",
+        "https://soundcloud.com/f3nation/meeting-q112-episode-45-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1208,
+      "sections_kept": [
+        "section-EXgg8BlDA",
+        "section--6bqSQsNXx"
+      ]
+    },
+    {
+      "title": "LIVE RIGHT (Q2)",
+      "subtitle": "The Dedication To Purposefulness",
+      "qsource_ref": "Q2",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/live-right",
+      "nav_label": "LIVE RIGHT (02)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": "2025.03.13",
+      "html_file": "03-live-right/q2-live-right.html",
+      "markdown_file": "03-live-right/q2-live-right.md",
+      "source_file": "LIVE RIGHT (Q2).html",
+      "media_files": [
+        "media/66967f87e1b5590f227104f9-bc02eede07.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1078,
+      "sections_kept": [
+        "section-6ZhbDviXM",
+        "section-u97REwAIPE"
+      ]
+    },
+    {
+      "title": "IMPACT (Q2.1)",
+      "subtitle": "Forcible Contact To Strong Effect",
+      "qsource_ref": "Q2.1",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/impact",
+      "nav_label": "IMPACT (Q2.1)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": "2025.04.01",
+      "html_file": "03-live-right/q2-1-impact.html",
+      "markdown_file": "03-live-right/q2-1-impact.md",
+      "source_file": "IMPACT (Q2.1).html",
+      "media_files": [
+        "media/668c10457655a87c8b2becf5-b97b1f1ee5.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-impact-as-forcible-contact-to-strong-effect-episode-95",
+        "https://soundcloud.com/f3nation/impact-q21-episode-47-43feet-a-leadership-podcast"
+      ],
+      "word_count": 913,
+      "sections_kept": [
+        "section-OtNERGQSF",
+        "section-0jk4J-PNcd"
+      ]
+    },
+    {
+      "title": "INFLUENCE (Q2.2)",
+      "subtitle": "Igniting A Palpable Desire For Movement",
+      "qsource_ref": "Q2.2",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/influence",
+      "nav_label": "INFLUENCE (Q2.2)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": "2025.04.01",
+      "html_file": "03-live-right/q2-2-influence.html",
+      "markdown_file": "03-live-right/q2-2-influence.md",
+      "source_file": "INFLUENCE (Q2.2).html",
+      "media_files": [
+        "media/668c1238f73577050c3b12ef-19124eeb98.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-influence-episode-96",
+        "https://soundcloud.com/f3nation/influence-q22-episode-48-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1281,
+      "sections_kept": [
+        "section-Ay7-UHsOS",
+        "section-Ecy31JASSO"
+      ]
+    },
+    {
+      "title": "MISSIONALITY (Q2.3)",
+      "subtitle": "Serving In The High Impact Zone",
+      "qsource_ref": "Q2.3",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/missionality",
+      "nav_label": "MISSIONALITY (Q2.3)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": "2025.04.01",
+      "html_file": "03-live-right/q2-3-missionality.html",
+      "markdown_file": "03-live-right/q2-3-missionality.md",
+      "source_file": "MISSIONALITY (Q2.3).html",
+      "media_files": [
+        "media/668c13da7655a83b3e2bee80-0f38124116.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-serving-in-the-high-impact-zone-through-missionality-episode-97",
+        "https://soundcloud.com/f3nation/missionality-q23-episode-49-43feet-a-leadership-podcast"
+      ],
+      "word_count": 2519,
+      "sections_kept": [
+        "section-hC18fIWGu",
+        "section-1txszFSzRU"
+      ]
+    },
+    {
+      "title": "POSITIVE HABIT TRANSFER (Q2.4)",
+      "subtitle": "Ingraining Advantageous Tendencies In Others",
+      "qsource_ref": "Q2.4",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/pht",
+      "nav_label": "POSITIVE HABIT TRANSFER (Q2.4)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": null,
+      "html_file": "03-live-right/q2-4-pht.html",
+      "markdown_file": "03-live-right/q2-4-pht.md",
+      "source_file": "POSITIVE HABIT TRANSFER (Q2.4).html",
+      "media_files": [
+        "media/668c154f350bac809ed978f1-b9945a3a9d.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-a-leadership-podcast-talking-positive-habit-transfer-episode-98",
+        "https://soundcloud.com/f3nation/positive-habit-transfer-pht-q24-episode-50-43feet-a-leadership-podcast"
+      ],
+      "word_count": 2762,
+      "sections_kept": [
+        "section-GNj7aQXxg",
+        "section-WA9OFfRlxR"
+      ]
+    },
+    {
+      "title": "ACCOUNTABILITY (Q2.5)",
+      "subtitle": "Submission To Standard Through Enforcement and Consequence",
+      "qsource_ref": "Q2.5",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/accountability",
+      "nav_label": "ACCOUNTABILITY (Q2.5)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": null,
+      "html_file": "03-live-right/q2-5-accountability.html",
+      "markdown_file": "03-live-right/q2-5-accountability.md",
+      "source_file": "ACCOUNTABILITY (Q2.5).html",
+      "media_files": [
+        "media/668c1991e7906ceb4afd26c7-963a0a2ae4.webp",
+        "media/668c1ca3f7357716633b2889-e64f77f9a8.png",
+        "media/668c1ca3125af6da677d1168-e677d66ffd.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-accountability-episode-99",
+        "https://soundcloud.com/f3nation/accountability-q25-episode-51-43feet-a-leadership-podcast"
+      ],
+      "word_count": 3361,
+      "sections_kept": [
+        "section-cf2YohvxC",
+        "section-kQwZO5i3E9"
+      ]
+    },
+    {
+      "title": "CORRECTION (Q2.6)",
+      "subtitle": "Zealously Advocating For Shared Virtue",
+      "qsource_ref": "Q2.6",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/correction",
+      "nav_label": "CORRECTION (Q2.6)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": null,
+      "html_file": "03-live-right/q2-6-correction.html",
+      "markdown_file": "03-live-right/q2-6-correction.md",
+      "source_file": "CORRECTION (Q2.6).html",
+      "media_files": [
+        "media/668c2052ba223dc568f8578c-015a49df5a.webp",
+        "media/668c234c7d25a781b64883e0-5eaa3c87ce.png",
+        "media/668c234cf7357717d03b3885-8b4df5d8e7.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-celebrating-episode-100-with-a-live-show-episode-100",
+        "https://soundcloud.com/f3nation/correction-q26-episode-52-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1904,
+      "sections_kept": [
+        "section-jRLvYNW6N",
+        "section-AV7-9mN-is"
+      ]
+    },
+    {
+      "title": "TARGETING (Q2.7)",
+      "subtitle": "Initiating Missionality In Others",
+      "qsource_ref": "Q2.7",
+      "section": "Live Right",
+      "original_url": "https://f3nation.com/targeting",
+      "nav_label": "TARGETING (Q2.7)",
+      "nav_group": "LIVE RIGHT (02)",
+      "updated": null,
+      "html_file": "03-live-right/q2-7-targeting.html",
+      "markdown_file": "03-live-right/q2-7-targeting.md",
+      "source_file": "TARGETING (Q2.7).html",
+      "media_files": [
+        "media/668c24000ec0206d26e179db-6c23157022.webp",
+        "media/668c249027bf074994d1b993-d60ca641a5.png",
+        "media/668c2490f735770e083b3a9f-6be07b6e7a.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": true,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/43-feet-doah-and-dredd-talking-leadership-and-targeting-episode-101",
+        "https://soundcloud.com/f3nation/targeting-q27-episode-53-43feet-a-leadership-podcast"
+      ],
+      "word_count": 1483,
+      "sections_kept": [
+        "section-FTtIFEuKa",
+        "section-ooSCtI14-n"
+      ]
+    },
+    {
+      "title": "LEAD RIGHT (Q3)",
+      "subtitle": "The Practice Of Virtuous Leadership",
+      "qsource_ref": "Q3",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/lead-right-q3",
+      "nav_label": "LEAD RIGHT (03)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-lead-right-q3.html",
+      "markdown_file": "04-lead-right/q3-lead-right-q3.md",
+      "source_file": "LEAD RIGHT (Q3).html",
+      "media_files": [
+        "media/66968447e1b5594b53710a4c-451184a30e.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1908,
+      "sections_kept": [
+        "section-4TMSuvd0t",
+        "section-BQW2om4e-H"
+      ]
+    },
+    {
+      "title": "SHARED LEADERSHIP (Q3.1)",
+      "subtitle": "Influence Through Combination",
+      "qsource_ref": "Q3.1",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/shared-leadership",
+      "nav_label": "SHARED LEADERSHIP (Q3.1)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-1-shared-leadership.html",
+      "markdown_file": "04-lead-right/q3-1-shared-leadership.md",
+      "source_file": "SHARED LEADERSHIP (Q3.1).html",
+      "media_files": [
+        "media/668c25ee74ee2edb77717383-02e67508cf.webp",
+        "media/668c26568e395da207d4f6d0-29a1a2352d.webp",
+        "media/668c26567d25a71a364885c6-8afdd4e617.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2109,
+      "sections_kept": [
+        "section-bYh4zhZiU",
+        "section-ice44foXoA"
+      ]
+    },
+    {
+      "title": "MUTUAL COMPETENCE (Q3.2)",
+      "subtitle": "The General Alignment Of Skill Within A Shared Leadership Team",
+      "qsource_ref": "Q3.2",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/mutual-competence",
+      "nav_label": "MUTUAL COMPETENCE (Q3.2)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-2-mutual-competence.html",
+      "markdown_file": "04-lead-right/q3-2-mutual-competence.md",
+      "source_file": "MUTUAL COMPETENCE (Q3.2).html",
+      "media_files": [
+        "media/668c2731f8043aa6b346257e-4e11763223.webp",
+        "media/668c273174ee2e5d5071765d-a2ea36353f.png",
+        "media/668c2731ad1e640e662edd2f-44a54257a0.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1500,
+      "sections_kept": [
+        "section-I5FFayt6f",
+        "section-9d_-D66_r6"
+      ]
+    },
+    {
+      "title": "TRUST (Q3.3)",
+      "subtitle": "Reliance Between Team Members",
+      "qsource_ref": "Q3.3",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/trust",
+      "nav_label": "TRUST (Q3.3)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-3-trust.html",
+      "markdown_file": "04-lead-right/q3-3-trust.md",
+      "source_file": "TRUST (Q3.3).html",
+      "media_files": [
+        "media/668c28c4f73577c83c3b41e4-7f35350881.webp",
+        "media/668c28c4ad1e6441862ee15c-88578be817.png",
+        "media/668c28c40ec020de12e17e56-53f0555bdd.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1239,
+      "sections_kept": [
+        "section-_jtggZwc1",
+        "section-djiyg10FeK"
+      ]
+    },
+    {
+      "title": "VISION (Q3.4)",
+      "subtitle": "Recognizing Advantage And The Movement Required To Achieve It",
+      "qsource_ref": "Q3.4",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/vision",
+      "nav_label": "VISION (Q3.4)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-4-vision.html",
+      "markdown_file": "04-lead-right/q3-4-vision.md",
+      "source_file": "VISION (Q3.4).html",
+      "media_files": [
+        "media/668c29b98e395d514bd4fbff-af00aa8908.webp",
+        "media/668c29b927bf075647d1c047-bf959d2a20.png",
+        "media/668c29b9ba223d7ebef86996-deca1377e7.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1044,
+      "sections_kept": [
+        "section-bnsEe5koS",
+        "section-0kv167bBrd"
+      ]
+    },
+    {
+      "title": "ARTICULATION (Q3.5)",
+      "subtitle": "Describing Vision To Others",
+      "qsource_ref": "Q3.5",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/articulation",
+      "nav_label": "ARTICULATION (Q3.5)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-5-articulation.html",
+      "markdown_file": "04-lead-right/q3-5-articulation.md",
+      "source_file": "ARTICULATION (Q3.5).html",
+      "media_files": [
+        "media/668c2c4f27bf07f0d7d1c44e-1b07d2ec1b.webp",
+        "media/668c2c4ff8043a643a462b5a-e5c7739caa.png",
+        "media/668c2c4f5181ef1fbd0d5c06-d70d12c06f.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1687,
+      "sections_kept": [
+        "section-8gHc4TCp5",
+        "section-pYVEwZ6HYY"
+      ]
+    },
+    {
+      "title": "PERSUASION (Q3.6)",
+      "subtitle": "The Initiation Of First Movement",
+      "qsource_ref": "Q3.6",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/persuasion",
+      "nav_label": "PERSUASION (Q3.6)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-6-persuasion.html",
+      "markdown_file": "04-lead-right/q3-6-persuasion.md",
+      "source_file": "PERSUASION (Q3.6).html",
+      "media_files": [
+        "media/668c2ede5181ef3cd50d5e90-697d460ca3.webp",
+        "media/668c2ede8e395ddf25d4ff3c-9ff9c9ad73.png",
+        "media/668c2ede04c2f3cb63a3f96b-660dc917a0.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 3414,
+      "sections_kept": [
+        "section-0AHsOou-3",
+        "section-0cEyJUeNzt"
+      ]
+    },
+    {
+      "title": "EXHORTATION (Q3.7)",
+      "subtitle": "Incentivizing The Breach Of Obstacles",
+      "qsource_ref": "Q3.7",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/exhortation",
+      "nav_label": "EXHORTATION (Q3.7)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-7-exhortation.html",
+      "markdown_file": "04-lead-right/q3-7-exhortation.md",
+      "source_file": "EXHORTATION (Q3.7).html",
+      "media_files": [
+        "media/668c301a7d25a71b104893e6-375cf929fe.webp",
+        "media/668c301a7d25a7fca34893e7-b5e8c5db1c.png",
+        "media/668c313fba223d2a38f8724a-95e008f25a.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1523,
+      "sections_kept": [
+        "section-7uRmIDBY-",
+        "section--LIKmgtf6J"
+      ]
+    },
+    {
+      "title": "CANDOR (Q3.8)",
+      "subtitle": "Graciously Telling The Hard Truth And Demanding To Hear It From Others",
+      "qsource_ref": "Q3.8",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/candor",
+      "nav_label": "CANDOR (Q3.8)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-8-candor.html",
+      "markdown_file": "04-lead-right/q3-8-candor.md",
+      "source_file": "CANDOR (Q3.8).html",
+      "media_files": [
+        "media/668c37b75181efdf670d651c-4572762cc1.webp",
+        "media/668c37b7350bac7ccad9e845-6bde80c620.png",
+        "media/668c383dad1e64025d2eecbc-421d3aef3f.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1834,
+      "sections_kept": [
+        "section-6LyFGU-k2",
+        "section-djJ26z8Ajm"
+      ]
+    },
+    {
+      "title": "COMMITMENT (Q3.9)",
+      "subtitle": "Unwavering Loyalty To The Group And Unflinching Determination To Accomplish Its Mission",
+      "qsource_ref": "Q3.9",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/commitment",
+      "nav_label": "COMMITMENT (Q3.9)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-9-commitment.html",
+      "markdown_file": "04-lead-right/q3-9-commitment.md",
+      "source_file": "COMMITMENT (Q3.9).html",
+      "media_files": [
+        "media/668c38a35181ef39710d65d9-a7562faa10.webp",
+        "media/668c38a304c2f33ab9a404c8-535f25ae4f.png",
+        "media/668c38a3ba223d7dd3f87b9e-e5a3403dff.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1912,
+      "sections_kept": [
+        "section-WYXIOJ6us",
+        "section-nBnMC-Ortz"
+      ]
+    },
+    {
+      "title": "CONSISTENCY (Q3.10)",
+      "subtitle": "Unchanging In Nature, Standard Or Effect Over Time",
+      "qsource_ref": "Q3.10",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/consistency",
+      "nav_label": "CONSISTENCY (Q3.10)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-10-consistency.html",
+      "markdown_file": "04-lead-right/q3-10-consistency.md",
+      "source_file": "CONSISTENCY (Q3.10).html",
+      "media_files": [
+        "media/668c39c48e395d5a3ad5119a-7d0daa7fe5.webp",
+        "media/668c39c4f8043af194463900-5961351c43.png",
+        "media/668c39c4f8043a6a69463901-7264d1661d.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1999,
+      "sections_kept": [
+        "section-acH4IG6fy",
+        "section-XFScY9nyGa"
+      ]
+    },
+    {
+      "title": "CONTENTMENT (Q3.11)",
+      "subtitle": "Stability Of Emotion Engendered By The Continual Pursuit Of Joy Rather Than Happiness",
+      "qsource_ref": "Q3.11",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/contentment",
+      "nav_label": "CONTENTMENT (Q3.11)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-11-contentment.html",
+      "markdown_file": "04-lead-right/q3-11-contentment.md",
+      "source_file": "CONTENTMENT (Q3.11).html",
+      "media_files": [
+        "media/668c3d45f7357734023b5fb2-e3b46bba6a.webp",
+        "media/668c3d457d25a76f5b48aee8-03d20dbce8.png",
+        "media/668c3d45350bac78dbd9ec4a-d5b2b09b20.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1825,
+      "sections_kept": [
+        "section-f88oQFazr",
+        "section-PtLKGFLxfV"
+      ]
+    },
+    {
+      "title": "COURAGE (Q3.12)",
+      "subtitle": "Setting Aside Fear To Turn Hardship Into Grace",
+      "qsource_ref": "Q3.12",
+      "section": "Lead Right",
+      "original_url": "https://f3nation.com/courage",
+      "nav_label": "COURAGE (Q3.12)",
+      "nav_group": "LEAD RIGHT (03)",
+      "updated": null,
+      "html_file": "04-lead-right/q3-12-courage.html",
+      "markdown_file": "04-lead-right/q3-12-courage.md",
+      "source_file": "COURAGE (Q3.12).html",
+      "media_files": [
+        "media/668c3de9350bacc07fd9ed58-54f0be7947.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1241,
+      "sections_kept": [
+        "section-kvxD6qF_H",
+        "section-cNHZmk4OUS"
+      ]
+    },
+    {
+      "title": "LEAVE RIGHT (Q4)",
+      "subtitle": "The Construction Of Legacy",
+      "qsource_ref": "Q4",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/leave-right",
+      "nav_label": "LEAVE RIGHT (04)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-leave-right.html",
+      "markdown_file": "05-leave-right/q4-leave-right.md",
+      "source_file": "LEAVE RIGHT (Q4).html",
+      "media_files": [
+        "media/66968127fe542b15b03f825b-41c29a546b.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2664,
+      "sections_kept": [
+        "section-Wclsswe8T",
+        "section-619lcBNqiV"
+      ]
+    },
+    {
+      "title": "SUA SPONTE LEADER (Q4.1)",
+      "subtitle": "A Man Who Has Been Freed To Lead",
+      "qsource_ref": "Q4.1",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/sua",
+      "nav_label": "SUA SPONTE LEADER (Q4.1)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-1-sua.html",
+      "markdown_file": "05-leave-right/q4-1-sua.md",
+      "source_file": "SUA SPONTE LEADER.html",
+      "media_files": [
+        "media/668c3e9b04c2f3727fa40bd2-e8526a890b.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 3044,
+      "sections_kept": [
+        "section-dAv8pGRC1",
+        "section-sjvzv4ggdk"
+      ]
+    },
+    {
+      "title": "SCHOOLING (Q4.2)",
+      "subtitle": "The Phase Of An LDP During Which Formal Leadership Training Is Provided",
+      "qsource_ref": "Q4.2",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/schooling",
+      "nav_label": "SCHOOLING (Q4.2)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-2-schooling.html",
+      "markdown_file": "05-leave-right/q4-2-schooling.md",
+      "source_file": "SCHOOLING (Q4.2).html",
+      "media_files": [
+        "media/668c40d8350bacb39cd9f1bb-cb5684fab0.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1712,
+      "sections_kept": [
+        "section-iuLPu0JQM",
+        "section-AtkyC9kYv-"
+      ]
+    },
+    {
+      "title": "APPRENTICESHIP (Q4.3)",
+      "subtitle": "The Phase Of The LDP Within Which Positive Habit Transfer Takes Place",
+      "qsource_ref": "Q4.3",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/apprenticeship",
+      "nav_label": "APPRENTICESHIP (Q4.3)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-3-apprenticeship.html",
+      "markdown_file": "05-leave-right/q4-3-apprenticeship.md",
+      "source_file": "APPRENTICESHIP (Q4.3).html",
+      "media_files": [
+        "media/668c41608e395dc478d52466-2fad6a626c.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2459,
+      "sections_kept": [
+        "section-zkmQCTlEG",
+        "section-ym6wDl4pZ5"
+      ]
+    },
+    {
+      "title": "OPPORTUNITY (Q4.4)",
+      "subtitle": "A Position Within A Group That Provides The Holder With Leadership Experience As Part Of An LDP",
+      "qsource_ref": "Q4.4",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/opp",
+      "nav_label": "OPPORTUNITY (Q4.4)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-4-opp.html",
+      "markdown_file": "05-leave-right/q4-4-opp.md",
+      "source_file": "OPPORTUNITY (Q4.4).html",
+      "media_files": [
+        "media/668c42e2f73577a6173b672f-633d6bb92c.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 3483,
+      "sections_kept": [
+        "section-fU4rQHEuw",
+        "section-u0tg9X-DQl"
+      ]
+    },
+    {
+      "title": "FAILURE (Q4.5)",
+      "subtitle": "An Undesirable Outcome That Builds The Leadership Foundation",
+      "qsource_ref": "Q4.5",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/failure",
+      "nav_label": "FAILURE (Q4.5)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-5-failure.html",
+      "markdown_file": "05-leave-right/q4-5-failure.md",
+      "source_file": "FAILURE (Q4.5).html",
+      "media_files": [
+        "media/668c4391ad1e6462142ef9ad-6d1ae8ecd9.png"
+      ],
+      "has_socratic": false,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1926,
+      "sections_kept": [
+        "section-nGBNML0cT",
+        "section-mCCQSLRskd"
+      ]
+    },
+    {
+      "title": "TEAM DEVELOPMENT (Q4.6)",
+      "subtitle": "The Formation And Deployment Of A Dynamic Team",
+      "qsource_ref": "Q4.6",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/team-development",
+      "nav_label": "TEAM DEVELOPMENT (Q4.6)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-6-team-development.html",
+      "markdown_file": "05-leave-right/q4-6-team-development.md",
+      "source_file": "TEAM DEVELOPMENT (Q4.6).html",
+      "media_files": [
+        "media/668c443df8043a0c1b46548c-2ba54acc3b.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2032,
+      "sections_kept": [
+        "section-m8hs32wXR",
+        "section-SkPiwSNv68"
+      ]
+    },
+    {
+      "title": "EQUIPPING (Q4.7)",
+      "subtitle": "Matching A Team’s Members To Its Mission",
+      "qsource_ref": "Q4.7",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/equip",
+      "nav_label": "EQUIPPING (Q4.7)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-7-equip.html",
+      "markdown_file": "05-leave-right/q4-7-equip.md",
+      "source_file": "EQUIPPING (Q4.7).html",
+      "media_files": [
+        "media/668d26f066cf9042e5bbc208-7e137f4363.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1535,
+      "sections_kept": [
+        "section-FG_gDnRGC",
+        "section-3o1nj8vdpW"
+      ]
+    },
+    {
+      "title": "ACCOUNTABILITY.TEAM (Q4.8)",
+      "subtitle": "Setting And Maintaining High Standards Within The Team",
+      "qsource_ref": "Q4.8",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/accountability-team",
+      "nav_label": "ACCOUNTABILITY.TEAM (Q4.8)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-8-accountability-team.html",
+      "markdown_file": "05-leave-right/q4-8-accountability-team.md",
+      "source_file": "ACCOUNTABILITY.TEAM (Q4.8).html",
+      "media_files": [
+        "media/668d27cb68403e237992b736-acacc881b8.webp",
+        "media/668d27cb8e395d2680d65db3-5c7ac48205.png",
+        "media/668d27cb74ee2e46b172faf8-e3ce0dce63.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 1708,
+      "sections_kept": [
+        "section-tc4Z8iRt-",
+        "section-dSAIdXWPm0"
+      ]
+    },
+    {
+      "title": "MISSIONALITY.TEAM (Q4.9)",
+      "subtitle": "Prioritizing Team Mission Accomplishment",
+      "qsource_ref": "Q4.9",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/missionality-team",
+      "nav_label": "MISSIONALITY.TEAM (Q4.9)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-9-missionality-team.html",
+      "markdown_file": "05-leave-right/q4-9-missionality-team.md",
+      "source_file": "MISSIONALITY.TEAM (Q4.9).html",
+      "media_files": [
+        "media/668d2f200ec0200a43e2e970-36bec2f99d.webp",
+        "media/668d2f2068403e032292bb4b-846f917051.png",
+        "media/668d2f208e395de563d66106-b26d4bf250.png"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2070,
+      "sections_kept": [
+        "section-jqZYyToTv",
+        "section-k47DueDoCD"
+      ]
+    },
+    {
+      "title": "LIZARD BUILDING (Q4.10)",
+      "subtitle": "The Building Of Effective Organizations",
+      "qsource_ref": "Q4.10",
+      "section": "Leave Right",
+      "original_url": "https://f3nation.com/lizard-building",
+      "nav_label": "LIZARD BUILDING (Q4.10)",
+      "nav_group": "LEAVE RIGHT (04)",
+      "updated": null,
+      "html_file": "05-leave-right/q4-10-lizard-building.html",
+      "markdown_file": "05-leave-right/q4-10-lizard-building.md",
+      "source_file": "LIZARD BUILDING (Q4.10).html",
+      "media_files": [
+        "media/668d308374ee2e2ccb730295-fde0470a4f.webp"
+      ],
+      "has_socratic": true,
+      "has_spur": true,
+      "has_podcasts_heading": false,
+      "podcast_links": [],
+      "word_count": 2899,
+      "sections_kept": [
+        "section-9VqWwdQbi",
+        "section-eaY4Eg2PRT"
+      ]
+    },
+    {
+      "title": "Q SOURCE",
+      "subtitle": "The F3 Manual",
+      "qsource_ref": null,
+      "section": "Overview",
+      "original_url": "https://f3nation.com/q-source",
+      "nav_label": null,
+      "nav_group": null,
+      "updated": "2025.03.10",
+      "html_file": "00-overview/q-source.html",
+      "markdown_file": "00-overview/q-source.md",
+      "source_file": "Q Source.html",
+      "media_files": [
+        "media/tmpjkj_3wh8-e52f90b6aa.webp",
+        "media/6633bddddbf066d3f638085b-81d45ba9e7.webp",
+        "media/6633bdddb676d4c13c16aa83-7bdefa98b0.webp",
+        "media/668bedc474ee2ee9d370f178-cc79367505.webp",
+        "media/668bf38d125af629547cc31a-0f9ff56485.webp",
+        "media/668bf4fff8043acd1d45bb16-e963b562e7.webp",
+        "media/668bf820ad1e64753c2ea235-999a4df7c2.webp",
+        "media/668bf936f73577296b3b03ee-e5d74be943.webp",
+        "media/6633c86fa943e63a4a22e6d2-7f0ffaffc6.webp",
+        "media/668bfa01350bac6b1cd965c3-6a710c03b3.webp",
+        "media/668bfb5574ee2e67c170f955-d8b520f3d2.webp",
+        "media/tmpoj2rvog6-40f2713e62.webp",
+        "media/668c0463ba223d1479f815d4-8e369f9074.webp",
+        "media/67b663772aa0e96405fbc385-4443e7b9b4.webp",
+        "media/668c083a8e395d4910d4b061-226251995c.webp",
+        "media/668c095df8cd221ee19dea78-91fc1e6aff.webp",
+        "media/668c0bda0ec020a08ce136c8-2c727d8d53.webp",
+        "media/668c0cda7655a821962be96a-d86ace3a84.webp",
+        "media/668c0db75181ef1f5f0cfce5-d20f474f9a.webp",
+        "media/668c0e78ad1e6416782ec01a-cb5eca803d.webp",
+        "media/668c0f49f73577e8aa3b114f-96893419ba.webp",
+        "media/6600e8e45badf302495ab71a-bd56065574.webp",
+        "media/668c10457655a87c8b2becf5-8400409ff9.webp",
+        "media/668c1238f73577050c3b12ef-0c78803470.webp",
+        "media/668c13da7655a83b3e2bee80-12e3d91bb0.webp",
+        "media/668c154f350bac809ed978f1-2ac70389f6.webp",
+        "media/668c1991e7906ceb4afd26c7-9be5db70d0.webp",
+        "media/668c2052ba223dc568f8578c-bcb58aeab6.webp",
+        "media/668c24000ec0206d26e179db-0f646e3f95.webp",
+        "media/tmp3z66siva-264414adfc.webp",
+        "media/668c25ee74ee2edb77717383-a8883e287f.webp",
+        "media/668c2731f8043aa6b346257e-b1b4edb41d.webp",
+        "media/668c28c4f73577c83c3b41e4-faa7c450cb.webp",
+        "media/668c29b98e395d514bd4fbff-65d943bc18.webp",
+        "media/668c2c4f27bf07f0d7d1c44e-35472114a6.webp",
+        "media/668c301af8043ab1464630a1-a2a5a430a9.webp",
+        "media/668c301a7d25a71b104893e6-ca1f3d1066.webp",
+        "media/668c37b75181efdf670d651c-b1cb3628ce.webp",
+        "media/668c38a35181ef39710d65d9-a21fd9086f.webp",
+        "media/668c39c48e395d5a3ad5119a-932ae7adde.webp",
+        "media/668c3d45f7357734023b5fb2-2dcf45d476.webp",
+        "media/668c3de9350bacc07fd9ed58-155c7ba063.webp",
+        "media/6600e8e485c11a6f22c42d03-28665a0001.webp",
+        "media/668c3e9b04c2f3727fa40bd2-5b71c445b8.webp",
+        "media/668c40d8350bacb39cd9f1bb-42964b1da0.webp",
+        "media/668c41608e395dc478d52466-ead43041e3.webp",
+        "media/668c42e2f73577a6173b672f-802c813b52.webp",
+        "media/668c4391ad1e6462142ef9ad-5860d37eea.png",
+        "media/668c443df8043a0c1b46548c-b87761e30f.webp",
+        "media/668d26f066cf9042e5bbc208-e6d13fa8fd.webp",
+        "media/6633c1b1eb1abd611aa6aa04-ff6d955cc5.webp",
+        "media/668d2f200ec0200a43e2e970-0d570759ac.webp",
+        "media/668d308374ee2e2ccb730295-cf80fc6bad.webp",
+        "media/6695d514965c6911d5752cb4-6c1ff91f55.pdf"
+      ],
+      "has_socratic": false,
+      "has_spur": false,
+      "has_podcasts_heading": false,
+      "podcast_links": [
+        "https://soundcloud.com/f3nation",
+        "https://soundcloud.com/f3nation/f3-q-source-disruption-f1"
+      ],
+      "word_count": 567,
+      "sections_kept": [
+        "section-KRH_05uiQ",
+        "section-2JcoPs2xvI"
+      ]
+    }
+  ],
+  "qsource_menu": {
+    "https://f3nation.com/disruption": {
+      "text": "DISRUPTION (F1)",
+      "group": "FOUNDATIONS",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/language": {
+      "text": "LANGUAGE (F2)",
+      "group": "FOUNDATIONS",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/group": {
+      "text": "GROUP (F3)",
+      "group": "FOUNDATIONS",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/ldp": {
+      "text": "LDP (F4)",
+      "group": "FOUNDATIONS",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/preparedness": {
+      "text": "PREPAREDNESS (F5)",
+      "group": "FOUNDATIONS",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/get-right": {
+      "text": "GET RIGHT (Q1)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/drp": {
+      "text": "DRP (Q1.1)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/king": {
+      "text": "KING (Q1.2)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/queen": {
+      "text": "QUEEN (Q1.3)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/jester": {
+      "text": "JESTER (Q1.4)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/m": {
+      "text": "M (Q1.5)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/shorties": {
+      "text": "SHORTIES (Q1.6)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/shield-lock": {
+      "text": "SHIELD LOCK (Q1.7)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/whetstone": {
+      "text": "WHETSTONE (Q1.8)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/mammon": {
+      "text": "MAMMON (Q1.9)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/prayer": {
+      "text": "PRAYER (Q1.10)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/study": {
+      "text": "STUDY (Q1.11)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/meeting": {
+      "text": "MEETING (Q1.12)",
+      "group": "GET RIGHT (Q1)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/live-right": {
+      "text": "LIVE RIGHT (02)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/impact": {
+      "text": "IMPACT (Q2.1)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/influence": {
+      "text": "INFLUENCE (Q2.2)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/missionality": {
+      "text": "MISSIONALITY (Q2.3)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/pht": {
+      "text": "POSITIVE HABIT TRANSFER (Q2.4)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/accountability": {
+      "text": "ACCOUNTABILITY (Q2.5)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/correction": {
+      "text": "CORRECTION (Q2.6)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/targeting": {
+      "text": "TARGETING (Q2.7)",
+      "group": "LIVE RIGHT (02)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/lead-right-q3": {
+      "text": "LEAD RIGHT (03)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/shared-leadership": {
+      "text": "SHARED LEADERSHIP (Q3.1)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/mutual-competence": {
+      "text": "MUTUAL COMPETENCE (Q3.2)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/trust": {
+      "text": "TRUST (Q3.3)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/vision": {
+      "text": "VISION (Q3.4)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/articulation": {
+      "text": "ARTICULATION (Q3.5)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/persuasion": {
+      "text": "PERSUASION (Q3.6)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/exhortation": {
+      "text": "EXHORTATION (Q3.7)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/candor": {
+      "text": "CANDOR (Q3.8)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/commitment": {
+      "text": "COMMITMENT (Q3.9)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/consistency": {
+      "text": "CONSISTENCY (Q3.10)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/contentment": {
+      "text": "CONTENTMENT (Q3.11)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/courage": {
+      "text": "COURAGE (Q3.12)",
+      "group": "LEAD RIGHT (03)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/leave-right": {
+      "text": "LEAVE RIGHT (04)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/sua": {
+      "text": "SUA SPONTE LEADER (Q4.1)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/schooling": {
+      "text": "SCHOOLING (Q4.2)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/apprenticeship": {
+      "text": "APPRENTICESHIP (Q4.3)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/opp": {
+      "text": "OPPORTUNITY (Q4.4)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/failure": {
+      "text": "FAILURE (Q4.5)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/team-development": {
+      "text": "TEAM DEVELOPMENT (Q4.6)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/equip": {
+      "text": "EQUIPPING (Q4.7)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/accountability-team": {
+      "text": "ACCOUNTABILITY.TEAM (Q4.8)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/missionality-team": {
+      "text": "MISSIONALITY.TEAM (Q4.9)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    },
+    "https://f3nation.com/lizard-building": {
+      "text": "LIZARD BUILDING (Q4.10)",
+      "group": "LEAVE RIGHT (04)",
+      "foundOn": "https://f3nation.com/accountability"
+    }
+  },
+  "media": {
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY%20(Q2.5)_files/668c1991e7906ceb4afd26c7.webp": {
+      "local": "media/668c1991e7906ceb4afd26c7-963a0a2ae4.webp",
+      "bytes": 35900
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY%20(Q2.5)_files/668c1ca3f7357716633b2889.png": {
+      "local": "media/668c1ca3f7357716633b2889-e64f77f9a8.png",
+      "bytes": 53802
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY%20(Q2.5)_files/668c1ca3125af6da677d1168.png": {
+      "local": "media/668c1ca3125af6da677d1168-e677d66ffd.png",
+      "bytes": 64664
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY.TEAM%20(Q4.8)_files/668d27cb68403e237992b736.webp": {
+      "local": "media/668d27cb68403e237992b736-acacc881b8.webp",
+      "bytes": 47974
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY.TEAM%20(Q4.8)_files/668d27cb8e395d2680d65db3.png": {
+      "local": "media/668d27cb8e395d2680d65db3-5c7ac48205.png",
+      "bytes": 85284
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ACCOUNTABILITY.TEAM%20(Q4.8)_files/668d27cb74ee2e46b172faf8.png": {
+      "local": "media/668d27cb74ee2e46b172faf8-e3ce0dce63.png",
+      "bytes": 80212
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/APPRENTICESHIP%20(Q4.3)_files/668c41608e395dc478d52466.webp": {
+      "local": "media/668c41608e395dc478d52466-2fad6a626c.webp",
+      "bytes": 70408
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ARTICULATION%20(Q3.5)_files/668c2c4f27bf07f0d7d1c44e.webp": {
+      "local": "media/668c2c4f27bf07f0d7d1c44e-1b07d2ec1b.webp",
+      "bytes": 36076
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ARTICULATION%20(Q3.5)_files/668c2c4ff8043a643a462b5a.png": {
+      "local": "media/668c2c4ff8043a643a462b5a-e5c7739caa.png",
+      "bytes": 82814
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/ARTICULATION%20(Q3.5)_files/668c2c4f5181ef1fbd0d5c06.png": {
+      "local": "media/668c2c4f5181ef1fbd0d5c06-d70d12c06f.png",
+      "bytes": 68748
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CANDOR%20(Q3.8)_files/668c37b75181efdf670d651c.webp": {
+      "local": "media/668c37b75181efdf670d651c-4572762cc1.webp",
+      "bytes": 28514
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CANDOR%20(Q3.8)_files/668c37b7350bac7ccad9e845.png": {
+      "local": "media/668c37b7350bac7ccad9e845-6bde80c620.png",
+      "bytes": 71600
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CANDOR%20(Q3.8)_files/668c383dad1e64025d2eecbc.webp": {
+      "local": "media/668c383dad1e64025d2eecbc-421d3aef3f.webp",
+      "bytes": 66804
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/COMMITMENT%20(Q3.9)_files/668c38a35181ef39710d65d9.webp": {
+      "local": "media/668c38a35181ef39710d65d9-a7562faa10.webp",
+      "bytes": 58606
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/COMMITMENT%20(Q3.9)_files/668c38a304c2f33ab9a404c8.png": {
+      "local": "media/668c38a304c2f33ab9a404c8-535f25ae4f.png",
+      "bytes": 71580
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/COMMITMENT%20(Q3.9)_files/668c38a3ba223d7dd3f87b9e.png": {
+      "local": "media/668c38a3ba223d7dd3f87b9e-e5a3403dff.png",
+      "bytes": 55852
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONSISTENCY%20(Q3.10)_files/668c39c48e395d5a3ad5119a.webp": {
+      "local": "media/668c39c48e395d5a3ad5119a-7d0daa7fe5.webp",
+      "bytes": 42142
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONSISTENCY%20(Q3.10)_files/668c39c4f8043af194463900.png": {
+      "local": "media/668c39c4f8043af194463900-5961351c43.png",
+      "bytes": 61122
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONSISTENCY%20(Q3.10)_files/668c39c4f8043a6a69463901.png": {
+      "local": "media/668c39c4f8043a6a69463901-7264d1661d.png",
+      "bytes": 76426
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONTENTMENT%20(Q3.11)_files/668c3d45f7357734023b5fb2.webp": {
+      "local": "media/668c3d45f7357734023b5fb2-e3b46bba6a.webp",
+      "bytes": 99014
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONTENTMENT%20(Q3.11)_files/668c3d457d25a76f5b48aee8.png": {
+      "local": "media/668c3d457d25a76f5b48aee8-03d20dbce8.png",
+      "bytes": 73416
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CONTENTMENT%20(Q3.11)_files/668c3d45350bac78dbd9ec4a.png": {
+      "local": "media/668c3d45350bac78dbd9ec4a-d5b2b09b20.png",
+      "bytes": 77360
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CORRECTION%20(Q2.6)_files/668c2052ba223dc568f8578c.webp": {
+      "local": "media/668c2052ba223dc568f8578c-015a49df5a.webp",
+      "bytes": 65300
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CORRECTION%20(Q2.6)_files/668c234c7d25a781b64883e0.png": {
+      "local": "media/668c234c7d25a781b64883e0-5eaa3c87ce.png",
+      "bytes": 63060
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/CORRECTION%20(Q2.6)_files/668c234cf7357717d03b3885.png": {
+      "local": "media/668c234cf7357717d03b3885-8b4df5d8e7.png",
+      "bytes": 45666
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/COURAGE%20(Q3.12)_files/668c3de9350bacc07fd9ed58.webp": {
+      "local": "media/668c3de9350bacc07fd9ed58-54f0be7947.webp",
+      "bytes": 52812
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/DRP_files/668bfa01350bac6b1cd965c3.webp": {
+      "local": "media/668bfa01350bac6b1cd965c3-d324dd23bd.webp",
+      "bytes": 45052
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/DRP_files/668bfad0ba223da6bff8103f.png": {
+      "local": "media/668bfad0ba223da6bff8103f-bd635b2b45.png",
+      "bytes": 78966
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/DRP_files/668bfad0ad1e6454fb2eb071.png": {
+      "local": "media/668bfad0ad1e6454fb2eb071-e216507067.png",
+      "bytes": 75872
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Disruption_files/668bedc474ee2ee9d370f178.webp": {
+      "local": "media/668bedc474ee2ee9d370f178-69b2d5f952.webp",
+      "bytes": 23164
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Disruption_files/668bee948e395d363cd492ef.png": {
+      "local": "media/668bee948e395d363cd492ef-d8813fd7b8.png",
+      "bytes": 68172
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Disruption_files/668bee94350bac439cd9508e.png": {
+      "local": "media/668bee94350bac439cd9508e-e66a977d3d.png",
+      "bytes": 68596
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/EQUIPPING%20(Q4.7)_files/668d26f066cf9042e5bbc208.webp": {
+      "local": "media/668d26f066cf9042e5bbc208-7e137f4363.webp",
+      "bytes": 21738
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/EXHORTATION%20(Q3.7)_files/668c301a7d25a71b104893e6.webp": {
+      "local": "media/668c301a7d25a71b104893e6-375cf929fe.webp",
+      "bytes": 43138
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/EXHORTATION%20(Q3.7)_files/668c301a7d25a7fca34893e7.png": {
+      "local": "media/668c301a7d25a7fca34893e7-b5e8c5db1c.png",
+      "bytes": 81032
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/EXHORTATION%20(Q3.7)_files/668c313fba223d2a38f8724a.webp": {
+      "local": "media/668c313fba223d2a38f8724a-95e008f25a.webp",
+      "bytes": 63754
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/FAILURE%20(Q4.5)_files/668c4391ad1e6462142ef9ad.png": {
+      "local": "media/668c4391ad1e6462142ef9ad-6d1ae8ecd9.png",
+      "bytes": 43526
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/GET%20RIGHT%20(Q1)_files/669682d4e1b5597bf17108df.webp": {
+      "local": "media/669682d4e1b5597bf17108df-3b1ed69233.webp",
+      "bytes": 24726
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/GET%20RIGHT%20(Q1)_files/669683182477efadd3fec791.png": {
+      "local": "media/669683182477efadd3fec791-0deabb4c1b.png",
+      "bytes": 58902
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/GET%20RIGHT%20(Q1)_files/669683181050125f0ee63a95.webp": {
+      "local": "media/669683181050125f0ee63a95-50cd93ace9.webp",
+      "bytes": 48588
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Group_files/668bf4fff8043acd1d45bb16.webp": {
+      "local": "media/668bf4fff8043acd1d45bb16-0bad0e0557.webp",
+      "bytes": 24358
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Group_files/668bf5ee125af622727cc452.png": {
+      "local": "media/668bf5ee125af622727cc452-ad5db0e72c.png",
+      "bytes": 67674
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Group_files/668bf5ffba223d0d86f80e7b.png": {
+      "local": "media/668bf5ffba223d0d86f80e7b-9e4fcfe2c2.png",
+      "bytes": 56872
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/IMPACT%20(Q2.1)_files/668c10457655a87c8b2becf5.webp": {
+      "local": "media/668c10457655a87c8b2becf5-b97b1f1ee5.webp",
+      "bytes": 74120
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/INFLUENCE%20(Q2.2)_files/668c1238f73577050c3b12ef.webp": {
+      "local": "media/668c1238f73577050c3b12ef-19124eeb98.webp",
+      "bytes": 41300
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/JESTER%20(Q1.4)_files/668c0463ba223d1479f815d4.webp": {
+      "local": "media/668c0463ba223d1479f815d4-f8b15571d7.webp",
+      "bytes": 33916
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/KING_files/668bfb5574ee2e67c170f955.webp": {
+      "local": "media/668bfb5574ee2e67c170f955-c9a9a5f761.webp",
+      "bytes": 39028
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LDP_files/668bf820ad1e64753c2ea235.webp": {
+      "local": "media/668bf820ad1e64753c2ea235-42f4afef9c.webp",
+      "bytes": 41648
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LDP_files/668bf8b17d25a7d2b748406c.png": {
+      "local": "media/668bf8b17d25a7d2b748406c-a8bdfd7e18.png",
+      "bytes": 69554
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LDP_files/668bf8b1ad1e64043d2ea25e.png": {
+      "local": "media/668bf8b1ad1e64043d2ea25e-f1ac2eab3f.png",
+      "bytes": 75104
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LEAD%20RIGHT%20(Q3)_files/66968447e1b5594b53710a4c.png": {
+      "local": "media/66968447e1b5594b53710a4c-451184a30e.png",
+      "bytes": 25462
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LEAVE%20RIGHT%20(Q4)_files/66968127fe542b15b03f825b.webp": {
+      "local": "media/66968127fe542b15b03f825b-41c29a546b.webp",
+      "bytes": 50970
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LIVE%20RIGHT%20(Q2)_files/66967f87e1b5590f227104f9.webp": {
+      "local": "media/66967f87e1b5590f227104f9-bc02eede07.webp",
+      "bytes": 22842
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/LIZARD%20BUILDING%20(Q4.10)_files/668d308374ee2e2ccb730295.webp": {
+      "local": "media/668d308374ee2e2ccb730295-fde0470a4f.webp",
+      "bytes": 36270
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Language_files/668bf38d125af629547cc31a.webp": {
+      "local": "media/668bf38d125af629547cc31a-6580ae1a13.webp",
+      "bytes": 183468
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Language_files/668bf428350bac2520d95576.png": {
+      "local": "media/668bf428350bac2520d95576-39459e148f.png",
+      "bytes": 64100
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Language_files/668bf4425181ef053b0cec62.png": {
+      "local": "media/668bf4425181ef053b0cec62-5897631746.png",
+      "bytes": 46320
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/M%20(Q1.5)_files/668c0594ad1e64490a2eba16.webp": {
+      "local": "media/668c0594ad1e64490a2eba16-e768478cef.webp",
+      "bytes": 33748
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MAMMON%20(Q1.9)_files/668c0cda7655a821962be96a.webp": {
+      "local": "media/668c0cda7655a821962be96a-3f6ab84faf.webp",
+      "bytes": 47380
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MEETING%20(Q1.12)_files/668c0f49f73577e8aa3b114f.webp": {
+      "local": "media/668c0f49f73577e8aa3b114f-ab3e8a08d2.webp",
+      "bytes": 58038
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MISSIONALITY%20(Q2.3)_files/668c13da7655a83b3e2bee80.webp": {
+      "local": "media/668c13da7655a83b3e2bee80-0f38124116.webp",
+      "bytes": 33238
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MISSIONALITY.TEAM%20(Q4.9)_files/668d2f200ec0200a43e2e970.webp": {
+      "local": "media/668d2f200ec0200a43e2e970-36bec2f99d.webp",
+      "bytes": 31514
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MISSIONALITY.TEAM%20(Q4.9)_files/668d2f2068403e032292bb4b.png": {
+      "local": "media/668d2f2068403e032292bb4b-846f917051.png",
+      "bytes": 71936
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MISSIONALITY.TEAM%20(Q4.9)_files/668d2f208e395de563d66106.png": {
+      "local": "media/668d2f208e395de563d66106-b26d4bf250.png",
+      "bytes": 64382
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MUTUAL%20COMPETENCE%20(Q3.2)_files/668c2731f8043aa6b346257e.webp": {
+      "local": "media/668c2731f8043aa6b346257e-4e11763223.webp",
+      "bytes": 62592
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MUTUAL%20COMPETENCE%20(Q3.2)_files/668c273174ee2e5d5071765d.png": {
+      "local": "media/668c273174ee2e5d5071765d-a2ea36353f.png",
+      "bytes": 77048
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/MUTUAL%20COMPETENCE%20(Q3.2)_files/668c2731ad1e640e662edd2f.png": {
+      "local": "media/668c2731ad1e640e662edd2f-44a54257a0.png",
+      "bytes": 78140
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/OPPORTUNITY%20(Q4.4)_files/668c42e2f73577a6173b672f.webp": {
+      "local": "media/668c42e2f73577a6173b672f-633d6bb92c.webp",
+      "bytes": 67822
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/PERSUASION%20(Q3.6)_files/668c2ede5181ef3cd50d5e90.webp": {
+      "local": "media/668c2ede5181ef3cd50d5e90-697d460ca3.webp",
+      "bytes": 22838
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/PERSUASION%20(Q3.6)_files/668c2ede8e395ddf25d4ff3c.png": {
+      "local": "media/668c2ede8e395ddf25d4ff3c-9ff9c9ad73.png",
+      "bytes": 67640
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/PERSUASION%20(Q3.6)_files/668c2ede04c2f3cb63a3f96b.png": {
+      "local": "media/668c2ede04c2f3cb63a3f96b-660dc917a0.png",
+      "bytes": 82986
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/POSITIVE%20HABIT%20TRANSFER%20(Q2.4)_files/668c154f350bac809ed978f1.webp": {
+      "local": "media/668c154f350bac809ed978f1-b9945a3a9d.webp",
+      "bytes": 99790
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/PRAYER%20(Q1.10)_files/668c0db75181ef1f5f0cfce5.webp": {
+      "local": "media/668c0db75181ef1f5f0cfce5-659962a6bd.webp",
+      "bytes": 64250
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Preparedness_files/668bf936f73577296b3b03ee.webp": {
+      "local": "media/668bf936f73577296b3b03ee-ff886ffc42.webp",
+      "bytes": 40902
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/tmpjkj_3wh8.webp": {
+      "local": "media/tmpjkj_3wh8-e52f90b6aa.webp",
+      "bytes": 18656
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6633bddddbf066d3f638085b.webp": {
+      "local": "media/6633bddddbf066d3f638085b-81d45ba9e7.webp",
+      "bytes": 50098
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6633bdddb676d4c13c16aa83.webp": {
+      "local": "media/6633bdddb676d4c13c16aa83-7bdefa98b0.webp",
+      "bytes": 34126
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bedc474ee2ee9d370f178.webp": {
+      "local": "media/668bedc474ee2ee9d370f178-cc79367505.webp",
+      "bytes": 23164
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bf38d125af629547cc31a.webp": {
+      "local": "media/668bf38d125af629547cc31a-0f9ff56485.webp",
+      "bytes": 183468
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bf4fff8043acd1d45bb16.webp": {
+      "local": "media/668bf4fff8043acd1d45bb16-e963b562e7.webp",
+      "bytes": 24358
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bf820ad1e64753c2ea235.webp": {
+      "local": "media/668bf820ad1e64753c2ea235-999a4df7c2.webp",
+      "bytes": 41648
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bf936f73577296b3b03ee.webp": {
+      "local": "media/668bf936f73577296b3b03ee-e5d74be943.webp",
+      "bytes": 40902
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6633c86fa943e63a4a22e6d2.webp": {
+      "local": "media/6633c86fa943e63a4a22e6d2-7f0ffaffc6.webp",
+      "bytes": 24726
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bfa01350bac6b1cd965c3.webp": {
+      "local": "media/668bfa01350bac6b1cd965c3-6a710c03b3.webp",
+      "bytes": 45052
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668bfb5574ee2e67c170f955.webp": {
+      "local": "media/668bfb5574ee2e67c170f955-d8b520f3d2.webp",
+      "bytes": 39028
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/tmpoj2rvog6.webp": {
+      "local": "media/tmpoj2rvog6-40f2713e62.webp",
+      "bytes": 63482
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0463ba223d1479f815d4.webp": {
+      "local": "media/668c0463ba223d1479f815d4-8e369f9074.webp",
+      "bytes": 33916
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/67b663772aa0e96405fbc385.webp": {
+      "local": "media/67b663772aa0e96405fbc385-4443e7b9b4.webp",
+      "bytes": 32164
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c083a8e395d4910d4b061.webp": {
+      "local": "media/668c083a8e395d4910d4b061-226251995c.webp",
+      "bytes": 35666
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c095df8cd221ee19dea78.webp": {
+      "local": "media/668c095df8cd221ee19dea78-91fc1e6aff.webp",
+      "bytes": 48648
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0bda0ec020a08ce136c8.webp": {
+      "local": "media/668c0bda0ec020a08ce136c8-2c727d8d53.webp",
+      "bytes": 37966
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0cda7655a821962be96a.webp": {
+      "local": "media/668c0cda7655a821962be96a-d86ace3a84.webp",
+      "bytes": 47380
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0db75181ef1f5f0cfce5.webp": {
+      "local": "media/668c0db75181ef1f5f0cfce5-d20f474f9a.webp",
+      "bytes": 64250
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0e78ad1e6416782ec01a.webp": {
+      "local": "media/668c0e78ad1e6416782ec01a-cb5eca803d.webp",
+      "bytes": 65996
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c0f49f73577e8aa3b114f.webp": {
+      "local": "media/668c0f49f73577e8aa3b114f-96893419ba.webp",
+      "bytes": 58038
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6600e8e45badf302495ab71a.webp": {
+      "local": "media/6600e8e45badf302495ab71a-bd56065574.webp",
+      "bytes": 27134
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c10457655a87c8b2becf5.webp": {
+      "local": "media/668c10457655a87c8b2becf5-8400409ff9.webp",
+      "bytes": 74120
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c1238f73577050c3b12ef.webp": {
+      "local": "media/668c1238f73577050c3b12ef-0c78803470.webp",
+      "bytes": 41300
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c13da7655a83b3e2bee80.webp": {
+      "local": "media/668c13da7655a83b3e2bee80-12e3d91bb0.webp",
+      "bytes": 33238
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c154f350bac809ed978f1.webp": {
+      "local": "media/668c154f350bac809ed978f1-2ac70389f6.webp",
+      "bytes": 99790
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c1991e7906ceb4afd26c7.webp": {
+      "local": "media/668c1991e7906ceb4afd26c7-9be5db70d0.webp",
+      "bytes": 35900
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c2052ba223dc568f8578c.webp": {
+      "local": "media/668c2052ba223dc568f8578c-bcb58aeab6.webp",
+      "bytes": 65300
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c24000ec0206d26e179db.webp": {
+      "local": "media/668c24000ec0206d26e179db-0f646e3f95.webp",
+      "bytes": 39372
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/tmp3z66siva.webp": {
+      "local": "media/tmp3z66siva-264414adfc.webp",
+      "bytes": 24268
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c25ee74ee2edb77717383.webp": {
+      "local": "media/668c25ee74ee2edb77717383-a8883e287f.webp",
+      "bytes": 43736
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c2731f8043aa6b346257e.webp": {
+      "local": "media/668c2731f8043aa6b346257e-b1b4edb41d.webp",
+      "bytes": 62592
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c28c4f73577c83c3b41e4.webp": {
+      "local": "media/668c28c4f73577c83c3b41e4-faa7c450cb.webp",
+      "bytes": 65420
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c29b98e395d514bd4fbff.webp": {
+      "local": "media/668c29b98e395d514bd4fbff-65d943bc18.webp",
+      "bytes": 49398
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c2c4f27bf07f0d7d1c44e.webp": {
+      "local": "media/668c2c4f27bf07f0d7d1c44e-35472114a6.webp",
+      "bytes": 36076
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c301af8043ab1464630a1.webp": {
+      "local": "media/668c301af8043ab1464630a1-a2a5a430a9.webp",
+      "bytes": 22838
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c301a7d25a71b104893e6.webp": {
+      "local": "media/668c301a7d25a71b104893e6-ca1f3d1066.webp",
+      "bytes": 43138
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c37b75181efdf670d651c.webp": {
+      "local": "media/668c37b75181efdf670d651c-b1cb3628ce.webp",
+      "bytes": 28514
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c38a35181ef39710d65d9.webp": {
+      "local": "media/668c38a35181ef39710d65d9-a21fd9086f.webp",
+      "bytes": 58606
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c39c48e395d5a3ad5119a.webp": {
+      "local": "media/668c39c48e395d5a3ad5119a-932ae7adde.webp",
+      "bytes": 42142
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c3d45f7357734023b5fb2.webp": {
+      "local": "media/668c3d45f7357734023b5fb2-2dcf45d476.webp",
+      "bytes": 99014
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c3de9350bacc07fd9ed58.webp": {
+      "local": "media/668c3de9350bacc07fd9ed58-155c7ba063.webp",
+      "bytes": 52812
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6600e8e485c11a6f22c42d03.webp": {
+      "local": "media/6600e8e485c11a6f22c42d03-28665a0001.webp",
+      "bytes": 50970
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c3e9b04c2f3727fa40bd2.webp": {
+      "local": "media/668c3e9b04c2f3727fa40bd2-5b71c445b8.webp",
+      "bytes": 47068
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c40d8350bacb39cd9f1bb.webp": {
+      "local": "media/668c40d8350bacb39cd9f1bb-42964b1da0.webp",
+      "bytes": 43326
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c41608e395dc478d52466.webp": {
+      "local": "media/668c41608e395dc478d52466-ead43041e3.webp",
+      "bytes": 70408
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c42e2f73577a6173b672f.webp": {
+      "local": "media/668c42e2f73577a6173b672f-802c813b52.webp",
+      "bytes": 67822
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c4391ad1e6462142ef9ad.png": {
+      "local": "media/668c4391ad1e6462142ef9ad-5860d37eea.png",
+      "bytes": 43526
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668c443df8043a0c1b46548c.webp": {
+      "local": "media/668c443df8043a0c1b46548c-b87761e30f.webp",
+      "bytes": 54238
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668d26f066cf9042e5bbc208.webp": {
+      "local": "media/668d26f066cf9042e5bbc208-e6d13fa8fd.webp",
+      "bytes": 21738
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/6633c1b1eb1abd611aa6aa04.webp": {
+      "local": "media/6633c1b1eb1abd611aa6aa04-ff6d955cc5.webp",
+      "bytes": 45140
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668d2f200ec0200a43e2e970.webp": {
+      "local": "media/668d2f200ec0200a43e2e970-0d570759ac.webp",
+      "bytes": 31514
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/Q%20Source_files/668d308374ee2e2ccb730295.webp": {
+      "local": "media/668d308374ee2e2ccb730295-cf80fc6bad.webp",
+      "bytes": 36270
+    },
+    "https://storage.googleapis.com/msgsndr/SrfvOYstGSlBjAXxhvwX/media/6695d514965c6911d5752cb4.pdf": {
+      "local": "media/6695d514965c6911d5752cb4-6c1ff91f55.pdf",
+      "bytes": 70915,
+      "status": 200,
+      "contentType": "application/pdf"
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/QUEEN%20(Q1.3)_files/tmpoj2rvog6.webp": {
+      "local": "media/tmpoj2rvog6-c7c06ba592.webp",
+      "bytes": 63482
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SCHOOLING%20(Q4.2)_files/668c40d8350bacb39cd9f1bb.webp": {
+      "local": "media/668c40d8350bacb39cd9f1bb-cb5684fab0.webp",
+      "bytes": 43326
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SHARED%20LEADERSHIP%20(Q3.1)_files/668c25ee74ee2edb77717383.webp": {
+      "local": "media/668c25ee74ee2edb77717383-02e67508cf.webp",
+      "bytes": 43736
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SHARED%20LEADERSHIP%20(Q3.1)_files/668c26568e395da207d4f6d0.webp": {
+      "local": "media/668c26568e395da207d4f6d0-29a1a2352d.webp",
+      "bytes": 74088
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SHARED%20LEADERSHIP%20(Q3.1)_files/668c26567d25a71a364885c6.png": {
+      "local": "media/668c26567d25a71a364885c6-8afdd4e617.png",
+      "bytes": 80738
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SHIELD%20LOCK%20(Q1.7)_files/668c095df8cd221ee19dea78.webp": {
+      "local": "media/668c095df8cd221ee19dea78-3a83a56467.webp",
+      "bytes": 48648
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SHORTIES%20(Q1.6)_files/668c083a8e395d4910d4b061.webp": {
+      "local": "media/668c083a8e395d4910d4b061-bd5b891112.webp",
+      "bytes": 35666
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/STUDY%20(Q1.11)_files/668c0e78ad1e6416782ec01a.webp": {
+      "local": "media/668c0e78ad1e6416782ec01a-2eba083621.webp",
+      "bytes": 65996
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/SUA%20SPONTE%20LEADER_files/668c3e9b04c2f3727fa40bd2.webp": {
+      "local": "media/668c3e9b04c2f3727fa40bd2-e8526a890b.webp",
+      "bytes": 47068
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TARGETING%20(Q2.7)_files/668c24000ec0206d26e179db.webp": {
+      "local": "media/668c24000ec0206d26e179db-6c23157022.webp",
+      "bytes": 39372
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TARGETING%20(Q2.7)_files/668c249027bf074994d1b993.png": {
+      "local": "media/668c249027bf074994d1b993-d60ca641a5.png",
+      "bytes": 50022
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TARGETING%20(Q2.7)_files/668c2490f735770e083b3a9f.png": {
+      "local": "media/668c2490f735770e083b3a9f-6be07b6e7a.png",
+      "bytes": 62328
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TEAM%20DEVELOPMENT%20(Q4.6)_files/668c443df8043a0c1b46548c.webp": {
+      "local": "media/668c443df8043a0c1b46548c-2ba54acc3b.webp",
+      "bytes": 54238
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TRUST%20(Q3.3)_files/668c28c4f73577c83c3b41e4.webp": {
+      "local": "media/668c28c4f73577c83c3b41e4-7f35350881.webp",
+      "bytes": 65420
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TRUST%20(Q3.3)_files/668c28c4ad1e6441862ee15c.png": {
+      "local": "media/668c28c4ad1e6441862ee15c-88578be817.png",
+      "bytes": 70142
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/TRUST%20(Q3.3)_files/668c28c40ec020de12e17e56.png": {
+      "local": "media/668c28c40ec020de12e17e56-53f0555bdd.png",
+      "bytes": 77132
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/VISION%20(Q3.4)_files/668c29b98e395d514bd4fbff.webp": {
+      "local": "media/668c29b98e395d514bd4fbff-af00aa8908.webp",
+      "bytes": 49398
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/VISION%20(Q3.4)_files/668c29b927bf075647d1c047.png": {
+      "local": "media/668c29b927bf075647d1c047-bf959d2a20.png",
+      "bytes": 67176
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/VISION%20(Q3.4)_files/668c29b9ba223d7ebef86996.png": {
+      "local": "media/668c29b9ba223d7ebef86996-deca1377e7.png",
+      "bytes": 73776
+    },
+    "file:///tmp/claude-0/s/626389159481/scratchpad/saved-clean2/WHETSTONE%20(Q1.8)_files/668c0bda0ec020a08ce136c8.webp": {
+      "local": "media/668c0bda0ec020a08ce136c8-2d439aa0fe.webp",
+      "bytes": 37966
+    }
+  }
+}
