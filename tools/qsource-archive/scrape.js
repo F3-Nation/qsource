@@ -119,18 +119,6 @@ function sectionFor({ ref, url, title, navGroup }) {
   return OTHER;
 }
 
-async function waitPastChallenge(page, label) {
-  for (let i = 0; i < 90; i++) {
-    const t = (await page.title().catch(() => '')) || '';
-    const challenged = /just a moment|attention required|verify you are human/i.test(t)
-      || (await page.$('#challenge-form, #cf-challenge-running, iframe[src*="challenges.cloudflare.com"]').catch(() => null));
-    if (!challenged) return true;
-    if (i === 0) console.log(`  ${label}: Cloudflare check showing.` + (HEADED ? ' Complete it in the browser window if asked.' : ' If this never clears, run again with --headed.'));
-    await sleep(2000);
-  }
-  return false;
-}
-
 // ---------- in-page extraction (runs in the browser) ----------
 function extractInPage() {
   const abs = (u) => { try { return new URL(u, document.baseURI).href; } catch { return null; } };
@@ -268,22 +256,68 @@ function makeTurndown(baseUrl, mediaMap) {
 }
 
 // ---------- page loading ----------
-async function loadLive(page, url) {
-  const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
-  if (!(await waitPastChallenge(page, url))) throw new Error('Cloudflare check did not clear (run with --headed and tick the box)');
-  await page.waitForLoadState('networkidle', { timeout: 30000 }).catch(() => {});
-  await page.evaluate(async () => { // trigger lazy images
-    for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
-    window.scrollTo(0, 0);
-  });
-  await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
-  // After a Cloudflare check the first response was the check page (403);
-  // what matters is the page that ended up loaded.
-  let status = resp ? resp.status() : 0;
-  if (status === 403 || status === 503) status = 200;
-  const title = await page.title().catch(() => '');
-  if (/page not found|404/i.test(title)) status = 404;
-  return { status, finalUrl: normalize(page.url()) };
+// Cloudflare shows a check page first, then reloads the real page a moment
+// after the check passes. So: open each page in a fresh tab (a late reload
+// can't disturb the next page), wait until the real page is on screen and
+// has stopped changing, and retry if a reload still cuts in.
+async function settled(page, url) {
+  const want = new URL(url).pathname.replace(/\/+$/, '').toLowerCase() || '/';
+  const limit = Date.now() + (HEADED ? 300000 : 90000);
+  let told = false, lastKey = '', stableSince = 0;
+  while (Date.now() < limit) {
+    const t = (await page.title().catch(() => '')) || '';
+    const here = (() => { try { return new URL(page.url()).pathname.replace(/\/+$/, '').toLowerCase() || '/'; } catch { return ''; } })();
+    const challenged = /just a moment|attention required|verify you are human|security check/i.test(t)
+      || !!(await page.$('#challenge-form, #cf-challenge-running, iframe[src*="challenges.cloudflare.com"]').catch(() => null));
+    const ready = !challenged && here === want
+      && !!(await page.$('#preview-container, main, h1').catch(() => null));
+    if (challenged && !told) {
+      told = true;
+      console.log('  Cloudflare check showing.' + (HEADED ? ' Tick the box in the browser window if asked.' : ' If it never clears, run again with --headed.'));
+    }
+    const key = `${ready}|${here}|${t}`;
+    if (key !== lastKey) { lastKey = key; stableSince = Date.now(); }
+    if (ready && Date.now() - stableSince >= 2500) return true;
+    await sleep(500);
+  }
+  return false;
+}
+
+async function loadLive(context, url) {
+  let lastErr;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const page = await context.newPage();
+    try {
+      const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => {
+        if (/interrupted by another navigation|ERR_ABORTED/i.test(e.message)) return null; // the check reloading; keep waiting
+        throw e;
+      });
+      if (!(await settled(page, url))) throw new Error('page did not finish loading (Cloudflare check not cleared?)');
+      await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
+      await page.evaluate(async () => { // trigger lazy images
+        for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
+        window.scrollTo(0, 0);
+      });
+      await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
+      const html = await page.content();
+      const data = await page.evaluate(extractInPage);
+      // After a Cloudflare check the first response is the check page (403);
+      // what matters is the page that ended up loaded.
+      let status = resp ? resp.status() : 200;
+      if (status === 403 || status === 503) status = 200;
+      if (/page not found|^404\b/i.test(data.docTitle)) status = 404;
+      const finalUrl = normalize(page.url());
+      await page.close();
+      return { status, finalUrl, html, data };
+    } catch (e) {
+      lastErr = e;
+      await page.close().catch(() => {});
+      if (!/context was destroyed|interrupted by another navigation|navigat/i.test(String(e.message))) break;
+      console.log(`  page changed while reading it; retrying (${attempt}/3)`);
+      await sleep(2000);
+    }
+  }
+  throw lastErr;
 }
 
 // ---------- main ----------
@@ -295,8 +329,6 @@ async function loadLive(page, url) {
 
   const browser = await chromium.launch({ headless: !HEADED });
   const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  const page = await context.newPage();
-
   const pages = [];
   const failures = [];
   const navEntries = new Map(); // url -> {text, group}
@@ -320,6 +352,7 @@ async function loadLive(page, url) {
   if (FROM_FILES) {
     // ---- archive pages saved by hand ----
     await context.route('**/*', (r) => (r.request().url().startsWith('file:') ? r.continue() : r.abort()));
+    const page = await context.newPage();
     const dir = path.resolve(FROM_FILES);
     const files = fs.readdirSync(dir).filter((f) => /\.html?$/i.test(f)).sort();
     for (const f of files) {
@@ -344,13 +377,12 @@ async function loadLive(page, url) {
       const url = queue.shift();
       say(`[${pages.length + 1}] ${url}`);
       let st;
-      try { st = await loadLive(page, url); } catch (e) {
+      try { st = await loadLive(context, url); } catch (e) {
         failures.push({ type: 'page', url, error: String(e.message || e).split('\n')[0] });
         say(`  FAILED: ${e.message}`); continue;
       }
       if (st.status >= 400) { failures.push({ type: 'page', url, status: st.status }); say(`  FAILED: HTTP ${st.status}`); continue; }
-      const html = await page.content();
-      const data = await page.evaluate(extractInPage);
+      const { html, data } = st;
       recordNav(data, url);
       recordLinks(url, data);
       // Follow: QSource menu items, and on the index/list pages any link to
