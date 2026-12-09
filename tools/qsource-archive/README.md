@@ -18,11 +18,26 @@ which may show a "verify you are human" check on the first page: tick it in
 that window and the script carries on by itself. Leave the window alone
 otherwise. A run of a few hundred pages takes roughly 15–30 minutes.
 
+The script reads the list of QSource pages from the QSource menu on each
+page (50 pages: 46 QPoints plus the Get Right, Live Right, Lead Right and
+Leave Right landing pages), plus `/q-source` and its list view.
+
 Options: `--out <folder>`, `--delay <ms>` (default 1500, be gentle with the
-site), `--max-pages <n>`, `--no-link-check`, `--scope <regex>` (which URL
-paths count as QSource; default anything containing `q-source`/`qsource`),
-`--content <css selector>` (if the Markdown picks up the wrong part of the
-page; check one page first).
+site), `--max-pages <n>`, `--no-link-check`.
+
+## Pages saved by hand instead
+
+If the crawl can't get through, save pages from your browser (Ctrl+S,
+"Webpage, Complete", which also writes a `<name>_files` folder holding the
+images; keep it next to the .html) into one folder and run:
+
+```
+node scrape.js --from-files "path/to/that/folder"
+```
+
+It makes the same archive from the saved files, with no network access to
+f3nation.com. Pages saved so far are kept in `archive/saved-pages/` at the
+top of this repo.
 
 ## What you get (in `qsource-archive/`)
 
