@@ -70,8 +70,6 @@ The Q’s commitment to Preparedness will only take him so far down the road to 
 
 ### Preparedness is built upon Bricks, but its impetus and accelerant is love. When all else falls away, it is only love that will remain.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bf936f73577296b3b03ee-ff886ffc42.webp)
 
 ### Additional Study Materials
