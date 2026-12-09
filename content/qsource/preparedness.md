@@ -68,7 +68,9 @@ For nothing a man attains in his life has any value whatsoever until the very mo
 
 The Q’s commitment to Preparedness will only take him so far down the road to greatness. He could have the heart of a lion and still fail for lack of a critical ingredient, and that is love. If he does not love the people he leads more than he loves himself he cannot put their interests above his own. And that is what Preparedness is ultimately about–the Q’s willing readiness to answer the unexpected call to subordinate his personal benefit for the benefit of those who depend upon him.
 
-### Preparedness is built upon Bricks, but its impetus and accelerant is love. When all else falls away, it is only love that will remain.updated: 2025.03.0ourour
+### Preparedness is built upon Bricks, but its impetus and accelerant is love. When all else falls away, it is only love that will remain.
+
+updated: 2025.03.10
 
 ![](/assets/qsource/668bf936f73577296b3b03ee-ff886ffc42.webp)
 
