@@ -10,7 +10,7 @@ original_url: "https://f3nation.com/failure"
 
 From Schooling, a man obtains the head-knowledge of what a Leader is supposed to do and be. Through Apprenticeship, he turns this head-knowledge into the heart-knowledge that he will need to Influence Movement to Advantage. Opportunity then provides him with the Practice necessary for him to exert Virtuous Leadership in positions of increasing responsibility and importance to the Groups of which he is a Member.
 
-So where does Failure fit into the Leadership development equation? What does it add to a man’s Leadership Foundation? If he already knows what a Virtuous Leader does and is–and is able is able to do and be those things himself–why must a Leader also Fail?
+So where does Failure fit into the Leadership development equation? What does it add to a man’s Leadership Foundation? If he already knows what a Virtuous Leader does and is–and is able to do and be those things himself–why must a Leader also Fail?
 
 The reason is that Failure is a crucible. It is the forge by which a Leader is purified through the burning away of his me-first self-regarding nature. It matures him. Without Failure (and lots of it), a Leader will retain too much of who he was and keep doing what he did, rather than being fully transformed into what a Virtuous Leader is and consistently do what a Virtuous Leader does. A man cannot become a Virtuous Leader without the chance to Fail and learn from it. Through Failure he learns how to truly sacrifice and subordinate himself to needs of the Group and its Members. It is Failure that teaches a man to Live Third.
 
@@ -26,7 +26,7 @@ Take the example of pass praise/take blame:
 
 Not until he has failed to properly pass praise/take blame under stress will the developing Leader become an instinctive practitioner of this Leadership Principle. While the first three phases of the LDP may teach him everything he needs to know about pass praise/take blame, only Failure will teach him what he needs to feel about it. And it is the feeling that a man needs to be able to do what is necessary instinctively under the circumstances that it is most needed.
 
-Failure forges the intellectual knowing of what must be done into the tangible instinct of doing of it consistently under periods of extreme stress and limited visibility. For the Virtuous Leader, that is indispensable.
+Failure forges the intellectual knowing of what must be done into the tangible instinct of doing it consistently under periods of extreme stress and limited visibility. For the Virtuous Leader, that is indispensable.
 
 ## Failure works the best when it stings the most
 
@@ -34,7 +34,7 @@ In my own application of pass praise/take blame I had a good number of Failures 
 
 Ironically, one of the issues raised during the meeting was the performance (or the lack of it really) of my own platoon during a previous training event. The battalion commander asked me why this had happened. In other words, he asked me why my platoon had failed. Even though I was wearing the company commander’s “hat” at the meeting, the substance of the question was directed to me. There was only one acceptable response: my unit failed because I (as the Leader) had failed–followed by what I was doing to fix what I had learned from the experience. If my boss had been there instead of me he would have said that he failed, even though it was my platoon. That is the only correct response under the pass praise/take blame formula. The platoon failed because I failed. No other man is at fault. Here is what we have learned and the corrective action we are implementing so that it will not happen again.
 
-At the time, I knew all about pass praise/take blame from Schooling, so I had the head-knowledge. I had also had ample opportunity to practice it as part of my Apprenticeship. So, I had a good idea of what it looked like when it was done properly. I had even had the Opportunity to do it myself a few times, but never under the kind of stress that I felt at this meeting. So I opened my stupid mouth and this came out: well Sir, we will do better next time if don’t get stuck with the all the battalion’s ash and trash. In other words, in Army-speak, I didn’t have the best soldiers in the battalion so the performance of my platoon was not ideal. I passed the blame to my “faulty” soldiers instead of bearing it upon my faulty shoulders.
+At the time, I knew all about pass praise/take blame from Schooling, so I had the head-knowledge. I had also had ample opportunity to practice it as part of my Apprenticeship. So, I had a good idea of what it looked like when it was done properly. I had even had the Opportunity to do it myself a few times, but never under the kind of stress that I felt at this meeting. So I opened my stupid mouth and this came out: well Sir, we will do better next time if we don’t get stuck with all the battalion’s ash and trash. In other words, in Army-speak, I didn’t have the best soldiers in the battalion so the performance of my platoon was not ideal. I passed the blame to my “faulty” soldiers instead of bearing it upon my faulty shoulders.
 
 In fact, I was not only blaming just my soldiers. I was also blaming the battalion sergeant-major (who was sitting right there at the table with us) for assigning what I saw as problem soldiers to my platoon. Since the assigning of soldiers within the battalion was his job, my platoon failed not because I failed to Lead my men properly, but because my men weren’t good, and the sergeant-major had failed to give me good men. It was his fault and their fault, and not my fault at all. I also need to point out that despite the fact that he had thirty years in the Army and I had less than two, the sergeant-major was still technically my subordinate. He was an NCO (of the highest grade) and I was an officer (of the lowest grade). Therefore, everyone I had blamed for my failure was below me in grade. I had completely passed the blame through to my subordinates in the worst way possible in front of God and everybody. This Failure of mine was truly epic.
 
@@ -66,7 +66,7 @@ Because Failure is an essential phase of the LDP an Effective Organization not o
 
 ### Additional Study Materials
 
-#### SocBullet listratic
+#### Socratic
 
 -   Is Failure necessary to Leadership development?
 

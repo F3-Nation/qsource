@@ -42,7 +42,7 @@ When I look back at the Leaders who have most IMPACTed me in my life, I see that
 
 When you try to picture a guy like that in your life do you find yourself resorting to movie characters? We ask that because true Exhortation is a very rare thing. It is much more common for people who call themselves leaders and mentors to accept excuses rather than reject them. What we lack in real life we create for ourselves in fantasy life.
 
-Thus the question about Exhortation. Can you name a man in your life who is an Exhorter who exists outside of a celluloid fantasy? If you can, you are lucky. If you can’t, maybe its high time you became that kind of man yourself.
+Thus the question about Exhortation. Can you name a man in your life who is an Exhorter who exists outside of a celluloid fantasy? If you can, you are lucky. If you can’t, maybe it’s high time you became that kind of man yourself.
 
 They are in short supply.
 

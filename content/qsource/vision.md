@@ -10,15 +10,15 @@ original_url: "https://f3nation.com/vision"
 
 Vision is the first of the four Leadership Skills, the capabilities of Effective Leadership. Together, the Leadership Skills of Vision, Articulation, Persuasion and Exhortation define what a Leader does to Influence Movement to Advantage. But they say nothing about his character, who he is. It is the Leadership Virtues that define who he is. To achieve Advantage, a Group must have Effective Leaders who are capable of applying the Leadership Skills. Without that, it does not matter how Virtuous the Leaders are, the Group will lose Momentum and slip backwards toward Disadvantage.
 
-Vision is the ability to recognize Advantage and the Movement required achieve it. Advantage is a superior circumstance on the path toward the Group’s Articulated Purpose, which is its primary Advantage sought–it’s reason to be. Movement toward the Articulated Purpose is accomplished through a series of Waypoints, which are the stepping stones along the path toward Advantage.
+Vision is the ability to recognize Advantage and the Movement required to achieve it. Advantage is a superior circumstance on the path toward the Group’s Articulated Purpose, which is its primary Advantage sought–it’s reason to be. Movement toward the Articulated Purpose is accomplished through a series of Waypoints, which are the stepping stones along the path toward Advantage.
 
-Through his Vision, the Effective Leader can see the Waypoints that form the pathway to the accomplishing the Group’s Articulated Purpose. He can see the way forward for the Group.
+Through his Vision, the Effective Leader can see the Waypoints that form the pathway to accomplishing the Group’s Articulated Purpose. He can see the way forward for the Group.
 
 ## Some Visions are bigger than others
 
 # Because Visualization is inherent in Leadership, describing a man as a “visionary leader” is like saying that a lake is full of “wet water”. Water is by definition wet, so a substance that is not wet cannot be water. It is the same for a Leader. A man who does not Visualize cannot do what a Leader does. Of course, as with any other Skill, some men are more Visionary than others. Therefore, a person can still be a Leader without the Vision of a Martin Luther or a Martin Luther King. They will just be a different kind of Leader.
 
-# A Leader’s Vision is unique to him. But that does need mean that it must be the product of high genius or blinding and divine inspiration (although it might be). Unique can mean nothing more than a small change required to build the slightly better mousetrap, something incrementally different and better than the Status Quo.
+# A Leader’s Vision is unique to him. But that doesn’t mean that it must be the product of high genius or blinding and divine inspiration (although it might be). Unique can mean nothing more than a small change required to build the slightly better mousetrap, something incrementally different and better than the Status Quo.
 
 # In fact, while there may be a few great leaps forward in history, most Movements are built upon a series of incremental changes within a metamorphosis so slow that it would take time-lapse photography for the human eye to discern it. So, while the Wright Brothers’ Articulated Purpose of creating a machine capable of flight was the product of a Vision, so was the idea of putting flaps on the wings to help airplanes take off and land more efficiently.
 

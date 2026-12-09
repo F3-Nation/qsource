@@ -12,7 +12,7 @@ Courage is not the absence of fear. There is no such thing. All sane human being
 
 The same could be said of our inborn desire to procreate. Without the sex-drive, the continued existence of the human race would be unlikely. Yet, this instinct to copulate is not intended to rule over us. If not tempered by Virtue, the sex-drive grows into a lust that is inimical to the harmony and health of the Group.
 
-Fear untempered is just as deadly. To give over completely to one’s instinct to avoid danger, regardless of the consequences, is the opposite of Courage. It is cowardice. If we were all to flea from danger all the time, the Community would be slowly devoured, starting with the slowest man and ending with the fastest. No one would be safe.
+Fear untempered is just as deadly. To give over completely to one’s instinct to avoid danger, regardless of the consequences, is the opposite of Courage. It is cowardice. If we were all to flee from danger all the time, the Community would be slowly devoured, starting with the slowest man and ending with the fastest. No one would be safe.
 
 Courage begins with the recognition that while peace should always be our goal there are some threats that confront the Community that simply must be fought. The Virtuous Leader is able to set aside his fear of danger sufficiently that he can Influence other men to fight with him rather than flee when such threats arise. As with the tempering of all human instincts, the ability to set aside fear is a Virtue borne of training. We may be born to run, but we must be taught to fight. Thus, the ethos of Courage is passed from Leader to Leader through the process of Positive Habit Transfer.
 
@@ -54,7 +54,7 @@ And yet don’t look too good, nor talk too wise;
 
 The man Kipling is describing is what F3 calls That Somebody. He is a HIM who takes the DRP because he is Committed to the Get Right. He is a man who Lives Right and as a result is able to Lead Right through the lifetime Practice of Virtuous Leadership. He is Durable, a Servant whose life is a beacon of Truth and Wisdom to those lost within our fallen and fearful world. He lives in Relational Rhythm with his Concentrica and is in close contact with his Creator, assured that his path is true and his future secure.
 
-If, as Kipling wrote, you are this men then then “Yours is the Earth and everything that’s in it, And–which is more–you’ll be a Man, my son!
+If, as Kipling wrote, you are this man then “Yours is the Earth and everything that’s in it, And–which is more–you’ll be a Man, my son!
 
 ![](/assets/qsource/668c3de9350bacc07fd9ed58-54f0be7947.webp)
 

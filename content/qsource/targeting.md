@@ -36,7 +36,7 @@ Rhythm is also important to other physical endeavors, like the golf swing. A gol
 
 Practicing law taught me that rhythm is also a factor in non-physical actions, like performing a cross-examination. Knowing the right questions to ask a witness is essential, but having a feel as to when and how to ask them is the heart of an effective cross. In fact, you know your rhythm is spot on when your opponent makes a specious objection just to throw you out of it. It’s like a guy coughing in your backswing to disrupt your tempo during a golf match.
 
-Although I’ve played a lot of golf and tried many cases, it wasn’t until my late forties that I also recognized the need for rhythm in the integration of my relationships between myself, those in proximity and God. I learned of Relational Rhythm in the same way I my eyes have been opened to many important pieces of Wisdom in my life–through Failure.
+Although I’ve played a lot of golf and tried many cases, it wasn’t until my late forties that I also recognized the need for rhythm in the integration of my relationships between myself, those in proximity and God. I learned of Relational Rhythm in the same way my eyes have been opened to many important pieces of Wisdom in my life–through Failure.
 
 When my boat was capsized I had no inner peace. I could not drive for a mile on the highway without having to change the radio station to distract myself from my own turgid thoughts. I could not take a shower without having a fantasy where I performed some huge and heroic act in offset to the innumerable small and tawdry misdeeds of my real life. Un-Prepared Amateur that I was, I was powerless against the raging Flux in my life. My relationship with myself was an unpredictable daily misadventure.
 
