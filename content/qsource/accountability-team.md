@@ -46,7 +46,7 @@ Won’t however is different than can’t because it does not give the Q much to
 
 In my experience (and this comes from both the Q and Member side), the won’t-probation need not last very long. I’ve seen a handful of Toxics conform, far fewer Kimonos, but very few of either. And, while I don’t think I’ve ever been a Kimono, I’ve certainly been a Toxic and the Black Tahoes I have received have been good for both me and the Team. In fact, I’ve become pretty quick to Black Tahoe myself when I see that my Purpose does not align with the Group because I don’t want to burden the Q with having to do it.
 
-# In the very first QPoint (Disruption), we pointed out that a great Leader’s Legacy is built on love. If a Leader does not love his followers his Influence will not outlast his physical presence. This is why the Q does not give up on the Members of his Team who are willing to Accelerate to Standard. Not only because he recognizes that it would be to the Advantage of the Team, but because he loves the man and wants the best for him.
+In the very first QPoint (Disruption), we pointed out that a great Leader’s Legacy is built on love. If a Leader does not love his followers his Influence will not outlast his physical presence. This is why the Q does not give up on the Members of his Team who are willing to Accelerate to Standard. Not only because he recognizes that it would be to the Advantage of the Team, but because he loves the man and wants the best for him.
 
 ![](/assets/qsource/668d27cb68403e237992b736-acacc881b8.webp)
 
