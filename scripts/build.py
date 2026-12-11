@@ -487,7 +487,7 @@ def versions_section(eds):
 
 def versions_page(eds, count):
     rows = [f'<tr><th scope="row"><a href="/">Current</a></th><td><i>QSource: The F3 Manual of Virtuous Leadership</i></td><td>{count}</td>'
-            f'<td>The version published on f3nation.com (updated 2025), with the editors&rsquo; corrections. Covers all four quadrants.</td></tr>']
+            f'<td>The version published on f3nation.com, with the editors&rsquo; corrections. Covers all four quadrants.</td></tr>']
     for e in sorted(eds, key=lambda e: e["id"], reverse=True):
         rows.append(f'<tr><th scope="row"><a href="/{e["id"]}/">{esc(e["short"])}</a></th><td><i>{esc(e["title"])}</i></td><td>{len(e["sections"])}</td><td>{esc(e["note"])}</td></tr>')
     body = f"""<div class="wrap narrow"><h1>About these versions</h1>
