@@ -99,6 +99,8 @@ def inline(text):
     text = esc(text)
 
     def img(alt, src):
+        if not alt:
+            alt = esc(POSTER_ALT.get(image_id(html.unescape(src)), IMAGE_ALT))
         return f'<img src="{src}" alt="{alt}" loading="lazy">'
     text = re.sub(r"\[!\[([^\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)",
                   lambda m: hold(f'<a class="img-link" href="{m.group(3)}">{img(m.group(1), m.group(2))}</a>'), text)
@@ -110,6 +112,36 @@ def inline(text):
     while "\x00" in text:
         text = re.sub(r"\x00(\d+)\x00", lambda m: keep[int(m.group(1))], text)
     return text
+
+
+# Pictures in the page files have no alt text of their own. Each QPoint's
+# poster gets "QUEEN (Q1.3) poster" wherever it appears; any other picture gets
+# IMAGE_ALT, set to the page being rendered. Both are filled in by main().
+POSTER_ALT = {}
+IMAGE_ALT = ""
+
+
+def plain(md):
+    """Markdown -> plain text, for descriptions."""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", md)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = ESCAPED.sub(r"\1", t).replace("**", "").replace("*", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def describe(bl, limit=155):
+    """The opening of a page's text, cut at a word, for its meta description."""
+    text = ""
+    for b in bl:
+        chunk = plain(b[1]) if b[0] == "p" else " ".join(plain(i) for i in b[1]) if b[0] in ("ul", "ol") else ""
+        if chunk:
+            text = f"{text} {chunk}".strip()
+        if len(text) > limit:
+            break
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:–—-")
+    return cut + "…"
 
 
 LIST_ITEM = re.compile(r"^(-|\*|\d+\.)\s+(.*)$")
@@ -212,6 +244,7 @@ CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb")
 
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
+    title = re.sub(r" — QSource$", " | F3 QSource", title)
     url = BASE_URL + path
     nav = '<a href="/about/">About</a>' + "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
     return f"""<!DOCTYPE html>
@@ -281,6 +314,8 @@ def tiles(pages, posters):
 # ---------------------------------------------------------------- pages
 
 def qpoint_page(p, sec, order, posters, children, earlier=()):
+    global IMAGE_ALT
+    IMAGE_ALT = f'Illustration for {p["title"]}'
     main_bl, study_bl = split_study(p["body"])
     i = order.index(p)
     prev_p = order[i - 1] if i > 0 else None
@@ -313,10 +348,12 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
 {in_section}
 <nav class="pager">{pager}</nav>
 </div>"""
-    desc = p["subtitle"] or f'{p["name"]}, {sec["name"]}, QSource.'
+    desc = describe(main_bl) or p["subtitle"] or f'{p["name"]}, {sec["name"]}, QSource.'
     path = f'/{p["slug"]}/'
     crumbs = [("QSource", "/")] + ([] if is_section else [(sec["name"], f'/{sec["slug"]}/')]) + [(f'{p["ref"]} {p["name"]}', None)]
-    return path, page(f'{p["ref"]} {p["name"]} — QSource', body, desc, path, crumbs_html(crumbs))
+    title = f'{p["title"]}: {p["subtitle"]}' if p["subtitle"] else p["title"]
+    IMAGE_ALT = ""
+    return path, page(f'{title} | F3 QSource', body, desc, path, crumbs_html(crumbs))
 
 
 def foundations_page(sec, pages, posters):
@@ -384,6 +421,8 @@ def home_page(intro, by_section, posters, section_pages, versions_html=""):
 
 def about_page(intro, intro_bl):
     """The introduction from the f3nation.com Q Source page, linked from the menu."""
+    global IMAGE_ALT
+    IMAGE_ALT = "Picture from QSource"
     body = f"""<div class="wrap qp">
 <header class="qp-head"><p class="code">QSource</p><h1>About QSource</h1>
 {f'<p class="subtitle">{esc(intro["subtitle"])}</p>' if intro["subtitle"] else ""}</header>
@@ -393,8 +432,9 @@ def about_page(intro, intro_bl):
 </article>
 <p class="more about-more"><a href="/versions/">Other versions of QSource &rarr;</a> &nbsp;·&nbsp; <a href="/about-the-author/">About the author &rarr;</a></p>
 </div>"""
+    IMAGE_ALT = ""
     path = "/about/"
-    return path, page("About QSource — QSource", body, "What QSource is and how to use it.", path,
+    return path, page("About QSource — QSource", body, describe(intro_bl) or "What QSource is and how to use it.", path,
                       crumbs_html([("QSource", "/"), ("About", None)]))
 
 
@@ -528,6 +568,7 @@ def main():
         by_section[s["name"]].append(p)
     section_pages = {s["name"]: next((p for p in by_section[s["name"]] if p["ref"] == s["prefix"]), None) for s in SECTIONS}
     posters = {p["slug"]: first_image(split_study(p["body"])[1]) for p in qpages}
+    POSTER_ALT.update({image_id(src): f'{p["title"]} poster' for p in qpages for src in [posters[p["slug"]]] if src})
 
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)

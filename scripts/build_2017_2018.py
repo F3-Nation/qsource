@@ -106,6 +106,7 @@ def load_editions():
 
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
+    title = re.sub(r" — QSource$", " | F3 QSource", title)
     url = BASE_URL + path
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -198,6 +199,21 @@ def edition_badge(e):
             f'<span>From <i>{esc(e["title"])}</i>. {esc(e["note"])}</span></div>')
 
 
+def opening(statement, body_html, limit=155):
+    """Meta description: the statement, then the opening of the Synthesis
+    (or of the first part with text), cut at a word."""
+    m = re.search(r'<section class="part part-synthesis">(.*?)</section>', body_html, re.S) \
+        or re.search(r'<section class="part [^"]*">(.*?)</section>', body_html, re.S)
+    paras = re.findall(r"<p>(.*?)</p>", m.group(1), re.S) if m else []
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", "", p)) for p in paras)
+    if statement:
+        text = statement.rstrip(".") + ". " + text
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:–—-") + "…"
+
+
 def section_page(e, idx, eds):
     s = e["sections"][idx]
     secs = e["sections"]
@@ -232,7 +248,7 @@ def section_page(e, idx, eds):
     next_l = f'<a class="next" href="/{e["id"]}/{secs[idx+1]["slug"]}/"><small>Next</small>{esc(secs[idx+1]["code"])} {esc(secs[idx+1]["title"])}</a>' if idx + 1 < len(secs) else "<span></span>"
     body.append(f'<nav class="pager">{prev_l}{next_l}</nav></article>')
     title = f'{s["code"]} {s["title"]} — {e["short"]} — QSource' if s["code"] != "EndEx" else f'EndEx — {e["short"]} — QSource'
-    desc = s["statement"] or f'{s["title"]} from {e["title"]}.'
+    desc = opening(s["statement"], "\n".join(body)) or f'{s["title"]} from {e["title"]}.'
     path = f'/{e["id"]}/{s["slug"]}/'
     cr = crumbs_html([("QSource", "/"), (e["short"], f'/{e["id"]}/'), (f'{s["code"]} {s["title"]}' if s["code"] != "EndEx" else "EndEx", None)])
     return path, page(title, "\n".join(body), desc, path, cr)
