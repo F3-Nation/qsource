@@ -291,3 +291,22 @@ tbody th { font-family: Inter, system-ui, sans-serif; text-align: left; white-sp
    vanished on the dark background in dark mode. */
 .search-page #search input { color: var(--ink); background-color: var(--paper); }
 .search-page #search input::placeholder { color: var(--muted); opacity: 1; }
+
+/* Pictures in the text open full size when clicked (assets/lightbox.js). */
+img.zoomable { cursor: zoom-in; }
+img.zoomable:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+dialog.lightbox {
+  padding: 0; border: 0; background: transparent; max-width: 100vw; max-height: 100vh;
+  width: 100vw; height: 100vh; cursor: zoom-out;
+}
+dialog.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+dialog.lightbox::backdrop { background: rgba(0, 0, 0, .88); }
+dialog.lightbox img {
+  max-width: 96vw; max-height: 94vh; width: auto; height: auto; object-fit: contain;
+  border-radius: 6px; box-shadow: 0 10px 40px rgba(0, 0, 0, .5);
+}
+.lightbox-close {
+  position: fixed; top: 10px; right: 14px; width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, .15); color: #fff; font-size: 30px; line-height: 1; cursor: pointer;
+}
+.lightbox-close:hover, .lightbox-close:focus-visible { background: rgba(255, 255, 255, .3); }

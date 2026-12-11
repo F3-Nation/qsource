@@ -153,6 +153,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
     <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>. Text is reproduced exactly as it appears in each version; see <a href="/versions/">About these versions</a>.</p>
   </div>
 </footer>
+<script src="/assets/lightbox.js" defer></script>
 </body>
 </html>
 """

@@ -241,6 +241,7 @@ def image_id(src):
 # old cached stylesheet (/assets is cached for an hour, see firebase.json).
 import hashlib
 CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
+JS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "lightbox.js"), "rb").read()).hexdigest()[:10]
 
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
@@ -291,6 +292,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
     <a class="button f3-back" href="https://f3nation.com/">Back to F3Nation.com</a>
   </div>
 </footer>
+<script src="/assets/lightbox.js?v={JS_VERSION}" defer></script>
 </body>
 </html>
 """
