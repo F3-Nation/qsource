@@ -34,9 +34,8 @@ But that comfort leads the man to a new question. If The Force directs the lion 
 
 Ultimately, the ancient man finds himself asking the same things that we still ask today:
 
-# - WHAT will happen when I die?
-
-# - WHAT does that mean about the way I should live?
+- WHAT will happen when I die?
+- WHAT does that mean about the way I should live?
 
 Stripped of their dogmatic flourishes, every worldview boils down to the What-What. If I have been created, what of that which created me? These are the inherent questions of the Super Unknown.
 

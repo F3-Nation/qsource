@@ -34,13 +34,11 @@ Shared Virtue is unity in the Group’s Essentials. The Essentials are those Sta
 
 The universal Essentials for all SLTs are F3’s Leadership Virtues:
 
-# - Candor: graciously telling the hard Truth and demanding to hear it from others
-
-# - Commitment: unwavering loyalty to the Group and unflinching determination to accomplish its Mission
-
-# - Consistency: to be unchanging in nature, Standard or effect over time- Contentment: stability of emotion engendered by the Consistent pursuit of Joy rather than Happiness
-
-# - Courage: setting aside fear to turn hardship into grace
+- Candor: graciously telling the hard Truth and demanding to hear it from others
+- Commitment: unwavering loyalty to the Group and unflinching determination to accomplish its Mission
+- Consistency: to be unchanging in nature, Standard or effect over time
+- Contentment: stability of emotion engendered by the Consistent pursuit of Joy rather than Happiness
+- Courage: setting aside fear to turn hardship into grace
 
 Hopefully, not much needs to be said in explanation of why the Leadership Virtues are Essential to every SLT. Just imagine trying to share Leadership with a man who does not tell the Truth, is constantly changing his Standards or is emotionally unstable. It simply cannot be done.
 
