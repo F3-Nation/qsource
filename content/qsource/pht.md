@@ -12,11 +12,9 @@ A Habit is a regular tendency that is hard to give up. By regular, we mean perio
 
 A Habit, standing alone, can be positive, negative or neutral.
 
-# - A negative Habit is one that is damaging to the individual who engages in it, the people who might be affected by it or both. Texting while driving is an example of a negative Habit. It is a regular tendency that threatens the safety of the driver, his passengers and the motoring public with whom he shares the public roadway.
-
-# - A neutral Habit is one that is neither damaging nor Advantageous to the individual or anyone else. Chewing gum while driving is a neutral Habit. Although it might relax the driver, it does not create a superior circumstance through Movement. Most of what we call nervous Habits are neutral Habits. It is just repetitive behavior that has no significant effect on anyone. At their worst, they are a waste of time.
-
-# - A positive Habit, a Brick, is a regular tendency that is Advantageous to the individual or others. Wearing a seat belt is a positive Habit. It reduces the likelihood of serious injury in the event of collision, which is Advantageous to both the driver and his Concentrica.
+- A negative Habit is one that is damaging to the individual who engages in it, the people who might be affected by it or both. Texting while driving is an example of a negative Habit. It is a regular tendency that threatens the safety of the driver, his passengers and the motoring public with whom he shares the public roadway.
+- A neutral Habit is one that is neither damaging nor Advantageous to the individual or anyone else. Chewing gum while driving is a neutral Habit. Although it might relax the driver, it does not create a superior circumstance through Movement. Most of what we call nervous Habits are neutral Habits. It is just repetitive behavior that has no significant effect on anyone. At their worst, they are a waste of time.
+- A positive Habit, a Brick, is a regular tendency that is Advantageous to the individual or others. Wearing a seat belt is a positive Habit. It reduces the likelihood of serious injury in the event of collision, which is Advantageous to both the driver and his Concentrica.
 
 Through IMPACT, the HIM helps other men discontinue their negative Habits, minimize time spent on neutral Habits while initiating and ingraining positive Habits.
 
