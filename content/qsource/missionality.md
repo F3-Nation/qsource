@@ -86,8 +86,6 @@ But, because he’s a Pro, he also stays ready for the unexpected–and that is 
 
 The graveyards are full of indispensable men and yet the Earth keeps turning. Just say no. Stay Missional.
 
-Updated: 2025.04.01
-
 ![](/assets/qsource/668c13da7655a83b3e2bee80-0f38124116.webp)
 
 ### Additional Study Materials

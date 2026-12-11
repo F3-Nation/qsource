@@ -46,8 +46,6 @@ Conversely, the absence of HIMs in the pews leads the Shepherd to grow timid in 
 
 The presence of the HIM holds the Shepherd Accountable to the Truth.
 
-updated: 2025.03.13
-
 ![](/assets/qsource/668c0f49f73577e8aa3b114f-ab3e8a08d2.webp)
 
 ### Additional Study Materials

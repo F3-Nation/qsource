@@ -30,8 +30,6 @@ F3 is not alone in the employment of unique Language. Every Effective group has 
 
 Like the Army and the Patriots, F3 is also an organization that seeks Advantage. To do that Effectively requires a unique Language, and for us that is the Lexicon.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bf38d125af629547cc31a-6580ae1a13.webp)
 
 ### Additional Study Materials

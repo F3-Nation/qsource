@@ -126,8 +126,6 @@ A HIM will gain Influence through the exercise of his own positive Habits. But t
 
 None of us alone is a great man. We all stand on the shoulders of giants.
 
-UPDATED: May 21, 2025
-
 ![](/assets/qsource/668c154f350bac809ed978f1-b9945a3a9d.webp)
 
 ### Additional Study Materials

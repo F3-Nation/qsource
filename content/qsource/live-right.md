@@ -44,8 +44,6 @@ The HIM is also a man who finds that in his effort to Live Right by carrying the
 
 Although the HIM must Get Right to Live Right, once he begins Living Right, it is far easier for him to stay Right.
 
-updated: 2025.03.13
-
 ![](/assets/qsource/66967f87e1b5590f227104f9-bc02eede07.webp)
 
 ### Additional Study Materials

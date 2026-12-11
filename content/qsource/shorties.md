@@ -24,8 +24,6 @@ The HIM’s unwavering sacrifice for his children allows them the freedom to gro
 
 For them, he sacrifices everything.
 
-updated: 2025.03.11
-
 ![](/assets/qsource/668c083a8e395d4910d4b061-bd5b891112.webp)
 
 ### Additional Study Materials

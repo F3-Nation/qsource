@@ -32,8 +32,6 @@ The same is true in the life of man. A man must be breathing pure oxygen before 
 
 Get Right is the first quadrant of Preparedness because an un-Fit man is unprepared to help anyone else.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/669682d4e1b5597bf17108df-3b1ed69233.webp)
 
 ### Additional Study Materials

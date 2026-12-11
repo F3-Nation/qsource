@@ -68,8 +68,6 @@ Armed with that experience, I approached my Faith in a similar fashion. Through 
 
 Just as in my Practice of law, my Practice of Faith has been a cycle of learning-doing-learning. Although I have been a Christian for over ten years, I continue to Practice and Study so that I can Accelerate my Skill. If I were to stop, and as soon as I stopped, my Skill would begin to Decelerate.
 
-updated: 2025.03.13
-
 ![](/assets/qsource/668c0e78ad1e6416782ec01a-2eba083621.webp)
 
 ### Additional Study Materials

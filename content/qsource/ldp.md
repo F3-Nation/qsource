@@ -38,8 +38,6 @@ As a result, we do not dictate the precise manner in which our Leaders are to ex
 
 This model, decentralized execution toward central purpose, is not something unique to F3 or a theory that we invented. It is the LDP-methodology employed by the great Leaders of healthy Communities, Effective Organizations and dynamic Teams and always has been.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bf820ad1e64753c2ea235-42f4afef9c.webp)
 
 ### Additional Study Materials

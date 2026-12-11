@@ -40,8 +40,6 @@ While the strong effects vary, and the force of the contact required to obtain t
 
 A Survivor is a man oppressed by the futility of his life. To free him from that oppression, the HIM initiates forcible contact.
 
-Updated: 2025.04.01
-
 ![](/assets/qsource/668c10457655a87c8b2becf5-b97b1f1ee5.webp)
 
 ### Additional Study Materials

@@ -74,8 +74,6 @@ Anybody can stay married on a full belly. But it is within the crucible of hunge
 
 Marriage is a Team, not a Community. It requires Proximity and purpose to succeed. It transforms a man from a selfish Happiness-junkie into a selfless Joy-seeker. The HIM knows if he fails at his M, nothing else he does will matter.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668c0594ad1e64490a2eba16-e768478cef.webp)
 
 ### Additional Study Materials

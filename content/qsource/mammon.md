@@ -54,8 +54,6 @@ Because it is easy, affirming and controllable, the temptation to elevate the im
 
 The HIM may love his work, but he does not live to work. Instead, he works to enrich the lives of those he loves and with whom he lives.
 
-updated: 2025.03.13
-
 ![](/assets/qsource/668c0cda7655a821962be96a-3f6ab84faf.webp)
 
 ### Additional Study Materials

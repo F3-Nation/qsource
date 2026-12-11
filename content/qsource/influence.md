@@ -42,8 +42,6 @@ Finally, they approached Problem-solving like Pros rather than Amateurs. For the
 
 They were the type of men who would cast a light, if it were both possible and necessary, but would never curse the darkness if it wasn’t.
 
-Updated: 2025.04.01
-
 ![](/assets/qsource/668c1238f73577050c3b12ef-19124eeb98.webp)
 
 ### Additional Study Materials

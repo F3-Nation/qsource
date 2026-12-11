@@ -30,8 +30,6 @@ A great Leader accelerates throughout his life. He views leadership as a craft t
 
 The great Leader knows that if his love is not great, then neither will be his leadership.
 
-(updated 2025.03.10)
-
 ![](/assets/qsource/668bedc474ee2ee9d370f178-69b2d5f952.webp)
 
 ### Additional Study Materials

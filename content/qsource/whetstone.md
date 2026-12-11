@@ -38,8 +38,6 @@ Nothing closes the hypocrisy gap for a man like having a Blade. Helping another 
 
 Hypocrisy is dependent upon selfishness and self-delusion. The Whetstone results in an abandonment of self which deprives hypocrisy the fuel it needs to survive. By talking the talk to his Blade, the Stone finds himself more Prepared to walk his own walk.
 
-updated: 2025.03.11
-
 ![](/assets/qsource/668c0bda0ec020a08ce136c8-2d439aa0fe.webp)
 
 ### Additional Study Materials

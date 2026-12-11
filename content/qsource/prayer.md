@@ -60,8 +60,6 @@ Hope is not self-generated. It starts with a firm belief that some force outside
 
 To have Hope in the Creator, a man must speak to him every day through Prayer. It is a positive Habit, one of the Bricks that comprise a HIM’s Guardrails–the foundational precepts that protect and incentive his Acceleration to Advantage. They make the difference between the Pro and the Amateur.
 
-updated: 2025.03.13
-
 ![](/assets/qsource/668c0db75181ef1f5f0cfce5-659962a6bd.webp)
 
 ### Additional Study Materials

@@ -165,7 +165,7 @@ def render(bl):
             html_out.append(f"<{tag}>{inline(b[2])}</{tag}>")
         elif b[0] == "p":
             t = b[1]
-            cls = ' class="updated"' if re.match(r"updated:", t, re.I) else ""
+            cls = ""
             only_img = re.fullmatch(r"(\[?!\[[^\]]*\]\([^)]+\)(\]\([^)]+\))?\s*)+", t)
             if only_img:
                 cls = ' class="figure"'

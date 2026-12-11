@@ -58,8 +58,6 @@ Now would be a good time to anticipate some pushback towards my views on Queen/A
 
 To Get Right, we have to serve the Queen.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/tmpoj2rvog6-c7c06ba592.webp)
 
 ### Additional Study Materials

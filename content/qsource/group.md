@@ -80,8 +80,6 @@ At its most Effective, a Lizard is little more than a network of Teams that work
 
 Whether a leader is concerned with the health of his Community, the Effectiveness of his Organization or the dynamism of his Teams (or all three), the QSource provides a framework for him to more skillfully influence Movement to Advantage – which is the heart of leadership.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bf4fff8043acd1d45bb16-0bad0e0557.webp)
 
 ### Additional Study Materials

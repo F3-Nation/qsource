@@ -46,8 +46,6 @@ Knowing that, I work to keep Accelerating in the other aspects of my Fitness, th
 
 While I can never out-paddle my Jester, the faster my boat is Accelerating through the water the harder it is for him to capsize it.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668c0463ba223d1479f815d4-f8b15571d7.webp)
 
 ### Additional Study Materials

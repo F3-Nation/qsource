@@ -54,8 +54,6 @@ While discretion may be the freedom to decide what to do in a given situation, f
 
 The stronger the Guardrails, the faster you can drive.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bfa01350bac6b1cd965c3-d324dd23bd.webp)
 
 ### Additional Study Materials

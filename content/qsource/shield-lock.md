@@ -48,8 +48,6 @@ Periodic is the final element of the 3P. The Shield Lock must come together peri
 
 Pain is finite. The more it is parceled, the easier it is to bear.
 
-updated: 2025.03.11
-
 ![](/assets/qsource/668c095df8cd221ee19dea78-3a83a56467.webp)
 
 ### Additional Study Materials

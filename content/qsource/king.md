@@ -28,8 +28,6 @@ But what is true for both men, and all men seeking to Accelerate, is that it wor
 
 It’s simple really. If you want to learn how to run faster, just find a faster man. And chase him until you catch him.
 
-updated: 2025.03.10
-
 ![](/assets/qsource/668bfb5574ee2e67c170f955-c9a9a5f761.webp)
 
 ### Additional Study Materials

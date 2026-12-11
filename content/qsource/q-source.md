@@ -18,8 +18,6 @@ As F3 grew, and the limits of this rudimentary method became increasingly clear 
 
 From this search, the QSource was born. It is the integrated expression of F3’s leadership philosophy. It is our leadership manual. As such, it is designed to be used by F3 members to improve their leadership skills for the benefit of their families, workplaces and neighborhoods. However, because it is based on timeless principles, it is also useful for any group that wants to improve the leadership skills of its members.
 
-updated: 2025.03.10
-
 # How to Use This
 
 Follow along with 43Feet’s weekly QSource Podcast or Listen below, join a local Region’s QSource meetup, or study on your own using the resources found below.
