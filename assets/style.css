@@ -310,3 +310,19 @@ dialog.lightbox img {
   background: rgba(255, 255, 255, .15); color: #fff; font-size: 30px; line-height: 1; cursor: pointer;
 }
 .lightbox-close:hover, .lightbox-close:focus-visible { background: rgba(255, 255, 255, .3); }
+
+/* Media kit (/media-kit/) */
+.kit .kit-all { display: grid; grid-template-columns: auto 1fr; gap: 10px 14px; align-items: center; margin: 18px 0 8px; font: 14px Inter, system-ui, sans-serif; color: var(--muted); }
+.kit .kit-note { font: 14px/1.5 Inter, system-ui, sans-serif; color: var(--muted); }
+.kit h2 { font: 700 24px Oswald, Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: .03em; margin: 34px 0 6px; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+.kit-list { list-style: none; margin: 0; padding: 0; }
+.kit-list li { border-bottom: 1px solid var(--rule); padding: 14px 0; }
+.kit-list h3 { font: 600 17px Inter, system-ui, sans-serif; margin: 0 0 10px; }
+.kit-list h3 a { color: var(--ink); text-decoration: none; }
+.kit-imgs { display: flex; flex-wrap: wrap; gap: 16px; }
+.kit-imgs figure { margin: 0; width: 150px; }
+.kit-imgs img { width: 150px; height: auto; display: block; border-radius: 4px; }
+.kit-imgs figcaption { margin-top: 6px; font: 13px Inter, system-ui, sans-serif; }
+.kit-imgs a.dl { color: var(--link); }
+.site-footer a.footer-kit { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 600px) { .kit-imgs figure, .kit-imgs img { width: 104px; } .kit .kit-all { grid-template-columns: 1fr; } }

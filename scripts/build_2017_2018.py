@@ -151,6 +151,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
     <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>. Text is reproduced exactly as it appears in each version; see <a href="/versions/">About these versions</a>.</p>
+    <a class="footer-kit" href="/media-kit/">Media kit</a>
   </div>
 </footer>
 <script src="/assets/lightbox.js" defer></script>

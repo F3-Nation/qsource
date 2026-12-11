@@ -35,6 +35,7 @@ forwarded by swapping the domain (`f3nation.com/queen` → `/queen/`):
 | `/get-right/`, `/live-right/`, `/lead-right-q3/`, `/leave-right/` | The four quadrants (Q1–Q4) |
 | `/drp/`, `/queen/` … `/lizard-building/` | The 46 QPoints |
 | `/search/` | Search |
+| `/media-kit/` | Every QPoint poster and its Questions/Challenges cards, to download one by one or as ZIPs (built by `scripts/build.py`) |
 
 `/q-source`, `/q-source-index` and `/lead-right` redirect (see
 `firebase.json`).

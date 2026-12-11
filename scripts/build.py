@@ -289,6 +289,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
     <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The current version is based on the text published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
+    <a class="footer-kit" href="/media-kit/">Media kit</a>
     <a class="button f3-back" href="https://f3nation.com/">Back to F3Nation.com</a>
   </div>
 </footer>
@@ -549,6 +550,84 @@ def squash(name):
     return re.sub(r"[^A-Z0-9]", "", name.upper())
 
 
+# ---------------------------------------------------------------- media kit
+# /media-kit/: every QPoint's poster and its Questions and Challenges cards,
+# one at a time or all at once in a ZIP. The cards follow the poster on the
+# page, always Questions first, then Challenges.
+
+KIT_KINDS = ["poster", "questions", "challenges"]
+KIT_DATE = (2024, 1, 1, 0, 0, 0)  # fixed, so the ZIPs only change when a picture does
+
+
+def kit_images(p, poster):
+    """[(kind, src)] for one QPoint: the poster, then its cards."""
+    out, seen = [], set()
+    for src in [poster] + re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", p["body"]):
+        i = image_id(src)
+        if src and i not in seen:
+            seen.add(i)
+            out.append(src)
+    return list(zip(KIT_KINDS, out))
+
+
+def kit_name(p, kind, src):
+    return f'{p["ref"]} {p["name"]} - {kind.capitalize()}{os.path.splitext(src)[1]}'
+
+
+def write_zip(name, files):
+    import zipfile
+    path = os.path.join(OUT, "media-kit", name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:  # pictures are compressed already
+        for arc, src in files:
+            info = zipfile.ZipInfo(arc, KIT_DATE)
+            info.external_attr = 0o644 << 16
+            z.writestr(info, open(os.path.join(ROOT, src.lstrip("/")), "rb").read())
+    return os.path.getsize(path)
+
+
+def media_kit(qpages, sec_of, posters):
+    groups, all_files, poster_files = [], [], []
+    for sec in SECTIONS:
+        items = []
+        for p in qpages:
+            if sec_of[p["slug"]] is not sec:
+                continue
+            imgs = kit_images(p, posters[p["slug"]])
+            folder = f'QSource images/{sec["name"]}/'
+            for kind, src in imgs:
+                all_files.append((folder + kit_name(p, kind, src), src))
+                if kind == "poster":
+                    poster_files.append(("QSource posters/" + kit_name(p, kind, src), src))
+            cards = "".join(
+                f'<figure><img src="{esc(src)}" alt="{esc(p["title"])} {kind}" loading="lazy" width="988" height="1394">'
+                f'<figcaption><a class="dl" href="{esc(src)}" download="{esc(kit_name(p, kind, src))}">Download {kind}</a></figcaption></figure>'
+                for kind, src in imgs)
+            items.append(f'<li><h3><a href="/{p["slug"]}/">{esc(p["ref"])} {esc(p["name"])}</a></h3><div class="kit-imgs">{cards}</div></li>')
+        groups.append(f'<section><h2>{esc(sec["name"])}</h2><ul class="kit-list">{"".join(items)}</ul></section>')
+
+    def mb(n):
+        return f"{n / 1e6:.1f} MB"
+    all_size = write_zip("qsource-images.zip", all_files)
+    poster_size = write_zip("qsource-posters.zip", poster_files)
+    body = f"""<div class="wrap kit">
+<header class="qp-head"><p class="code">QSource</p><h1>Media kit</h1>
+<p class="subtitle">Every QPoint poster, with the Questions and Challenges cards, free to download and share.</p></header>
+<div class="kit-all">
+<a class="button" href="/media-kit/qsource-images.zip" download>Download everything</a>
+<span>{len(all_files)} images, ZIP, {mb(all_size)}</span>
+<a class="button" href="/media-kit/qsource-posters.zip" download>Download the posters</a>
+<span>{len(poster_files)} posters, ZIP, {mb(poster_size)}</span>
+</div>
+<p class="kit-note">Click a picture to see it full size, or use its Download link to save that one. Each picture is 988 &times; 1394 pixels.</p>
+{"".join(groups)}
+</div>"""
+    path = "/media-kit/"
+    return path, page("Media kit — QSource", body,
+                      "Download every QSource poster, with the Questions and Challenges cards, one at a time or all at once.",
+                      path, crumbs_html([("QSource", "/"), ("Media kit", None)]))
+
+
 def write(path, text):
     out = os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -581,7 +660,7 @@ def main():
     earlier = earlier_versions(eds)
     by_name = {squash(p["name"]): p for p in qpages}
     home, about = home_page(intro, by_section, posters, section_pages, versions_section(eds))
-    pages = [home, about, search_page(),
+    pages = [home, about, search_page(), media_kit(qpages, sec_of, posters),
              versions_page(eds, len(qpages) + 1)]
     for sec in SECTIONS:
         if not section_pages[sec["name"]]:

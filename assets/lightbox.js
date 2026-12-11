@@ -1,7 +1,7 @@
 // Click (or tap, or Enter) a picture in the text to see it full size.
 // Pictures that are already links (to another page or a shop) are left alone.
 (function () {
-  var imgs = document.querySelectorAll(".essay img, .study img, .intro img, .qpoint img");
+  var imgs = document.querySelectorAll(".essay img, .study img, .intro img, .qpoint img, .kit-imgs img");
   if (!imgs.length) return;
   var dlg = document.createElement("dialog");
   dlg.className = "lightbox";
