@@ -26,9 +26,9 @@ T is for Trust: reliance between Team Members–the Virtuous Leader builds Trust
 
 E is for Equipping: matching the Team Members to its Mission–the Virtuous Leader ensures his Team has what it needs to be Effective.
 
-A is for [Accountability.TEAM](http://accountability.team/): setting and maintaining high Standards within the Team–the Virtuous Leader instills a culture of Accountability within the Team that fosters Teamwork and mutual respect.
+A is for [Accountability.TEAM](/accountability-team/): setting and maintaining high Standards within the Team–the Virtuous Leader instills a culture of Accountability within the Team that fosters Teamwork and mutual respect.
 
-M is for [Missionality.TEAM](http://missionality.team/): prioritizing Team Mission accomplishment–the Virtuous Leader never lets the Team Members forget what they combined to accomplish.
+M is for [Missionality.TEAM](/missionality-team/): prioritizing Team Mission accomplishment–the Virtuous Leader never lets the Team Members forget what they combined to accomplish.
 
 For the Team to be Dynamic, the Virtuous Leader must continually reinforce each aspect of the process. He must constantly strengthen Trust, both between each Member and between the Members and himself. He must ensure that Team has the Members it needs to accomplish its Mission and that each man is fully Equipped to do what is required of him for Team success. He does this by adding Members as needed, removing Members who cause the Team to Decelerate and realigning Members as they gain skills or the Team Mission changes. Finally, he must keep the Mission forefront in all the Team does and continually direct and focus the Members toward its accomplishment.
 
