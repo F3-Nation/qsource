@@ -326,3 +326,8 @@ dialog.lightbox img {
 .kit-imgs a.dl { color: var(--link); }
 .site-footer a.footer-kit { white-space: nowrap; flex-shrink: 0; }
 @media (max-width: 600px) { .kit-imgs figure, .kit-imgs img { width: 104px; } .kit .kit-all { grid-template-columns: 1fr; } }
+
+/* English / Español switch in the header, and the note on draft translations */
+.top-nav a.lang-switch { display: inline-flex; align-items: center; gap: 6px; opacity: 1; font-weight: 600; }
+.draft-note { background: var(--accent-soft); color: var(--ink); font: 14px/1.5 Inter, system-ui, sans-serif; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.draft-note a { font-weight: 600; }
