@@ -394,6 +394,20 @@ def tile(p, poster):
             f'<span class="ref">{esc(p["ref"])}</span><span class="t">{esc(p["name"])}</span></a></li>')
 
 
+def quick_nav(prev, nxt, prev_word, next_word):
+    """The small previous / next links at the top of a page (the big ones are at
+    the bottom). prev and nxt are (href, label) or None."""
+    def link(item, cls, word, arrow_before, arrow_after):
+        if not item:
+            return "<span></span>"
+        href, label = item
+        return (f'<a class="{cls}" href="{esc(href)}" title="{esc(word)}: {esc(label)}">'
+                f'{arrow_before}<span class="visually-hidden">{esc(word)}: </span>{esc(label)}{arrow_after}</a>')
+    return ('<nav class="quick-nav" aria-label="' + esc(prev_word) + ' / ' + esc(next_word) + '" data-pagefind-ignore>'
+            + link(prev, "prev", prev_word, '<span aria-hidden="true">&larr; </span>', "")
+            + link(nxt, "next", next_word, "", '<span aria-hidden="true"> &rarr;</span>') + "</nav>")
+
+
 def tiles(pages, posters):
     return '<ul class="tiles">' + "".join(tile(p, posters.get(p["slug"])) for p in pages) + "</ul>"
 
@@ -411,6 +425,10 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
     pager = (
         (f'<a class="prev" href="{PREFIX}/{prev_p["slug"]}/"><small>{T("previous")}</small>{esc(prev_p["ref"])} {esc(prev_p["name"])}</a>' if prev_p else "<span></span>")
         + (f'<a class="next" href="{PREFIX}/{next_p["slug"]}/"><small>{T("next")}</small>{esc(next_p["ref"])} {esc(next_p["name"])}</a>' if next_p else "<span></span>"))
+    quick = quick_nav(
+        (f'{PREFIX}/{prev_p["slug"]}/', f'{prev_p["ref"]} {prev_p["name"]}') if prev_p else None,
+        (f'{PREFIX}/{next_p["slug"]}/', f'{next_p["ref"]} {next_p["name"]}') if next_p else None,
+        T("previous"), T("next"))
     study = f'<aside class="study" data-pagefind-body>{render(study_bl)}</aside>' if study_bl else ""
     in_section = ""
     if is_section and children:
@@ -420,6 +438,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
         links = "".join(f'<a href="{esc(h)}">{esc(ed)}: {esc(code)}</a>' for ed, h, code in earlier)
         earlier_html = f'<p class="other-versions"><b>{T("earlier")}</b>{links}</p>'
     body = f"""<div class="wrap qp">
+{quick}
 <header class="qp-head">
 <p class="code">{esc(p["ref"])}</p>
 <h1 data-pagefind-meta="title:{esc(p["ref"])} {esc(p["name"])}">{esc(p["name"])}</h1>
@@ -585,6 +604,7 @@ def load_old():
     old = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
     old.page = page
+    old.quick_nav = quick_nav
     old.BASE_URL = BASE_URL
     return old
 

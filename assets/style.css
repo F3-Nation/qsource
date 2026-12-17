@@ -331,3 +331,9 @@ dialog.lightbox img {
 .top-nav a.lang-switch { display: inline-flex; align-items: center; gap: 6px; opacity: 1; font-weight: 600; }
 .draft-note { background: var(--accent-soft); color: var(--ink); font: 14px/1.5 Inter, system-ui, sans-serif; padding: 8px 0; border-bottom: 1px solid var(--rule); }
 .draft-note a { font-weight: 600; }
+
+/* Small previous / next links at the top of a page (the big ones are at the bottom) */
+.quick-nav { display: flex; justify-content: space-between; gap: 16px; font: 500 14px/1.4 Inter, system-ui, sans-serif; margin: 12px 0 4px; }
+.quick-nav a { color: var(--muted); text-decoration: none; max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.quick-nav a:hover { color: var(--link); text-decoration: underline; }
+.quick-nav .next { margin-left: auto; text-align: right; }

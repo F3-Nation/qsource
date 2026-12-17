@@ -228,7 +228,12 @@ def section_page(e, idx, eds):
                 others.append(f'<a href="/{o["id"]}/{t["slug"]}/">{esc(o["short"])}: {esc(t["code"])} {esc(t["title"])}</a>')
     other_html = ('<aside class="other-versions"><b>This section in other versions</b>'
                   + "".join(others) + "</aside>") if others else ""
-    body = [f'<article class="qpoint" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">', edition_badge(e),
+    prev_s = secs[idx - 1] if idx > 0 else None
+    next_s = secs[idx + 1] if idx + 1 < len(secs) else None
+    quick = quick_nav((f'/{e["id"]}/{prev_s["slug"]}/', f'{prev_s["code"]} {prev_s["title"]}') if prev_s else None,
+                      (f'/{e["id"]}/{next_s["slug"]}/', f'{next_s["code"]} {next_s["title"]}') if next_s else None,
+                      "Previous", "Next")
+    body = [f'<article class="qpoint" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">', quick, edition_badge(e),
             f'<p class="code">{esc(s["code"]) if s["code"] != "EndEx" else ""}</p>',
             f'<h1 data-pagefind-meta="title:{esc(s["code"]) + " " if s["code"] != "EndEx" else ""}{esc(s["title"])}">{esc(s["title"])}</h1>']
     if s["statement"]:
