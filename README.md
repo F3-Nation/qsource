@@ -97,8 +97,9 @@ the SoundCloud embed code (Share → Embed: `…api.soundcloud.com/tracks/<ID>�
 
 - `creators` and `series`: who made the recordings (with their F3 region) and
   the podcasts or series they belong to.
-- `items`: any other recording (SoundCloud, YouTube or Vimeo, audio or video),
-  tagged with the QPoints it covers, its series, creator and date.
+- `items`: any other recording (SoundCloud, YouTube, Apple Podcasts, Spotify
+  or Vimeo, audio or video), tagged with the QPoints it covers, its series,
+  creator and date. Sources are episode links, so each one plays in the page.
 - `featured`: the recordings at the top of the page.
 - `this_week_start`: the Monday the weekly QPoint rotation starts from (F1,
   then one QPoint a week in reading order). The page holds every week's
@@ -119,7 +120,8 @@ podcast feed. A recording goes in only if it:
   named podcast).
 
 The same episode on several platforms (SoundCloud, Apple Podcasts, Spotify,
-YouTube…) is one entry with several `sources`. Anything uncertain gets
+YouTube…) is one entry with several `sources`; a shortened or edited
+re-release is not listed again (the original is). Anything uncertain gets
 `"status": "review"` with the question in `editorial.basis`: the build checks
 it but the site never shows it, until an editor confirms it and removes the
 status. Recordings turned down are listed under `excluded`, with the reason.
