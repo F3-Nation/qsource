@@ -8,7 +8,7 @@ original_url: "https://f3nation.com/preparedness"
 
 ## There are four quadrants of preparedness: get right, live right, lead right and leave right
 
-Because it is a Lizard, F3 is an Organization of leaders rather than an Organization with leaders. As such, every Member of F3 is asked and expected to be a leader both within F3 and in the other Groups in which he is a Member. This ethic arises from our Mission , which is to plant, serve and grow men’s small workout groups in order to invigorate male community leadership.
+Because it is a Lizard, F3 is an Organization of leaders rather than an Organization with leaders. As such, every Member of F3 is asked and expected to be a leader both within F3 and in the other Groups in which he is a Member. This ethic arises from our Mission, which is to plant, serve and grow men’s small workout groups in order to invigorate male community leadership.
 
 Within F3 a leader is called the Q, which we define as a leader who takes responsibility for the Outcome in the Groups of which he is a Member.
 
@@ -60,7 +60,7 @@ Each QPoint is organized into four components that are designed to convey the es
 
 ### Love is the accelerant of Preparedness
 
-Each QPoint is a simple call to a difficult action that is designed to help the Q lay the Bricks necessary to form the Guardrails that will enable him to accelerate his G3L throughout his entire life. We call this process of Preparedness Bricklaying , and we know that it is not easy. It requires both the knowledge that change is required and the willingness to make it. While the former can be learned through Schooling (something every man is accustomed to doing), the latter requires a change of heart (something very few men do in the course of their lives).
+Each QPoint is a simple call to a difficult action that is designed to help the Q lay the Bricks necessary to form the Guardrails that will enable him to accelerate his G3L throughout his entire life. We call this process of Preparedness Bricklaying, and we know that it is not easy. It requires both the knowledge that change is required and the willingness to make it. While the former can be learned through Schooling (something every man is accustomed to doing), the latter requires a change of heart (something very few men do in the course of their lives).
 
 Heart change requires passion, and by that we mean the willingness to suffer through the obstacles that always appear in the path of any Movement toward Advantage. Nothing good comes easily, nor should it, for it is what a man learns about himself during a difficult journey that makes him an Effective guide for those that come afterward. It is not just the willingness to take the journey that makes a leader great, it is the quality of the map he draws along the way and his desire to share it with others for their Advantage.
 

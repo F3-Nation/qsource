@@ -32,7 +32,7 @@ Correction: zealously advocating for shared virtue
 
 Targeting: initiating Missionality in others
 
-Bad Habits are easy to slip into, but hard to break. Positive Habits are hard to develop, but easy to slip out of. If it were otherwise, people would simply replace their bad Habits with good ones without the help of anyone else. But it doesn’t work that way. Most people need forcible contact from another person in order to replace their negative Habits with positive ones. This help is best delivered in the form of the Positive Habit Transfer (PHT) .
+Bad Habits are easy to slip into, but hard to break. Positive Habits are hard to develop, but easy to slip out of. If it were otherwise, people would simply replace their bad Habits with good ones without the help of anyone else. But it doesn’t work that way. Most people need forcible contact from another person in order to replace their negative Habits with positive ones. This help is best delivered in the form of the Positive Habit Transfer (PHT).
 
 PHT starts with Influence. Through word and deed, the HIM Persuasively models his own positive Habits to ignite a desire for change in others. This presupposes that the HIM actually engages in the positive Habits he is trying to model as it is axiomatic that no man can give away what he himself does not possess. It would be like trying to start a fire with a cold ember.
 

@@ -40,7 +40,7 @@ The bad news for a Sad Clown is that the Sur-Ser Continuum is not static. If he 
 
 The good news for a Sad Clown is that the Sur-Ser Continuum is not static. No matter how long he has been a Sad Clown, any man can begin Movement toward Servanthood, but only through the IMPACT brought about by something else interceding. The HIM, because he lives to Purposefulness, is the agent of that intercession.
 
-The HIM is also a man who finds that in his effort to Live Right by carrying the Survivors and IMPACTing the Sad Clowns he gets an unexpected benefit–he himself is kept Right. It’s ironic, but having abandoned Existential Continuity in order to Serve , the HIM finds that he is kept personally aligned.
+The HIM is also a man who finds that in his effort to Live Right by carrying the Survivors and IMPACTing the Sad Clowns he gets an unexpected benefit–he himself is kept Right. It’s ironic, but having abandoned Existential Continuity in order to Serve, the HIM finds that he is kept personally aligned.
 
 Although the HIM must Get Right to Live Right, once he begins Living Right, it is far easier for him to stay Right.
 

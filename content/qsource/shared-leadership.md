@@ -24,7 +24,7 @@ A Shared Leadership Team is formed by the Members of a Community or Organization
 
 ## A Shared Leadership Team requires Trust, Shared Virtue and mutual Competence between its Members
 
-Trust is reliance between Team Members. Together with Equipping , Accountibity-TEAM and Missionality-TEAM , it is one of the four necessary components of Team Development .
+Trust is reliance between Team Members. Together with Equipping, Accountibity-TEAM and Missionality-TEAM, it is one of the four necessary components of Team Development.
 
 Without Trust, Teamwork is impossible. Men cannot act in concert without reliance upon one another because they will spend valuable time and energy watching their back instead of focusing on their individual role. The rowers cannot abandon themselves to their oars without faith in their coxswain.
 

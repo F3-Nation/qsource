@@ -48,7 +48,7 @@ Because he is not a Mascot, a HIM must be resolute in proclaiming the foundation
 
 ## Faith is a practice that requires Study to Accelerate
 
-Law, medicine or anything else that is practiced must be approached as a learn-ed pursuit. While its foundational tenets may be immutable, the understanding of its practitioners is ever-evolving. Lawyers do not stop studying the law after they pass the bar and doctors do not pack up their anatomy books after they perform their first surgery. They keep learning to become increasingly competent and evolve their understanding of what they Practice . They do this through disciplined study, at a depth and frequency sufficient to Accelerate their Skill .
+Law, medicine or anything else that is practiced must be approached as a learn-ed pursuit. While its foundational tenets may be immutable, the understanding of its practitioners is ever-evolving. Lawyers do not stop studying the law after they pass the bar and doctors do not pack up their anatomy books after they perform their first surgery. They keep learning to become increasingly competent and evolve their understanding of what they Practice. They do this through disciplined study, at a depth and frequency sufficient to Accelerate their Skill.
 
 Faith, a person’s Right relationship with his Creator, is also a Practice. It is dynamic rather than static, in that it is either Accelerating or it is Decelerating. It never just is.
 

@@ -14,7 +14,7 @@ Now apply this image to the life of a man. If he has become (or always was) un-R
 
 ## An unfit man is a slave to his lack of self-control
 
-Fitness is a man’s Right relationship with himself, Fellowship is his Right relationship with the people with whom he is in Proximity and Faith is his Right relationship with his creator, the SkyQ .
+Fitness is a man’s Right relationship with himself, Fellowship is his Right relationship with the people with whom he is in Proximity and Faith is his Right relationship with his creator, the SkyQ.
 
 The order of the Get Right (1-Fitness, 2-Fellowship and 3-Faith) is prescriptive, not random. Although it might seem philosophically that Faith should come first and that Fellowship should precede Fitness, that just does not turn out to be true as a practical matter.
 

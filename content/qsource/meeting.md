@@ -26,9 +26,9 @@ This is the power of Faith and the secret sauce to why F3 is an Effective Organi
 
 ## To leave a legacy, a man must be competent in the practice of his Belief System
 
-To be competent in one’s Faith requires Skill, which results from Practice–practical application that turns head-knowledge into heart-knowledge. Meeting (like Prayer and Study) is a Brick in the Practice of Faith. It is a positive Habit that increases a HIM’s Skill. Because a Virtuous Leader lives according to a particular Belief System, he regards the Acceleration of his Faith as a Mission-essential Task , something that must be done Competently .
+To be competent in one’s Faith requires Skill, which results from Practice–practical application that turns head-knowledge into heart-knowledge. Meeting (like Prayer and Study) is a Brick in the Practice of Faith. It is a positive Habit that increases a HIM’s Skill. Because a Virtuous Leader lives according to a particular Belief System, he regards the Acceleration of his Faith as a Mission-essential Task, something that must be done Competently.
 
-A Virtuous Leader is an Effective Leader who also possesses the Leadership Virtues, which are the Habits and Ethics of moral excellence. These define what a Leader is and are distinct from the Leadership Skills, which are capabilities that enable him to do what an Effective Leader does .
+A Virtuous Leader is an Effective Leader who also possesses the Leadership Virtues, which are the Habits and Ethics of moral excellence. These define what a Leader is and are distinct from the Leadership Skills, which are capabilities that enable him to do what an Effective Leader does.
 
 A man who is an Effective Leader will be followed while he is physically present to apply direct and Proximate influence. If he is very Effective, he may also be able to exert indirect and less Proximate influence outside of his physical presence. However, for his influence to outlast his lifetime requires a Legacy, and only a Virtuous Leader will create that through the consistent application of the Leadership Skills in a manner that is both guided and governed by his Belief System.
 

@@ -20,13 +20,13 @@ For great Leaders, developing new leaders is leadership, of the highest caliber.
 
 Healthy Communities, Effective Organizations and dynamic Teams each employ some form of an LDP that is periodically adjusted to suit their unique need for Leaders and the manner by which they develop them. While every LDP reflects the purpose and character of the particular Group in which it is housed, every useful process has a form of the same four components:
 
-– First there is some kind of Schooling , the didactic instruction that the potential Leader receives on the timeless fundamentals of leadership.
+– First there is some kind of Schooling, the didactic instruction that the potential Leader receives on the timeless fundamentals of leadership.
 
-– The second component is Apprenticeship , where the new Leader is given the chance to develop the skills he learned from his Schooling under the watchful eye of a more experienced Leader.
+– The second component is Apprenticeship, where the new Leader is given the chance to develop the skills he learned from his Schooling under the watchful eye of a more experienced Leader.
 
-– Third comes Opportunity , the chance for the growing Leader to put what he has learned into practice under conditions where he is directly responsible for the outcome. While Schooling + Apprenticeship creates a Leader with the potential to be Effective, Opportunity is the required element for the man’s skill to become kinetic and have actual impact on his Group.
+– Third comes Opportunity, the chance for the growing Leader to put what he has learned into practice under conditions where he is directly responsible for the outcome. While Schooling + Apprenticeship creates a Leader with the potential to be Effective, Opportunity is the required element for the man’s skill to become kinetic and have actual impact on his Group.
 
-– The fourth component is Failure . A Lizard uses its LDP to intentionally court minor disaster in order to fully develop its Leaders, because it is from Failure that Leaders learn the most. Success teaches far less because it does not isolate what works from what does not the way Failure does.
+– The fourth component is Failure. A Lizard uses its LDP to intentionally court minor disaster in order to fully develop its Leaders, because it is from Failure that Leaders learn the most. Success teaches far less because it does not isolate what works from what does not the way Failure does.
 
 ## The LDP depends upon decentralized execution to a central purpose
 
