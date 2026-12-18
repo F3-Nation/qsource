@@ -221,6 +221,61 @@ def split_study(md):
     return bl[:at], bl[at:]
 
 
+# ---------------------------------------------------------------- podcasts
+# SoundCloud players for the current version's QPoints. Which episode goes on
+# which page is in content/qsource/podcasts.json. Each player sits right after
+# the link to its episode under "Podcasts", so the page's own links and year
+# headings stay as they are.
+
+PODCASTS_FILE = os.path.join(CONTENT, "podcasts.json")
+SOUNDCLOUD_PLAYER = ("https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F{track_id}"
+                     "&auto_play=false&show_comments=false&show_artwork=false&show_user=false")
+
+
+def load_podcasts(page_slugs):
+    """podcasts.json -> {page slug: [episode, ...]}, checked so a typo stops the build."""
+    data = json.load(open(PODCASTS_FILE, encoding="utf-8"))["pages"]
+    seen = set()
+    for slug, entry in data.items():
+        if slug not in page_slugs:
+            raise SystemExit(f"podcasts.json: no page content/qsource/{slug}.md")
+        for ep in entry["episodes"]:
+            if not re.fullmatch(r"\d+", ep["track_id"]) or ep["track_id"] in seen:
+                raise SystemExit(f"podcasts.json: {slug}: bad or repeated track_id {ep['track_id']!r}")
+            seen.add(ep["track_id"])
+    return {slug: entry["episodes"] for slug, entry in data.items()}
+
+
+def podcast_player(ep, page_title):
+    """One compact SoundCloud player (loads when scrolled near, never autoplays)
+    with a plain link to the episode in case the player can't load."""
+    year = f' ({ep["year"]})' if ep.get("year") else ""
+    label = f'Podcast for {page_title}: {ep["title"]}{year}'
+    src = SOUNDCLOUD_PLAYER.format(track_id=ep["track_id"])
+    return (f'<figure class="podcast" data-pagefind-ignore>'
+            f'<iframe src="{esc(src)}" title="{esc(label)}" loading="lazy" width="100%" height="166" '
+            f'scrolling="no" frameborder="no"></iframe>'
+            f'<figcaption><a href="{esc(ep["url"])}" target="_blank" rel="noopener">Listen on SoundCloud'
+            f'<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">&#8599;</span></a></figcaption>'
+            f'</figure>')
+
+
+def render_study(bl, episodes, page):
+    """The study column, with each episode's player after the link to it."""
+    out, placed = [], set()
+    for b in bl:
+        out.append(render([b]))
+        if b[0] == "p":
+            for ep in episodes:
+                if ep["track_id"] not in placed and f'({ep["url"]})' in b[1]:
+                    out.append(podcast_player(ep, page["title"]))
+                    placed.add(ep["track_id"])
+    missing = [ep["url"] for ep in episodes if ep["track_id"] not in placed]
+    if missing:
+        raise SystemExit(f'{page["slug"]}.md: podcasts.json has episodes not linked on the page: {", ".join(missing)}')
+    return "\n".join(out)
+
+
 def first_image(bl):
     for b in bl:
         if b[0] == "p":
@@ -316,7 +371,7 @@ def tiles(pages, posters):
 
 # ---------------------------------------------------------------- pages
 
-def qpoint_page(p, sec, order, posters, children, earlier=()):
+def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=()):
     global IMAGE_ALT
     IMAGE_ALT = f'Illustration for {p["title"]}'
     main_bl, study_bl = split_study(p["body"])
@@ -327,7 +382,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
     pager = (
         (f'<a class="prev" href="/{prev_p["slug"]}/"><small>Previous</small>{esc(prev_p["ref"])} {esc(prev_p["name"])}</a>' if prev_p else "<span></span>")
         + (f'<a class="next" href="/{next_p["slug"]}/"><small>Next</small>{esc(next_p["ref"])} {esc(next_p["name"])}</a>' if next_p else "<span></span>"))
-    study = f'<aside class="study" data-pagefind-body>{render(study_bl)}</aside>' if study_bl else ""
+    study = f'<aside class="study" data-pagefind-body>{render_study(study_bl, episodes, p)}</aside>' if study_bl else ""
     in_section = ""
     if is_section and children:
         in_section = f'<section class="in-section"><h2>In {esc(sec["name"])}</h2>{tiles(children, posters)}</section>'
@@ -649,6 +704,7 @@ def main():
         by_section[s["name"]].append(p)
     section_pages = {s["name"]: next((p for p in by_section[s["name"]] if p["ref"] == s["prefix"]), None) for s in SECTIONS}
     posters = {p["slug"]: first_image(split_study(p["body"])[1]) for p in qpages}
+    podcasts = load_podcasts({p["slug"] for p in qpages})
     POSTER_ALT.update({image_id(src): f'{p["title"]} poster' for p in qpages for src in [posters[p["slug"]]] if src})
 
     if os.path.isdir(OUT):
@@ -668,7 +724,8 @@ def main():
     for p in qpages:
         sec = sec_of[p["slug"]]
         children = [c for c in by_section[sec["name"]] if c is not p]
-        pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), [])))
+        pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), []),
+                                 podcasts.get(p["slug"], [])))
     for path, text in pages:
         write(path, text)
     old_pages = old_edition_pages(old, eds, by_name)
