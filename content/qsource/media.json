@@ -1,0 +1,52 @@
+{
+  "_about": [
+    "The QSource Media Library (/media/), built by scripts/build.py.",
+    "Every episode in podcasts.json is in the library automatically, with podcast_defaults (and podcast_overrides, keyed by SoundCloud track ID) saying which series and creator it belongs to. Don't repeat those episodes under items.",
+    "Add any other recording under items. Fields: id (unique, lower-case letters, digits and hyphens), title, qpoints (page slugs from content/qsource, e.g. [\"queen\"]; may be empty), series and creator (ids from the lists below), format (audio or video), platform (soundcloud, youtube or vimeo), embed (the SoundCloud track ID, YouTube video ID or Vimeo video ID), url (the recording's own address), date (YYYY-MM-DD, or just YYYY), description (optional).",
+    "featured lists up to six recordings for the top of the page: a SoundCloud track ID for a podcasts.json episode, or an item's id.",
+    "this_week_start is the Monday the weekly QPoint rotation starts from: week 0 is the first QPoint in reading order (F1), then one QPoint a week through Q4.10, then round again.",
+    "The build stops with an error if an id is repeated or a QPoint, series or creator doesn't exist."
+  ],
+  "this_week_start": "2026-12-14",
+  "featured": [
+    "1189090687",
+    "751155103",
+    "841995010",
+    "845960290"
+  ],
+  "creators": [
+    {
+      "id": "f3-nation",
+      "name": "F3 Nation",
+      "region": "F3 Nation (national)",
+      "url": "https://soundcloud.com/f3nation",
+      "description": "F3 Nation's own podcasts on SoundCloud, including 43 Feet: A Leadership Podcast."
+    }
+  ],
+  "series": [
+    {
+      "id": "43-feet",
+      "title": "43 Feet: A Leadership Podcast",
+      "creator": "f3-nation",
+      "url": "https://soundcloud.com/f3nation",
+      "description": "Episodes on the QPoints of Get Right and Live Right, recorded in 2019 (Episodes 34–53) and again in 2020 (Episodes 81–101)."
+    },
+    {
+      "id": "qsource-audio",
+      "title": "F3 Q-Source",
+      "creator": "f3-nation",
+      "url": "https://soundcloud.com/f3nation",
+      "description": "The F1 Disruption recording that was on the f3nation.com Q Source page."
+    }
+  ],
+  "podcast_defaults": {
+    "series": "43-feet",
+    "creator": "f3-nation"
+  },
+  "podcast_overrides": {
+    "1189090687": {
+      "series": "qsource-audio"
+    }
+  },
+  "items": []
+}

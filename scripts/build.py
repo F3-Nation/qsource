@@ -297,12 +297,13 @@ def image_id(src):
 import hashlib
 CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
 JS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "lightbox.js"), "rb").read()).hexdigest()[:10]
+MEDIA_JS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "media.js"), "rb").read()).hexdigest()[:10]
 
 
 def page(title, body, desc, path, crumbs="", head_extra=""):
     title = re.sub(r" — QSource$", " | F3 QSource", title)
     url = BASE_URL + path
-    nav = '<a href="/about/">About</a>' + "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS)
+    nav = '<a href="/about/">About</a>' + "".join(f'<a href="/{s["slug"]}/">{esc(s["name"])}</a>' for s in SECTIONS) + '<a href="/media/">Media</a>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -344,6 +345,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
     <p>QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. The current version is based on the text published on f3nation.com. <a href="{BOOK_URL}">Buy the book</a>.</p>
+    <a class="footer-kit" href="/media/">Media Library</a>
     <a class="footer-kit" href="/media-kit/">Media kit</a>
     <a class="button f3-back" href="https://f3nation.com/">Back to F3Nation.com</a>
   </div>
@@ -371,7 +373,7 @@ def tiles(pages, posters):
 
 # ---------------------------------------------------------------- pages
 
-def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=()):
+def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=(), media_link=""):
     global IMAGE_ALT
     IMAGE_ALT = f'Illustration for {p["title"]}'
     main_bl, study_bl = split_study(p["body"])
@@ -382,7 +384,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=()):
     pager = (
         (f'<a class="prev" href="/{prev_p["slug"]}/"><small>Previous</small>{esc(prev_p["ref"])} {esc(prev_p["name"])}</a>' if prev_p else "<span></span>")
         + (f'<a class="next" href="/{next_p["slug"]}/"><small>Next</small>{esc(next_p["ref"])} {esc(next_p["name"])}</a>' if next_p else "<span></span>"))
-    study = f'<aside class="study" data-pagefind-body>{render_study(study_bl, episodes, p)}</aside>' if study_bl else ""
+    study = f'<aside class="study" data-pagefind-body>{render_study(study_bl, episodes, p)}{media_link}</aside>' if study_bl else ""
     in_section = ""
     if is_section and children:
         in_section = f'<section class="in-section"><h2>In {esc(sec["name"])}</h2>{tiles(children, posters)}</section>'
@@ -559,6 +561,15 @@ def old_edition_pages(old, eds, by_name):
     return out
 
 
+def load_media():
+    """The Media Library's builder (scripts/build_media.py)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("media", os.path.join(ROOT, "scripts", "build_media.py"))
+    media = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(media)
+    return media
+
+
 def earlier_versions(eds):
     """squashed QPoint name -> [(edition short name, path)] in the earlier editions."""
     found = {}
@@ -717,7 +728,9 @@ def main():
     earlier = earlier_versions(eds)
     by_name = {squash(p["name"]): p for p in qpages}
     home, about = home_page(intro, by_section, posters, section_pages, versions_section(eds))
-    pages = [home, about, search_page(), media_kit(qpages, sec_of, posters),
+    library, media_page = load_media().build(CONTENT, qpages, sec_of, posters, SECTIONS, podcasts,
+                                             page, crumbs_html, MEDIA_JS_VERSION)
+    pages = [home, about, search_page(), media_page, media_kit(qpages, sec_of, posters),
              versions_page(eds, len(qpages) + 1)]
     for sec in SECTIONS:
         if not section_pages[sec["name"]]:
@@ -726,7 +739,7 @@ def main():
         sec = sec_of[p["slug"]]
         children = [c for c in by_section[sec["name"]] if c is not p]
         pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), []),
-                                 podcasts.get(p["slug"], [])))
+                                 podcasts.get(p["slug"], []), library.qpoint_link(p["slug"])))
     for path, text in pages:
         write(path, text)
     old_pages = old_edition_pages(old, eds, by_name)
