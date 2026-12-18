@@ -1,17 +1,21 @@
 {
   "_about": [
-    "The QSource Media Library (/media/), built by scripts/build.py.",
-    "Every episode in podcasts.json is in the library automatically, with podcast_defaults (and podcast_overrides, keyed by SoundCloud track ID) saying which series and creator it belongs to. Don't repeat those episodes under items.",
-    "Add any other recording under items. Fields: id (unique, lower-case letters, digits and hyphens), title, qpoints (page slugs from content/qsource, e.g. [\"queen\"]; may be empty), series and creator (ids from the lists below), format (audio or video), platform (soundcloud, youtube or vimeo), embed (the SoundCloud track ID, YouTube video ID or Vimeo video ID), url (the recording's own address), date (YYYY-MM-DD, or just YYYY), description (optional).",
-    "featured lists up to six recordings for the top of the page: a SoundCloud track ID for a podcasts.json episode, or an item's id.",
-    "this_week_start is the Monday the weekly QPoint rotation starts from: week 0 is the first QPoint in reading order (F1), then one QPoint a week through Q4.10, then round again.",
-    "The build stops with an error if an id is repeated or a QPoint, series or creator doesn't exist."
+    "The QSource Media Library (/media/), built by scripts/build_media.py. See README.md, 'Media Library', for the editorial standards.",
+    "Every episode in podcasts.json is in the library automatically; podcast_defaults and podcast_overrides (keyed by SoundCloud track ID) give its series and creator, and an override can add 'sources' (the same episode elsewhere).",
+    "items: every other recording, one entry per recording however many places it is published. Fields: id (lower-case letters, digits, hyphens), title, qpoints (page slugs from content/qsource: a QPoint, Foundation, or quadrant page such as lead-right-q3), general (true for QSource in general), series and creator (ids below), format (audio or video), date (YYYY-MM-DD or YYYY, or empty), description (optional), sources (a list of {platform, url}; platform is soundcloud, youtube, apple, spotify, vimeo, rss or web; a SoundCloud track, YouTube video, Apple Podcasts episode (…?i=…) or Spotify episode plays in the page), status (published, the default, or review), editorial ({basis: why it qualifies or what is uncertain, evidence: where that was read, checked: date}).",
+    "status review: checked by the build but not shown anywhere on the site. To publish one, confirm what its editorial.basis asks, fix its title, sources and date, and delete the status line.",
+    "excluded: recordings considered and turned down, with the reason, so they are not looked at again.",
+    "featured: up to six published recordings for the top of the page (a podcasts.json track ID or an item id).",
+    "this_week_start: the Monday the weekly QPoint rotation starts from (F1, then one QPoint a week in reading order).",
+    "The build stops with an error if an id is repeated, a QPoint, series or creator doesn't exist, or a source is malformed."
   ],
   "this_week_start": "2026-12-14",
   "featured": [
-    "1189090687",
+    "dredd-talks-qsource",
     "751155103",
-    "841995010",
+    "qs-q3",
+    "43f-67",
+    "gateway-ep29",
     "845960290"
   ],
   "creators": [
@@ -20,7 +24,42 @@
       "name": "F3 Nation",
       "region": "F3 Nation (national)",
       "url": "https://soundcloud.com/f3nation",
-      "description": "F3 Nation's own podcasts on SoundCloud, including 43 Feet: A Leadership Podcast."
+      "description": "F3 Nation’s own podcasts: 43 Feet: A Leadership Podcast and the F3 Q-Source series, on SoundCloud and Apple Podcasts."
+    },
+    {
+      "id": "f3-gateway",
+      "name": "F3 Gateway Podcast",
+      "region": "F3 Gateway (St. Louis area)",
+      "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+      "description": "A regional podcast that taught QSource as a lesson series, one Foundation or QPoint per episode, from December 2023 to September 2024."
+    },
+    {
+      "id": "qsource-narrated",
+      "name": "QSource narrated",
+      "region": "To confirm",
+      "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+      "description": "A narration of the manual (under review)."
+    },
+    {
+      "id": "asgard-jax",
+      "name": "The Xennial Aviator",
+      "region": "Asgard AO, Jacksonville (to confirm)",
+      "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+      "description": "Under review."
+    },
+    {
+      "id": "f3-knoxville",
+      "name": "Beyond The COT",
+      "region": "F3 Knoxville",
+      "url": "https://podcasts.apple.com/us/podcast/beyond-the-cot/id1533843542",
+      "description": "Under review."
+    },
+    {
+      "id": "unidentified",
+      "name": "Unidentified source",
+      "region": "Unknown",
+      "url": "https://qsource.f3nation.com/media/",
+      "description": "Under review: source to confirm."
     }
   ],
   "series": [
@@ -29,14 +68,84 @@
       "title": "43 Feet: A Leadership Podcast",
       "creator": "f3-nation",
       "url": "https://soundcloud.com/f3nation",
-      "description": "Episodes on the QPoints of Get Right and Live Right, recorded in 2019 (Episodes 34–53) and again in 2020 (Episodes 81–101)."
+      "description": "F3 Nation’s leadership podcast. Its QSource run took the Foundations and all four quadrants in turn in 2019 (Episodes 29–76), and revisited Get Right and Live Right in 2020 (Episodes 81–101)."
     },
     {
       "id": "qsource-audio",
       "title": "F3 Q-Source",
       "creator": "f3-nation",
+      "url": "https://soundcloud.com/f3nation/sets/f3-q-source",
+      "description": "F3 Nation’s 2022 series: one recording for each Foundation, Quadrant and QPoint, from Disruption (F1) to Leave Right."
+    },
+    {
+      "id": "f3-nation-qsource",
+      "title": "F3 Nation on QSource",
+      "creator": "f3-nation",
       "url": "https://soundcloud.com/f3nation",
-      "description": "The F1 Disruption recording that was on the f3nation.com Q Source page."
+      "description": "The author on QSource, and F3 Nation’s reading of its opening chapters."
+    },
+    {
+      "id": "f3-gateway-podcast",
+      "title": "F3 Gateway Podcast: F3 QSource",
+      "creator": "f3-gateway",
+      "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+      "description": "A QSource lesson series from F3 Gateway: the five Foundations, then Get Right, Live Right and Lead Right, QPoint by QPoint (EP1–EP39, 2023–2024)."
+    },
+    {
+      "id": "qsource-narrated",
+      "title": "QSource The F3 Manual of Virtuous Leadership (narrated)",
+      "creator": "qsource-narrated",
+      "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+      "description": "Under review."
+    },
+    {
+      "id": "discussion-guide",
+      "title": "F3 Q Source Discussion Guide",
+      "creator": "unidentified",
+      "url": "https://www.youtube.com/watch?v=2wn7DLsAuXE",
+      "description": "Under review."
+    },
+    {
+      "id": "stuff-worth-trying",
+      "title": "Stuff Worth Trying",
+      "creator": "f3-nation",
+      "url": "https://www.youtube.com/watch?v=VUZqIgbCiM4",
+      "description": "Under review."
+    },
+    {
+      "id": "unsorted",
+      "title": "Unsorted",
+      "creator": "unidentified",
+      "url": "https://qsource.f3nation.com/media/",
+      "description": "Under review."
+    },
+    {
+      "id": "xennial-aviator",
+      "title": "The Xennial Aviator: F3 Q-Source, Asgard edition",
+      "creator": "asgard-jax",
+      "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+      "description": "Under review."
+    },
+    {
+      "id": "beyond-the-cot",
+      "title": "Beyond The COT",
+      "creator": "f3-knoxville",
+      "url": "https://podcasts.apple.com/us/podcast/beyond-the-cot/id1533843542",
+      "description": "Under review."
+    },
+    {
+      "id": "f3-qsource-podcast",
+      "title": "F3 QSource Podcast",
+      "creator": "unidentified",
+      "url": "https://open.spotify.com/show/6mQgYMWLqGJ3LqiPcDjRIf",
+      "description": "Under review."
+    },
+    {
+      "id": "the-whetstone",
+      "title": "The Whetstone",
+      "creator": "f3-nation",
+      "url": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251",
+      "description": "Under review."
     }
   ],
   "podcast_defaults": {
@@ -48,5 +157,3130 @@
       "series": "qsource-audio"
     }
   },
-  "items": []
+  "items": [
+    {
+      "id": "qs-f3",
+      "title": "F3 Q-Source: Group (F3)",
+      "qpoints": [
+        "group"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-group-f3"
+        }
+      ],
+      "description": "A Voluntary Combination Of Two Or More People.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-group-f3",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-f4",
+      "title": "F3 Q-Source: LDP (F4)",
+      "qpoints": [
+        "ldp"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-language-f4"
+        }
+      ],
+      "description": "The Process Employed By A Group To Develop New Leaders.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. SoundCloud address does not match the title (seen in search results under this title).",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-language-f4",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-f5",
+      "title": "F3 Q-Source: Preparedness (F5)",
+      "qpoints": [
+        "preparedness"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-preparedness-f5"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-preparedness-f5",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1",
+      "title": "F3 Q-Source: Get Right (Q1)",
+      "qpoints": [
+        "get-right"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-get-right-q1"
+        }
+      ],
+      "description": "The Pursuit Of Proper Personal Alignment.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-get-right-q1",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-1",
+      "title": "F3 Q-Source: DRP (Q1.1)",
+      "qpoints": [
+        "drp"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022-02-14",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-drp-q11"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-drp-q1-1/id1218921251?i=1000551021059"
+        }
+      ],
+      "description": "The Daily Commitment To Accelerate Fitness Fellowship And Faith.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-drp-q11",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-2",
+      "title": "F3 Q-Source: The King (Q1.2)",
+      "qpoints": [
+        "king"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-the-king-q12"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-the-king-q1-2/id1218921251?i=1000551760116"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-the-king-q12",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-3",
+      "title": "F3 Q-Source: The Queen (Q1.3)",
+      "qpoints": [
+        "queen"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-the-queen-q13"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/3GOFWV6jYgRagJ5eI1aZcv"
+        }
+      ],
+      "description": "The Daily Discipline Over What Is Put Into The Body.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and spotify, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-the-queen-q13",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-4",
+      "title": "F3 Q-Source: The Jester (Q1.4)",
+      "qpoints": [
+        "jester"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022-03-07",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-the-jester-q14"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-the-jester-q1-4/id1218921251?i=1000553175305"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-the-jester-q14",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-5",
+      "title": "F3 Q-Source: The M (Q1.5)",
+      "qpoints": [
+        "m"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-the-m-q15"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-the-m-q15",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-7",
+      "title": "F3 Q-Source: Shield Lock (Q1.7)",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-shield-lock-q17"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-shield-lock-q17",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-8",
+      "title": "F3 Q-Source: Whetstone (Q1.8)",
+      "qpoints": [
+        "whetstone"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-whetstone-q18"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-whetstone-q18",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-9",
+      "title": "F3 Q-Source: Mammon (Q1.9)",
+      "qpoints": [
+        "mammon"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022-04-04",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-mammon-q19"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-mammon-q19",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-10",
+      "title": "F3 Q-Source: Prayer (Q1.10)",
+      "qpoints": [
+        "prayer"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022-04-19",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-prayer-q110"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-prayer-q1-10/id1218921251?i=1000558028421"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-prayer-q110",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-11",
+      "title": "F3 Q-Source: Study (Q1.11)",
+      "qpoints": [
+        "study"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-study-q111"
+        }
+      ],
+      "description": "The Daily Exploration Into The Foundations Of Faith.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-study-q111",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q1-12",
+      "title": "F3 Q-Source: Meeting (Q1.12)",
+      "qpoints": [
+        "meeting"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-meeting-q112"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-meeting-q112",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2",
+      "title": "F3 Q-Source: Live Right (Q2)",
+      "qpoints": [
+        "live-right"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022-05-09",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-live-right-q2"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-live-right-q2/id1218921251?i=1000560054566"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-live-right-q2",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-1",
+      "title": "F3 Q-Source: Impact (Q2.1)",
+      "qpoints": [
+        "impact"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-impact-q21"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-impact-q21",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-2",
+      "title": "F3 Q-Source: Influence (Q2.2)",
+      "qpoints": [
+        "influence"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-influence-q22"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-influence-q22",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-3",
+      "title": "F3 Q-Source: Missionality (Q2.3)",
+      "qpoints": [
+        "missionality"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-missionality-q23"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-missionality-q23",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-4",
+      "title": "F3 Q-Source: Positive Habit Transfer (Q2.4)",
+      "qpoints": [
+        "pht"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-positive-habit-transfer-q24"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-positive-habit-transfer-q24",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-5",
+      "title": "F3 Q-Source: Accountability (Q2.5)",
+      "qpoints": [
+        "accountability"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-accountability-q25"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-accountability-q25",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q2-7",
+      "title": "F3 Q-Source: Targeting (Q2.7)",
+      "qpoints": [
+        "targeting"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-targeting-q27"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-targeting-q27",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3",
+      "title": "F3 Q-Source: Lead Right (Q3)",
+      "qpoints": [
+        "lead-right-q3"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-lead-right-q3"
+        }
+      ],
+      "description": "The Practice Of Virtuous Leadership.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-lead-right-q3",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-2",
+      "title": "F3 Q-Source: Mutual Competence (Q3.2)",
+      "qpoints": [
+        "mutual-competence"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-mutual-competence-q32"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-mutual-competence-q3-2/id1218921251?i=1000570369862"
+        }
+      ],
+      "description": "The General Alignment Of Skill Within A Shared Leadership Team.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-mutual-competence-q32",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-3",
+      "title": "F3 Q-Source: Trust (Q3.3)",
+      "qpoints": [
+        "trust"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-trust-q33"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-trust-q3-3/id1218921251?i=1000570993153"
+        }
+      ],
+      "description": "Reliance Between Team Members.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-trust-q33",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-4",
+      "title": "F3 Q-Source: Vision (Q3.4)",
+      "qpoints": [
+        "vision"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-trust-q34"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-vision-q3-4/id1218921251?i=1000574770561"
+        }
+      ],
+      "description": "Recognizing Advantage And The Movement Required To Achieve It.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once. SoundCloud address does not match the title (seen in search results under this title).",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-trust-q34",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-5",
+      "title": "F3 Q-Source: Articulation (Q3.5)",
+      "qpoints": [
+        "articulation"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-articulation-q35"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-articulation-q35",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-6",
+      "title": "F3 Q-Source: Persuasion (Q3.6)",
+      "qpoints": [
+        "persuasion"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-persuasion-q36"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-persuasion-q36",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-7",
+      "title": "F3 Q-Source: Exhortation (Q3.7)",
+      "qpoints": [
+        "exhortation"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-exhortation-q3-7/id1218921251?i=1000576995967"
+        }
+      ],
+      "description": "Incentivizing The Breach Of Obstacles.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-q-source-exhortation-q3-7/id1218921251?i=1000576995967",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-8",
+      "title": "F3 Q-Source: Candor (Q3.8)",
+      "qpoints": [
+        "candor"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-candor-q38"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-candor-q38",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-9",
+      "title": "F3 Q-Source: Commitment (Q3.9)",
+      "qpoints": [
+        "commitment"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-commitment-q39"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-commitment-q39",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-10",
+      "title": "F3 Q-Source: Consistency (Q3.10)",
+      "qpoints": [
+        "consistency"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-consistencyq310"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-consistencyq310",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-11",
+      "title": "F3 Q-Source: Contentment (Q3.11)",
+      "qpoints": [
+        "contentment"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-contentmentq311"
+        }
+      ],
+      "description": "Stability of emotion engendered by the continual pursuit of joy rather than happiness.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-contentmentq311",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q3-12",
+      "title": "F3 Q-Source: Courage (Q3.12)",
+      "qpoints": [
+        "courage"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-courageq312"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-courageq312",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4",
+      "title": "F3 Q-Source: Leave Right (Q4)",
+      "qpoints": [
+        "leave-right"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-leave-right-q4"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-leave-right-q4/id1218921251?i=1000581491129"
+        }
+      ],
+      "description": "The Construction Of Legacy.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-leave-right-q4",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-1",
+      "title": "F3 Q-Source: Sua Sponte Leader (Q4.1)",
+      "qpoints": [
+        "sua"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-sua-sponte-leader-q41"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-sua-sponte-leader-q41",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-2",
+      "title": "F3 Q-Source: Schooling (Q4.2)",
+      "qpoints": [
+        "schooling"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-schooling-q42"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-schooling-q42",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-3",
+      "title": "F3 Q-Source: Apprenticeship (Q4.3)",
+      "qpoints": [
+        "apprenticeship"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-apprenticeship-q43"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-q-source-apprenticeship-q4-3/id1218921251?i=1000583839155"
+        }
+      ],
+      "description": "The Phase Of The LDP Within Which Positive Habit Transfer Takes Place.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint. Same episode on soundcloud and apple, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-apprenticeship-q43",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-4",
+      "title": "F3 Q-Source: Opportunity (Q4.4)",
+      "qpoints": [
+        "opp"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-opportunity-q44"
+        }
+      ],
+      "description": "A Position Within A Group That Provides The Holder With Leadership Experience As Part Of An LDP.",
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-opportunity-q44",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-5",
+      "title": "F3 Q-Source: Failure (Q4.5)",
+      "qpoints": [
+        "failure"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-failure-q45"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-failure-q45",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-6",
+      "title": "F3 Q-Source: Team Development (Q4.6)",
+      "qpoints": [
+        "team-development"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-team-development-q46"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-team-development-q46",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-7",
+      "title": "F3 Q-Source: Equipping (Q4.7)",
+      "qpoints": [
+        "equip"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-equipping-q47"
+        }
+      ],
+      "editorial": {
+        "basis": "Official F3 Nation series with one recording per Foundation, Quadrant and QPoint; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-equipping-q47",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-29",
+      "title": "F2 - LANGUAGE: EPISODE 29 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "language"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2019",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f2-language-episode-29-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Description: “The 2nd Foundational Principle of the QSource: Language.”",
+        "evidence": "https://soundcloud.com/f3nation/f2-language-episode-29-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-30",
+      "title": "F3 - GROUP: EPISODE 30 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "group"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2019",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-group-episode-30-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Foundation episode of the 2019 QSource run; the title names F3 Group.",
+        "evidence": "https://soundcloud.com/f3nation/f3-group-episode-30-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-32",
+      "title": "F5 - PREPAREDNESS: EPISODE 32 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "preparedness"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2019",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f5-preparedness-episode-32-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Description: “the 5th Foundational Principle in the Q Source: Preparedness.”",
+        "evidence": "https://soundcloud.com/f3nation/f5-preparedness-episode-32-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-33",
+      "title": "Q1 - GET RIGHT: EPISODE 33 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "get-right"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2019",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/q1-get-right-episode-33-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Introduces the Get Right quadrant (“you can’t really be of great help to others unless you yourself are first properly aligned”).",
+        "evidence": "https://soundcloud.com/f3nation/q1-get-right-episode-33-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-54",
+      "title": "LEAD RIGHT - Q3: EPISODE 54 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "lead-right-q3"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/lead-right-q3-episode-54-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Description: “We enter the 3rd Quadrant of the QSource this week... Lead Right.”",
+        "evidence": "https://soundcloud.com/f3nation/lead-right-q3-episode-54-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-56",
+      "title": "MUTUAL COMPETENCE - Q3.2: EPISODE 56 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "mutual-competence"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/mutual-competence-q32-episode-56-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Dedicated Q3.2 episode; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/mutual-competence-q32-episode-56-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-57",
+      "title": "43 Feet QSource: Trust [Episode 57 Archive]",
+      "qpoints": [
+        "trust"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-qsource-trust-episode-57-archive"
+        }
+      ],
+      "editorial": {
+        "basis": "Listed as “TRUST (Q3.3) -- Reliance Between Team Members”. F3 Nation’s 2021 re-release of Episode 57.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-qsource-trust-episode-57-archive",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-60",
+      "title": "43 Feet QSource: Persuasion [Episode 60 Archive]",
+      "qpoints": [
+        "persuasion"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2021-02-24",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-special-persuasion-episode-60-archive"
+        }
+      ],
+      "editorial": {
+        "basis": "Re-release of Episode 60; links to the QSource Persuasion page.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-special-persuasion-episode-60-archive",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-63",
+      "title": "43 Feet QSource: Commitment [Episode 63 Archive]",
+      "qpoints": [
+        "commitment"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2021-09-06",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-qsource-commitment-episode-63-archive"
+        }
+      ],
+      "editorial": {
+        "basis": "Re-release of Episode 63; description cites COMMITMENT (Q3.9).",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-qsource-commitment-episode-63-archive",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-67",
+      "title": "LEAVE RIGHT - Q4: EPISODE 67 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "leave-right"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/leave-right-q4-episode-67-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Dark Helmet and Kitty “set up the 4th quadrant: Leave Right.”",
+        "evidence": "https://soundcloud.com/f3nation/leave-right-q4-episode-67-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-73",
+      "title": "TEAM DEVELOPMENT - Q4.6: EPISODE 73 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "team-development"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/team-development-q46-episode-73-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Dedicated Q4.6 episode; the title names the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/team-development-q46-episode-73-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-74",
+      "title": "EQUIPPING - Q4.7: EPISODE 74 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "equip"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/equipping-q47-episode-74-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Dredd and Dark Helmet on Equipping: matching the right person to the right job on a team.",
+        "evidence": "https://soundcloud.com/f3nation/equipping-q47-episode-74-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-76",
+      "title": "MISSIONALITY (TEAM) - Q4.9: EPISODE 76 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "missionality-team"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/missionality-team-q49-episode-76-43feet-a-leadership-podcast"
+        }
+      ],
+      "editorial": {
+        "basis": "Dedicated Q4.9 episode: “Dedication to the #Mission will help the team survive and thrive.”",
+        "evidence": "https://soundcloud.com/f3nation/missionality-team-q49-episode-76-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-75",
+      "title": "ACCOUNTABILITY (TEAM) - Q4.8: EPISODE 75 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "accountability-team"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/accountability-team-q48-episode-75-43feet-a-leadership-podcast"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/43-feet-qsource-accountability-episode-75-archive/id1218921251?i=1000543391190"
+        }
+      ],
+      "editorial": {
+        "basis": "Dedicated Q4.8 episode (“Setting And Maintaining High Standards Within The Team”). The SoundCloud original and the 2021 Apple re-release are the same episode, listed once.",
+        "evidence": "https://soundcloud.com/f3nation/accountability-team-q48-episode-75-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-68",
+      "title": "43 Feet QSource: Sua Sponte Leader [Episode 68 Archive]",
+      "qpoints": [
+        "sua"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2021-10-11",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/43-feet-qsource-sua-sponte-leader-episode-68-archive/id1218921251?i=1000538216723"
+        }
+      ],
+      "editorial": {
+        "basis": "Episode 68 on Q4.1, “a man who has been freed to lead”; F3 Nation’s 2021 re-release.",
+        "evidence": "https://podcasts.apple.com/us/podcast/43-feet-qsource-sua-sponte-leader-episode-68-archive/id1218921251?i=1000538216723",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "dredd-talks-qsource",
+      "title": "Dredd talks F3Nation Q Source",
+      "qpoints": [],
+      "series": "f3-nation-qsource",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2018-05-18",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/dredd-talks-f3nation-q-source"
+        }
+      ],
+      "general": true,
+      "description": "QSource’s author, David “Dredd” Redding, on what the QSource is and what inspired it.",
+      "editorial": {
+        "basis": "The author on QSource itself; general QSource category.",
+        "evidence": "https://soundcloud.com/f3nation/dredd-talks-f3nation-q-source",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qsource-audiobook-intro",
+      "title": "F3 QSource Audiobook: Introduction, Disruption (F1) and Language (F2)",
+      "qpoints": [
+        "disruption",
+        "language"
+      ],
+      "series": "f3-nation-qsource",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-qsource-audiobook-introduction-foundation-f1-and-language-f2"
+        }
+      ],
+      "general": true,
+      "description": "A reading of the QSource introduction and the first two Foundations.",
+      "editorial": {
+        "basis": "Official F3 Nation reading of the text.",
+        "evidence": "https://soundcloud.com/f3nation/f3-qsource-audiobook-introduction-foundation-f1-and-language-f2",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep7",
+      "title": "EP7 - F3 QSource - Quadrant 1 (Q1.1) Get Right - DRP",
+      "qpoints": [
+        "drp"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024",
+      "sources": [
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/6Q28xLXAV8xJjpiiDBX8uq"
+        }
+      ],
+      "description": "QPoint 1.1, DRP, of the Get Right Series.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://open.spotify.com/episode/6Q28xLXAV8xJjpiiDBX8uq",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep11",
+      "title": "EP11 - F3 QSource - Quadrant 1 (Q1.5) Get Right - M",
+      "qpoints": [
+        "m"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-03-10",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/ep11-f3-qsource-quadrant-1-q1-5-get-right-m/id1611589933?i=1000648660487"
+        }
+      ],
+      "description": "QPoint 1.5, the M.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://podcasts.apple.com/us/podcast/ep11-f3-qsource-quadrant-1-q1-5-get-right-m/id1611589933?i=1000648660487",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep18",
+      "title": "EP18 - F3 QSource - Quadrant 1 (Q1.12) Get Right - MEETING",
+      "qpoints": [
+        "meeting"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-04-28",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/ep18-f3-qsource-quadrant-1-q1-12-get-right-meeting/id1611589933?i=1000653825160"
+        }
+      ],
+      "description": "QPoint 1.12, Meeting: the last lesson in the Get Right series.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://podcasts.apple.com/us/podcast/ep18-f3-qsource-quadrant-1-q1-12-get-right-meeting/id1611589933?i=1000653825160",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep24",
+      "title": "EP24 - F3 QSource - Quadrant 2 (Q2.5) Live Right - ACCOUNTABILITY",
+      "qpoints": [
+        "accountability"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-06-09",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/ep24-f3-qsource-quadrant-2-q2-5-live-right-accountability/id1611589933?i=1000658366906"
+        }
+      ],
+      "description": "QPoint 2.5, Accountability.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://podcasts.apple.com/us/podcast/ep24-f3-qsource-quadrant-2-q2-5-live-right-accountability/id1611589933?i=1000658366906",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep29",
+      "title": "EP29 - F3 QSource - Quadrant 3 (Q3.2) Lead Right - MUTUAL COMPETENCE",
+      "qpoints": [
+        "mutual-competence"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/ep29-f3-qsource-quadrant-3-q3-2-lead-right-mutual-competence/id1611589933?i=1000662231368"
+        }
+      ],
+      "description": "QPoint 3.2, Mutual Competence, of the Lead Right series.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://podcasts.apple.com/us/podcast/ep29-f3-qsource-quadrant-3-q3-2-lead-right-mutual-competence/id1611589933?i=1000662231368",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep31",
+      "title": "EP31 - F3 QSource - Quadrant 3 (Q3.4) Lead Right - VISION",
+      "qpoints": [
+        "vision"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024",
+      "sources": [
+        {
+          "platform": "spotify",
+          "url": "https://creators.spotify.com/pod/profile/mark-revisky1/episodes/EP31---F3-QSource---Quadrant-3-Q3-4-Lead-Right---VISION-e2mh67r"
+        }
+      ],
+      "description": "QPoint 3.4, Vision.",
+      "editorial": {
+        "basis": "Regional lesson series that teaches QSource one QPoint at a time; the title and description name the QPoint.",
+        "evidence": "https://creators.spotify.com/pod/profile/mark-revisky1/episodes/EP31---F3-QSource---Quadrant-3-Q3-4-Lead-Right---VISION-e2mh67r",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep1",
+      "title": "F3 Gateway Podcast EP1: F3 QSource F1 (exact title to confirm)",
+      "qpoints": [
+        "disruption"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2023-12-27",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep2",
+      "title": "F3 Gateway Podcast EP2: F3 QSource F2 (exact title to confirm)",
+      "qpoints": [
+        "language"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-01-06",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep3",
+      "title": "F3 Gateway Podcast EP3: F3 QSource F3 (exact title to confirm)",
+      "qpoints": [
+        "group"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-01-13",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep4",
+      "title": "F3 Gateway Podcast EP4: F3 QSource F4 (exact title to confirm)",
+      "qpoints": [
+        "ldp"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-01-19",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep5",
+      "title": "F3 Gateway Podcast EP5: F3 QSource F5 (exact title to confirm)",
+      "qpoints": [
+        "preparedness"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-01-28",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep6",
+      "title": "F3 Gateway Podcast EP6: F3 QSource Q1 (exact title to confirm)",
+      "qpoints": [
+        "get-right"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-02-05",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep8",
+      "title": "F3 Gateway Podcast EP8: F3 QSource Q1.2 (exact title to confirm)",
+      "qpoints": [
+        "king"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep9",
+      "title": "F3 Gateway Podcast EP9: F3 QSource Q1.3 (exact title to confirm)",
+      "qpoints": [
+        "queen"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep10",
+      "title": "F3 Gateway Podcast EP10: F3 QSource Q1.4 (exact title to confirm)",
+      "qpoints": [
+        "jester"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep12",
+      "title": "F3 Gateway Podcast EP12: F3 QSource Q1.6 (exact title to confirm)",
+      "qpoints": [
+        "shorties"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep13",
+      "title": "F3 Gateway Podcast EP13: F3 QSource Q1.7 (exact title to confirm)",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-03-26",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep14",
+      "title": "F3 Gateway Podcast EP14: F3 QSource Q1.8 (exact title to confirm)",
+      "qpoints": [
+        "whetstone"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep15",
+      "title": "F3 Gateway Podcast EP15: F3 QSource Q1.9 (exact title to confirm)",
+      "qpoints": [
+        "mammon"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep16",
+      "title": "F3 Gateway Podcast EP16: F3 QSource Q1.10 (exact title to confirm)",
+      "qpoints": [
+        "prayer"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep17",
+      "title": "F3 Gateway Podcast EP17: F3 QSource Q1.11 (exact title to confirm)",
+      "qpoints": [
+        "study"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep19",
+      "title": "F3 Gateway Podcast EP19: F3 QSource Q2 (exact title to confirm)",
+      "qpoints": [
+        "live-right"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-05-05",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep20",
+      "title": "F3 Gateway Podcast EP20: F3 QSource Q2.1 (exact title to confirm)",
+      "qpoints": [
+        "impact"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-05-12",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep21",
+      "title": "F3 Gateway Podcast EP21: F3 QSource Q2.2 (exact title to confirm)",
+      "qpoints": [
+        "influence"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-05-19",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep22",
+      "title": "F3 Gateway Podcast EP22: F3 QSource Q2.3 (exact title to confirm)",
+      "qpoints": [
+        "missionality"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-05-26",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep23",
+      "title": "F3 Gateway Podcast EP23: F3 QSource Q2.4 (exact title to confirm)",
+      "qpoints": [
+        "pht"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-06-09",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep25",
+      "title": "F3 Gateway Podcast EP25: F3 QSource Q2.6 (exact title to confirm)",
+      "qpoints": [
+        "correction"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-06-16",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep26",
+      "title": "F3 Gateway Podcast EP26: F3 QSource Q2.7 (exact title to confirm)",
+      "qpoints": [
+        "targeting"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-06-24",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep27",
+      "title": "F3 Gateway Podcast EP27: F3 QSource Q3 (exact title to confirm)",
+      "qpoints": [
+        "lead-right-q3"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-07-01",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep28",
+      "title": "F3 Gateway Podcast EP28: F3 QSource Q3.1 (exact title to confirm)",
+      "qpoints": [
+        "shared-leadership"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-07-14",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep30",
+      "title": "F3 Gateway Podcast EP30: F3 QSource Q3.3 (exact title to confirm)",
+      "qpoints": [
+        "trust"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-07-21",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep32",
+      "title": "F3 Gateway Podcast EP32: F3 QSource Q3.5 (exact title to confirm)",
+      "qpoints": [
+        "articulation"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-08-03",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep33",
+      "title": "F3 Gateway Podcast EP33: F3 QSource Q3.6 (exact title to confirm)",
+      "qpoints": [
+        "persuasion"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-08-31",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep34",
+      "title": "F3 Gateway Podcast EP34: F3 QSource Q3.7 (exact title to confirm)",
+      "qpoints": [
+        "exhortation"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-08-31",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep35",
+      "title": "F3 Gateway Podcast EP35: F3 QSource Q3.8 (exact title to confirm)",
+      "qpoints": [
+        "candor"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-08-31",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep36",
+      "title": "F3 Gateway Podcast EP36: F3 QSource Q3.9 (exact title to confirm)",
+      "qpoints": [
+        "commitment"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-08-31",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep37",
+      "title": "F3 Gateway Podcast EP37: F3 QSource Q3.10 (exact title to confirm)",
+      "qpoints": [
+        "consistency"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-09-07",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep38",
+      "title": "F3 Gateway Podcast EP38: F3 QSource Q3.11 (exact title to confirm)",
+      "qpoints": [
+        "contentment"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-09-15",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep39",
+      "title": "F3 Gateway Podcast EP39: F3 QSource Q3.12 (exact title to confirm)",
+      "qpoints": [
+        "courage"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2024-09-22",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "gateway-ep30-virtues-2022",
+      "title": "Episode 30 - The 5 F3 Leadership Virtues",
+      "qpoints": [
+        "candor",
+        "commitment",
+        "consistency",
+        "contentment",
+        "courage"
+      ],
+      "series": "f3-gateway-podcast",
+      "creator": "f3-gateway",
+      "format": "audio",
+      "date": "2022-09-01",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/al/podcast/episode-30-the-5-f3-leadership-virtues/id1611589933?i=1000578015964"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A 47-minute preview of “this month’s QSource” on the five Leadership Virtues (Q3.8–Q3.12). Check that it discusses QSource substantively rather than only previewing it.",
+        "evidence": "https://podcasts.apple.com/al/podcast/episode-30-the-5-f3-leadership-virtues/id1611589933?i=1000578015964",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-f4-ldp-2",
+      "title": "F3 Q-Source: Leadership Development Process (F4)",
+      "qpoints": [
+        "ldp"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-leadership-development-process-f4"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A second F4 track in the F3 Q-Source series; may duplicate “LDP (F4)”. Listen to both and keep one (or list this as another source).",
+        "evidence": "https://soundcloud.com/f3nation/f3-q-source-leadership-development-process-f4",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-q4-9",
+      "title": "F3 Q-Source: Missionality.Team (Q4.9)",
+      "qpoints": [
+        "missionality-team"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "web",
+          "url": "https://player.fm/series/podcasts-from-f3-nation-2547997/f3-q-source-missionalityteam-q49"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Official series, but only found on a third-party directory. Needs: the SoundCloud or Apple Podcasts link.",
+        "evidence": "https://player.fm/series/podcasts-from-f3-nation-2547997/f3-q-source-missionalityteam-q49",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "qs-f2",
+      "title": "F3 Q-Source: Language (F2)",
+      "qpoints": [
+        "language"
+      ],
+      "series": "qsource-audio",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Listed by TuneIn as “LANGUAGE (F2) -- The Lexicon Of Virtuous Leadership”, but no episode link was found. Needs: the episode link.",
+        "evidence": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-109",
+      "title": "43 Feet: Candor with Dredd and Dark Helmet [Episode 109]",
+      "qpoints": [
+        "candor"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-candor-with-dredd-and-dark-helmet-episode-109"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-candor-with-dredd-and-dark-helmet-episode-109",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-113",
+      "title": "43 Feet: Courage and Turning Hardship into Grace [Episode 113]",
+      "qpoints": [
+        "courage"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-courage-and-turning-hardship-into-grace-episode-113"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-courage-and-turning-hardship-into-grace-episode-113",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-118",
+      "title": "43 Feet: Helmet and Dredd on Equipping [Episode 118]",
+      "qpoints": [
+        "equip"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-helmet-and-dredd-on-equipping-episode-118"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-helmet-and-dredd-on-equipping-episode-118",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-72",
+      "title": "43 Feet QSource: Failure [Episode 72 Archive]",
+      "qpoints": [
+        "failure"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2021-11-08",
+      "sources": [
+        {
+          "platform": "web",
+          "url": "https://podcastaddict.com/podcast/3155847"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Episode 72 on Failure (Q4.5); only a directory listing was found. Needs: the SoundCloud or Apple link.",
+        "evidence": "https://podcastaddict.com/podcast/3155847",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-149",
+      "title": "43 Feet: F3 Nation SLT joins Dark Helmet to talk, big surprise, leadership! [Episode 149]",
+      "qpoints": [
+        "shared-leadership"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-f3-nation-slt-joins-dark-helmet-to-talk-big-surprise-leadership-episode-149"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "Show notes link to the Shared Leadership QPoint, but it is unclear whether Shared Leadership is the subject or only mentioned.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-f3-nation-slt-joins-dark-helmet-to-talk-big-surprise-leadership-episode-149",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-167",
+      "title": "43 Feet: SLT Talks GTE and LDP [Episode 167]",
+      "qpoints": [
+        "ldp"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-slt-talks-gte-and-ldp-episode-167"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "About the LDP (F4), but may be about F3 Nation’s GTE programme rather than QSource.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-slt-talks-gte-and-ldp-episode-167",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-5",
+      "title": "CONCENTRICA, THE M, & LEGACY: EPISODE 5: 43 Feet: A Leadership Podcast",
+      "qpoints": [
+        "m"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43-feet-a-leadership-podcast-episode-5"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "From before the QSource series: on a concept that became a QPoint, but may predate QSource’s wording. Decide whether it fits the curriculum.",
+        "evidence": "https://soundcloud.com/f3nation/43-feet-a-leadership-podcast-episode-5",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-6",
+      "title": "SHIELD LOCK: EPISODE 6 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/43feet-a-leadership-podcast-episode-6-shield-lock"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "From before the QSource series: on a concept that became a QPoint, but may predate QSource’s wording. Decide whether it fits the curriculum.",
+        "evidence": "https://soundcloud.com/f3nation/43feet-a-leadership-podcast-episode-6-shield-lock",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "43f-20",
+      "title": "WHETSTONE: EPISODE 20 - 43Feet: A Leadership Podcast",
+      "qpoints": [
+        "whetstone"
+      ],
+      "series": "43-feet",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/f3nation/whetstone-episode-20-43feet-a-leadership-podcast"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "From before the QSource series: on a concept that became a QPoint, but may predate QSource’s wording. Decide whether it fits the curriculum.",
+        "evidence": "https://soundcloud.com/f3nation/whetstone-episode-20-43feet-a-leadership-podcast",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "narrated-introduction",
+      "title": "QSource : Introduction",
+      "qpoints": [],
+      "series": "qsource-narrated",
+      "creator": "qsource-narrated",
+      "format": "audio",
+      "date": "2025-01-02",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3hSQhLfKJeQ"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/0cs0jhCPZzYdTFOpaoytaA"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        }
+      ],
+      "general": true,
+      "status": "review",
+      "editorial": {
+        "basis": "A 51-episode narration of the whole manual (“QSource The F3 Manual of Virtuous Leadership”, read by Koala; Apple credits F3 Northlake, others F3 Nation). Confirm who publishes it and that it is authorised, then add its episodes.",
+        "evidence": "https://www.youtube.com/watch?v=3hSQhLfKJeQ",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "narrated-q1-7",
+      "title": "Get Right : Shield Lock (Q1.7)",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "qsource-narrated",
+      "creator": "qsource-narrated",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FNkki0G4rZc"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A chapter of the narrated manual on YouTube; see “QSource : Introduction”.",
+        "evidence": "https://www.youtube.com/watch?v=FNkki0G4rZc",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "narrated-q4-3",
+      "title": "Leave Right : Apprenticeship (Q4.3)",
+      "qpoints": [
+        "apprenticeship"
+      ],
+      "series": "qsource-narrated",
+      "creator": "qsource-narrated",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1ijNs8Chdik"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A chapter of the narrated manual on YouTube; see “QSource : Introduction”.",
+        "evidence": "https://www.youtube.com/watch?v=1ijNs8Chdik",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "guide-f3",
+      "title": "F3 - Foundation: Group - F3 Q Source Discussion Guide",
+      "qpoints": [
+        "group"
+      ],
+      "series": "discussion-guide",
+      "creator": "unidentified",
+      "format": "video",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2wn7DLsAuXE"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "On-topic (links to the QSource page), but the YouTube channel could not be identified. Confirm the source.",
+        "evidence": "https://www.youtube.com/watch?v=2wn7DLsAuXE",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "guide-f5",
+      "title": "F5 - Foundation: Preparedness - F3 Q Source Discussion Guide",
+      "qpoints": [
+        "preparedness"
+      ],
+      "series": "discussion-guide",
+      "creator": "unidentified",
+      "format": "video",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eB4S2OTxRts"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "On-topic (links to the QSource page), but the YouTube channel could not be identified. Confirm the source.",
+        "evidence": "https://www.youtube.com/watch?v=eB4S2OTxRts",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "stuff-worth-trying-64",
+      "title": "Stuff Worth Trying: ep. 64: QSource 2023",
+      "qpoints": [],
+      "series": "stuff-worth-trying",
+      "creator": "f3-nation",
+      "format": "video",
+      "date": "2023",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VUZqIgbCiM4"
+        }
+      ],
+      "general": true,
+      "status": "review",
+      "editorial": {
+        "basis": "“The QSource SLT launches full-force into 2023”: about QSource, but may be programme news rather than teaching.",
+        "evidence": "https://www.youtube.com/watch?v=VUZqIgbCiM4",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "virtuous-leadership-short",
+      "title": "Virtuous Leadership #f3nation #qsource #leadership",
+      "qpoints": [],
+      "series": "unsorted",
+      "creator": "unidentified",
+      "format": "video",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YG21ECW3AXc"
+        }
+      ],
+      "general": true,
+      "status": "review",
+      "editorial": {
+        "basis": "Hashtag-titled, probably a short promotional clip; channel and depth unknown. Likely exclude.",
+        "evidence": "https://www.youtube.com/watch?v=YG21ECW3AXc",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-7",
+      "title": "F3 Q-Source: Asgard edition! 5/5/25! The Shield Lock",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-05-07",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-3",
+      "title": "F3 Q-Source: Asgard edition! (You can’t out King the Queen)",
+      "qpoints": [
+        "queen"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-03-18",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-4",
+      "title": "F3 Q-Source: Asgard edition! (Watch out for the Jester!)",
+      "qpoints": [
+        "jester"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-03-27",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-5",
+      "title": "F3 Q-Source: Asgard edition! (Stay on target with The M!)",
+      "qpoints": [
+        "m"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-04-06",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-6",
+      "title": "F3 Q-Source: Asgard edition! (What’s up Shorties?)",
+      "qpoints": [
+        "shorties"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-05-06",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "xennial-q1-8",
+      "title": "F3 Q-Source: Asgard edition! (Romancing the Whetstone)",
+      "qpoints": [
+        "whetstone"
+      ],
+      "series": "xennial-aviator",
+      "creator": "asgard-jax",
+      "format": "audio",
+      "date": "2025-05-16",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "knoxville-qsource-ao",
+      "title": "The QSource AO",
+      "qpoints": [],
+      "series": "beyond-the-cot",
+      "creator": "f3-knoxville",
+      "format": "audio",
+      "date": "2024-07-26",
+      "sources": [
+        {
+          "platform": "web",
+          "url": "https://f3knoxville.substack.com/p/the-qsource-ao"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/beyond-the-cot/id1533843542"
+        }
+      ],
+      "general": true,
+      "status": "review",
+      "editorial": {
+        "basis": "F3 Knoxville’s podcast on a QSource AO: confirm it discusses QSource itself rather than only the AO.",
+        "evidence": "https://f3knoxville.substack.com/p/the-qsource-ao",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "f3-qsource-podcast",
+      "title": "F3 QSource Podcast (show)",
+      "qpoints": [
+        "study",
+        "lead-right-q3"
+      ],
+      "series": "f3-qsource-podcast",
+      "creator": "unidentified",
+      "format": "audio",
+      "date": "2022",
+      "sources": [
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/6mQgYMWLqGJ3LqiPcDjRIf"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "A Spotify show of this name with Study and Lead Right episodes in 2022; publisher unknown, may be a copy of F3 Nation’s series.",
+        "evidence": "https://open.spotify.com/show/6mQgYMWLqGJ3LqiPcDjRIf",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "whetstone-ep16",
+      "title": "Ep 16 - Freed to Lead: The Responsibility that comes… (title cut off)",
+      "qpoints": [
+        "sua"
+      ],
+      "series": "the-whetstone",
+      "creator": "f3-nation",
+      "format": "audio",
+      "date": "2025",
+      "sources": [
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251"
+        }
+      ],
+      "status": "review",
+      "editorial": {
+        "basis": "“Freed to lead” is the Sua Sponte Leader (Q4.1) idea, but the full title, link and content were not seen.",
+        "evidence": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251",
+        "checked": "2026-12-18"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "title": "43 Feet QSource: Whetstone [Episode 41 Archive]",
+      "url": "https://soundcloud.com/f3nation/43-feet-qsource-whetstone-episode-41-archive",
+      "reason": "Re-release of Episode 41, already in the library."
+    },
+    {
+      "title": "43 Feet QSource: Missionality [Episode 49 Archive]",
+      "url": "https://soundcloud.com/f3nation/43-feet-qsource-missionality-episode-49-archive",
+      "reason": "Re-release of Episode 49, already in the library."
+    },
+    {
+      "title": "43 Feet QSource: Correction [Episode 52 Archive]",
+      "url": "https://soundcloud.com/f3nation/43-feet-qsource-correction-episode-52-archive",
+      "reason": "Re-release of Episode 52, already in the library."
+    },
+    {
+      "title": "Q-Point (Maine politics podcast)",
+      "url": "https://origin-www.audible.com/podcast/Q-POINT/episodes/B0DC4NPDBK",
+      "reason": "Unrelated show with a similar name."
+    },
+    {
+      "title": "Regional QSource study pages (F3 Lehigh Valley, Raleigh, The Fort, MECA, Puget Sound, Princeton)",
+      "url": "https://f3-meca.com",
+      "reason": "Text and study pages with no recordings of their own."
+    }
+  ]
 }

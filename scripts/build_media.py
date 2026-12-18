@@ -22,10 +22,16 @@ from urllib.parse import quote
 
 MEDIA_FILE = "media.json"
 FORMATS = {"audio": "Audio", "video": "Video"}
-PLATFORMS = {"soundcloud": "SoundCloud", "youtube": "YouTube", "vimeo": "Vimeo"}
+# Every place a recording can be heard or seen. The first source in this order
+# that has an "embed" plays in the page; the rest are listed as links.
+PLATFORMS = {"soundcloud": "SoundCloud", "youtube": "YouTube", "vimeo": "Vimeo", "spotify": "Spotify",
+             "apple": "Apple Podcasts", "rss": "RSS feed", "web": "Website"}
+EMBEDDABLE = ["soundcloud", "youtube", "apple", "spotify", "vimeo"]
+STATUSES = ["published", "review"]
 ISSUE_URL = ("https://github.com/F3-Nation/qsource/issues/new?title="
              + quote("Media Library: add a recording")
-             + "&body=" + quote("Title:\nLink (SoundCloud, YouTube or Vimeo):\nQPoint(s):\n"
+             + "&body=" + quote("Title:\nLinks (YouTube, Apple Podcasts, Spotify, SoundCloud, RSS...):\nQPoint(s), Foundation or Quadrant:\n"
+                                "How it discusses QSource:\n"
                                 "Series or podcast:\nRegion:\nRecorded (year):\n"))
 
 
@@ -39,7 +45,7 @@ def episode_number(title):
     return int(m.group(1)) if m else 0
 
 
-def load(content_dir, pages_by_slug, podcasts):
+def load(content_dir, pages_by_slug, podcasts, sections):
     """media.json + podcasts.json -> (config, [recording]), checked so a typo stops the build."""
     cfg = json.load(open(os.path.join(content_dir, MEDIA_FILE), encoding="utf-8"))
     creators = {c["id"]: c for c in cfg["creators"]}
@@ -52,13 +58,16 @@ def load(content_dir, pages_by_slug, podcasts):
     for slug, episodes in podcasts.items():
         for ep in episodes:
             o = {**cfg["podcast_defaults"], **cfg.get("podcast_overrides", {}).get(ep["track_id"], {})}
-            recs.append(dict(id=ep["track_id"], title=ep["title"], qpoints=[slug], series=o["series"],
-                             creator=o["creator"], format="audio", platform="soundcloud", embed=ep["track_id"],
-                             url=ep["url"], date=str(ep["year"]) if ep.get("year") else "", description=""))
+            recs.append(dict(id=ep["track_id"], title=ep["title"], qpoints=[slug], sections=[], general=False,
+                             series=o["series"], creator=o["creator"], format="audio", status="published",
+                             sources=[dict(platform="soundcloud", url=ep["url"], embed=ep["track_id"])] + o.get("sources", []),
+                             date=o.get("date") or (str(ep["year"]) if ep.get("year") else ""),
+                             description=o.get("description", "")))
     for it in cfg["items"]:
-        recs.append(dict(description="", qpoints=[], **it))
+        recs.append({**dict(description="", qpoints=[], sections=[], general=False, status="published"), **it})
 
     seen = set()
+    section_slugs = {s["slug"] for s in sections}
     for r in recs:
         where = f'media.json: {r["id"]}'
         if not re.fullmatch(r"[a-z0-9-]+", r["id"]) or r["id"] in seen:
@@ -71,29 +80,72 @@ def load(content_dir, pages_by_slug, podcasts):
             raise SystemExit(f'{where}: no series {r["series"]!r}')
         if r["creator"] not in creators:
             raise SystemExit(f'{where}: no creator {r["creator"]!r}')
-        if r["format"] not in FORMATS or r["platform"] not in PLATFORMS:
-            raise SystemExit(f"{where}: format must be audio or video, platform soundcloud, youtube or vimeo")
+        for sec in r["sections"]:
+            if sec not in section_slugs:
+                raise SystemExit(f"{where}: no section {sec!r} (one of {', '.join(sorted(section_slugs))})")
+        if not (r["qpoints"] or r["sections"] or r["general"]):
+            raise SystemExit(f"{where}: give qpoints, sections or general: true")
+        if r["format"] not in FORMATS:
+            raise SystemExit(f"{where}: format must be audio or video")
+        if r["status"] not in STATUSES:
+            raise SystemExit(f"{where}: status must be published or review")
+        if not r["sources"]:
+            raise SystemExit(f"{where}: no sources")
+        for src in r["sources"]:
+            if src["platform"] not in PLATFORMS or not src.get("url", "").startswith("https://"):
+                raise SystemExit(f"{where}: each source needs a platform ({', '.join(PLATFORMS)}) and an https url")
+            src["url"] = src["url"].replace("https://m.soundcloud.com/", "https://soundcloud.com/")
+        if len({s["platform"] for s in r["sources"]}) != len(r["sources"]):
+            raise SystemExit(f"{where}: one source per platform")
+        r["sources"].sort(key=lambda s: list(PLATFORMS).index(s["platform"]))
+        r["player"] = next((s for p in EMBEDDABLE for s in r["sources"] if s["platform"] == p and player_src(s)), None)
         if r["date"] and not re.fullmatch(r"\d{4}(-\d{2}-\d{2})?", r["date"]):
             raise SystemExit(f"{where}: date must be YYYY or YYYY-MM-DD")
         r["year"] = r["date"][:4]
         r["region"] = creators[r["creator"]]["region"]
+    published = {r["id"] for r in recs if r["status"] == "published"}
     for f in cfg["featured"]:
-        if f not in seen:
-            raise SystemExit(f"media.json: featured {f!r} is not a recording")
+        if f not in published:
+            raise SystemExit(f"media.json: featured {f!r} is not a published recording")
+    # Recordings flagged for editorial review are checked like the rest but
+    # never shown on the site.
+    review = [r for r in recs if r["status"] == "review"]
+    recs = [r for r in recs if r["status"] == "published"]
+    # Only series and creators with a published recording appear on the page.
+    cfg["series"] = [x for x in cfg["series"] if any(r["series"] == x["id"] for r in recs)]
+    cfg["creators"] = [x for x in cfg["creators"] if any(r["creator"] == x["id"] for r in recs)]
     datetime.date.fromisoformat(cfg["this_week_start"])
     # Newest first: by date, then episode number; undated last.
     recs.sort(key=lambda r: (r["date"] or "0", episode_number(r["title"])), reverse=True)
-    return cfg, creators, series, recs
+    return cfg, creators, series, recs, review
 
 
-def player_src(r, autoplay=True):
-    a = "true" if autoplay else "false"
-    if r["platform"] == "soundcloud":
-        return ("https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F"
-                f'{r["embed"]}&auto_play={a}&show_comments=false&show_artwork=false&show_user=false&color=%23c8102e')
-    if r["platform"] == "youtube":
-        return f'https://www.youtube-nocookie.com/embed/{r["embed"]}?rel=0&autoplay={1 if autoplay else 0}'
-    return f'https://player.vimeo.com/video/{r["embed"]}?dnt=1&autoplay={1 if autoplay else 0}'
+def player_src(src):
+    """The in-page player for a source, worked out from its address (or its
+    "embed": a SoundCloud track ID, YouTube or Vimeo video ID), or "" if the
+    source can't be played in the page (a show page, a website, a feed)."""
+    if not src:
+        return ""
+    url, e, plat = src["url"], src.get("embed"), src["platform"]
+    if plat == "soundcloud" and "/sets/" not in url:
+        track = (f"https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F{quote(e)}" if e
+                 else quote(url.split("?")[0], safe=""))
+        return (f"https://w.soundcloud.com/player/?url={track}"
+                "&auto_play=true&show_comments=false&show_artwork=false&show_user=false&color=%23c8102e")
+    if plat == "youtube":
+        m = re.search(r"[?&]v=([\w-]{11})|youtu\.be/([\w-]{11})", url)
+        vid = e or (m and (m.group(1) or m.group(2)))
+        return f"https://www.youtube-nocookie.com/embed/{quote(vid)}?rel=0&autoplay=1" if vid else ""
+    if plat == "spotify":
+        m = re.search(r"open\.spotify\.com/episode/(\w+)", url)
+        return f"https://open.spotify.com/embed/episode/{m.group(1)}" if m else ""
+    if plat == "apple":  # an episode (…?i=…), not a whole show
+        return url.replace("https://podcasts.apple.com/", "https://embed.podcasts.apple.com/") if re.search(r"[?&]i=\d+", url) else ""
+    if plat == "vimeo":
+        m = re.search(r"vimeo\.com/(\d+)", url)
+        vid = e or (m and m.group(1))
+        return f"https://player.vimeo.com/video/{vid}?dnt=1&autoplay=1" if vid else ""
+    return ""
 
 
 ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
@@ -104,8 +156,8 @@ ICON_VIDEO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" wid
 
 
 class Library:
-    def __init__(self, cfg, creators, series, recs, pages_by_slug, sec_of, posters, sections):
-        self.cfg, self.creators, self.series, self.recs = cfg, creators, series, recs
+    def __init__(self, cfg, creators, series, recs, review, pages_by_slug, sec_of, posters, sections):
+        self.cfg, self.creators, self.series, self.recs, self.review = cfg, creators, series, recs, review
         self.by_id = {r["id"]: r for r in recs}
         self.pages, self.sec_of, self.posters, self.sections = pages_by_slug, sec_of, posters, sections
 
@@ -114,12 +166,25 @@ class Library:
         return f'{p["ref"]} {p["name"]}'
 
     def sections_of(self, r):
-        return sorted({self.sec_of[q]["slug"] for q in r["qpoints"]})
+        """Section slugs for the Foundation/Quadrant filter; "general" for general QSource."""
+        out = {self.sec_of[q]["slug"] for q in r["qpoints"]} | set(r["sections"])
+        return sorted(out) + (["general"] if r["general"] else [])
+
+    def tags(self, r):
+        """The labels at the top of a card: QPoint codes, then sections, then General."""
+        by_slug = {s["slug"]: s for s in self.sections}
+        out = [f'<a class="m-ref" href="/{q}/">{esc(self.pages[q]["ref"])}</a>' for q in r["qpoints"]]
+        out += [f'<a class="m-ref" href="/{sl}/">{esc(by_slug[sl]["name"])}</a>' for sl in r["sections"]]
+        if r["general"]:
+            out.append('<a class="m-ref" href="/about/">QSource</a>')
+        return "".join(out)
 
     def art(self, r):
-        """The picture on a card: the QPoint's poster, or a video's thumbnail."""
-        if r["platform"] == "youtube":
-            return f'https://i.ytimg.com/vi/{r["embed"]}/hqdefault.jpg'
+        """The picture on a card: a video's thumbnail, or the QPoint's poster."""
+        yt = next((s for s in r["sources"] if s["platform"] == "youtube"), None)
+        m = yt and re.search(r"embed/([\w-]{11})", player_src(yt))
+        if m:
+            return f'https://i.ytimg.com/vi/{m.group(1)}/hqdefault.jpg'
         for q in r["qpoints"]:
             if self.posters.get(q):
                 return self.posters[q]
@@ -129,27 +194,36 @@ class Library:
         """One recording. The play button is a link to the recording, so it
         works without JavaScript; assets/media.js swaps in the player."""
         fmt = FORMATS[r["format"]]
-        plat = PLATFORMS[r["platform"]]
+        first = r["player"] or r["sources"][0]
+        plat = PLATFORMS[first["platform"]]
         ser = self.series[r["series"]]
         cre = self.creators[r["creator"]]
-        refs = "".join(f'<a class="m-ref" href="/{q}/">{esc(self.pages[q]["ref"])}</a>' for q in r["qpoints"])
+        refs = self.tags(r)
         art = self.art(r)
         img = f'<img src="{esc(art)}" alt="" loading="lazy">' if art else '<span class="m-noart"></span>'
         reads = " ".join(f'<a href="/{q}/">Read {esc(self.qp_label(q))}</a>' for q in r["qpoints"])
         text = " ".join([r["title"], r["description"], ser["title"], cre["name"], cre["region"], r["year"]]
-                        + [self.qp_label(q) for q in r["qpoints"]]).lower()
+                        + [self.qp_label(q) for q in r["qpoints"]]
+                        + [s["name"] for s in self.sections if s["slug"] in r["sections"]]
+                        + (["general qsource"] if r["general"] else [])
+                        + [PLATFORMS[s["platform"]] for s in r["sources"]]).lower()
         data = (f'data-id="{esc(r["id"])}" data-section="{" ".join(self.sections_of(r))}" '
                 f'data-qpoint="{" ".join(r["qpoints"])}" data-series="{esc(r["series"])}" '
                 f'data-region="{esc(r["creator"])}" data-format="{r["format"]}" data-year="{r["year"] or "undated"}" '
-                f'data-src="{esc(player_src(r))}" data-text="{esc(text)}"')
+                f'data-src="{esc(player_src(r["player"]))}" data-text="{esc(text)}"')
+        sources = "".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{PLATFORMS[s["platform"]]}'
+                          f'<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">&#8599;</span></a>'
+                          for s in r["sources"])
+        verb = "Watch" if r["format"] == "video" else "Listen"
         desc = f'<p class="m-desc">{esc(r["description"])}</p>' if r["description"] else ""
         return f"""<li class="m-card{' m-card-big' if big else ''} m-{r['format']}" {data}>
-<a class="m-art" href="{esc(r["url"])}" target="_blank" rel="noopener" aria-label="Play {esc(r["title"])} ({fmt.lower()}, {plat})">{img}<span class="m-play">{ICON_PLAY}</span></a>
+<a class="m-art" href="{esc(first["url"])}" target="_blank" rel="noopener" aria-label="Play {esc(r["title"])} ({fmt.lower()}, {plat})">{img}<span class="m-play">{ICON_PLAY}</span></a>
 <div class="m-body">
 <p class="m-meta">{refs}<span class="m-fmt">{ICON_AUDIO if r['format'] == 'audio' else ICON_VIDEO}{fmt}</span>{f'<span>{esc(r["year"])}</span>' if r["year"] else ''}</p>
 <h3>{esc(r["title"])}</h3>
 <p class="m-by">{esc(ser["title"])} &middot; {esc(cre["name"])}</p>
-{desc}<p class="m-links">{reads}<a href="{esc(r["url"])}" target="_blank" rel="noopener">{plat}<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">&#8599;</span></a></p>
+{desc}<p class="m-links">{reads}</p>
+<p class="m-sources"><span>{verb} on</span>{sources}</p>
 </div>
 <div class="m-player" hidden></div>
 </li>"""
@@ -201,7 +275,8 @@ class Library:
                 for v in vals:
                     c[v] = c.get(v, 0) + 1
             return c
-        sec_opts = self.options([(s["slug"], s["name"] if s["prefix"] == "F" else f'{s["prefix"]} {s["name"]}') for s in self.sections],
+        sec_opts = self.options([(s["slug"], s["name"] if s["prefix"] == "F" else f'{s["prefix"]} {s["name"]}') for s in self.sections]
+                                + [("general", "General QSource")],
                                 "All Foundations & Quadrants", count("section"))
         qc = count("qpoint")
         groups = []
@@ -341,7 +416,9 @@ class Library:
 def build(content_dir, qpages, sec_of, posters, sections, podcasts, page, crumbs_html, js_version, today=None):
     """-> (Library, (path, html)) for /media/."""
     pages_by_slug = {p["slug"]: p for p in qpages}
-    lib = Library(*load(content_dir, pages_by_slug, podcasts), pages_by_slug, sec_of, posters, sections)
+    lib = Library(*load(content_dir, pages_by_slug, podcasts, sections), pages_by_slug, sec_of, posters, sections)
+    if lib.review:
+        print(f"media.json: {len(lib.review)} recording(s) flagged for editorial review, not published")
     today = today or datetime.date.today()
     body = lib.page_body(qpages, today)
     head = f'<script src="/assets/media.js?v={js_version}" defer></script>\n'

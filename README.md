@@ -105,6 +105,26 @@ the SoundCloud embed code (Share → Embed: `…api.soundcloud.com/tracks/<ID>�
   block and `assets/media.js` shows the one for the reader's date, so no
   weekly rebuild is needed.
 
+### Editorial standards
+
+The library stays about QSource. Recordings are chosen one at a time, from
+their title, description, chapters and transcript, never by importing a whole
+podcast feed. A recording goes in only if it:
+
+- substantively discusses QSource or one of its principles (a passing
+  mention is not enough) and is relevant to the QSource curriculum;
+- can be assigned to a QPoint, Foundation, Quadrant or QSource in general;
+- has real teaching or discussion value;
+- comes from an identifiable, credible source (an F3 region, F3 Nation, a
+  named podcast).
+
+The same episode on several platforms (SoundCloud, Apple Podcasts, Spotify,
+YouTube…) is one entry with several `sources`. Anything uncertain gets
+`"status": "review"` with the question in `editorial.basis`: the build checks
+it but the site never shows it, until an editor confirms it and removes the
+status. Recordings turned down are listed under `excluded`, with the reason.
+Relevance and quality come before the number of recordings.
+
 The page lists every recording without JavaScript; `assets/media.js` adds the
 in-page players (loaded only when Play is pressed, one at a time), the filters
 (Foundation/Quadrant, QPoint, series, region, format, year and text, kept in

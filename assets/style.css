@@ -459,3 +459,9 @@ dialog.lightbox img {
 }
 @media (prefers-reduced-motion: reduce) { .m-art img, .m-play { transition: none; } }
 .m-filters .m-apply[hidden] { display: none; }
+.m-sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font: 600 13px Inter, system-ui, sans-serif; margin: 6px 0 0; }
+.m-sources span:first-child { font-weight: 500; color: var(--muted); }
+.m-sources a { text-decoration: none; }
+.m-sources a:hover { text-decoration: underline; }
+.m-player iframe[src*="open.spotify.com"] { height: 152px; background: transparent; }
+.m-player iframe[src*="embed.podcasts.apple.com"] { height: 175px; background: transparent; }

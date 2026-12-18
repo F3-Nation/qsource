@@ -21,8 +21,9 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest(".m-card .m-art");
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button > 0) return;
-    e.preventDefault();
     var card = a.closest(".m-card");
+    if (!card.dataset.src) return;  // no in-page player: open the recording's own page
+    e.preventDefault();
     var box = card.querySelector(".m-player");
     stopAll(card);
     if (card.classList.contains("is-playing")) return;
