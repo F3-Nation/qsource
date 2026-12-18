@@ -32,7 +32,7 @@ The Q’s final step in Equipping is to make necessary changes in Membership to 
 
 If it turns out that the man the Q recruited to drive is myopic but calm and highly skilled with firearms, while the man recruited to subdue is way too jumpy for a job like that, the Q is quick to fire his subduer and replace him with his driver. While that means he will need a new driver, Teamwork will suffer far more from the misalignment if the Q doesn’t take action.
 
-One thing the Q of a Dynamic Team does not do is shuffle the Members for any reason other than to execute a Black Tahoe. Once he has found the right combination of Members to match Mission he reinforces Teamwork by keeping it that way. U2 has had the same four men playing the same four instruments for thirty years. The Edge sings on exactly one song, and it’s the worst song in the band’s catalogue .
+One thing the Q of a Dynamic Team does not do is shuffle the Members for any reason other than to execute a Black Tahoe. Once he has found the right combination of Members to match Mission he reinforces Teamwork by keeping it that way. U2 has had the same four men playing the same four instruments for thirty years. The Edge sings on exactly one song, and it’s the worst song in the band’s catalogue.
 
 Whether it is a band of musicians or bank thieves, Teamwork is critical to Dynamism.
 

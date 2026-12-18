@@ -228,12 +228,11 @@ def section_page(e, idx, eds):
                 others.append(f'<a href="/{o["id"]}/{t["slug"]}/">{esc(o["short"])}: {esc(t["code"])} {esc(t["title"])}</a>')
     other_html = ('<aside class="other-versions"><b>This section in other versions</b>'
                   + "".join(others) + "</aside>") if others else ""
-    prev_s = secs[idx - 1] if idx > 0 else None
-    next_s = secs[idx + 1] if idx + 1 < len(secs) else None
-    quick = quick_nav((f'/{e["id"]}/{prev_s["slug"]}/', f'{prev_s["code"]} {prev_s["title"]}') if prev_s else None,
-                      (f'/{e["id"]}/{next_s["slug"]}/', f'{next_s["code"]} {next_s["title"]}') if next_s else None,
-                      "Previous", "Next")
-    body = [f'<article class="qpoint" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">', quick, edition_badge(e),
+    prev_l = f'<a class="prev" href="/{e["id"]}/{secs[idx-1]["slug"]}/"><small>Previous</small>{esc(secs[idx-1]["code"])} {esc(secs[idx-1]["title"])}</a>' if idx > 0 else "<span></span>"
+    next_l = f'<a class="next" href="/{e["id"]}/{secs[idx+1]["slug"]}/"><small>Next</small>{esc(secs[idx+1]["code"])} {esc(secs[idx+1]["title"])}</a>' if idx + 1 < len(secs) else "<span></span>"
+    # The same previous/next pair at the top (slim) and at the bottom (full size).
+    top = f'<nav class="pager pager-top" aria-label="Previous and next section" data-pagefind-ignore>{prev_l}{next_l}</nav>'
+    body = [f'<article class="qpoint" data-pagefind-body data-pagefind-filter="Version:{esc(e["short"])}">', top, edition_badge(e),
             f'<p class="code">{esc(s["code"]) if s["code"] != "EndEx" else ""}</p>',
             f'<h1 data-pagefind-meta="title:{esc(s["code"]) + " " if s["code"] != "EndEx" else ""}{esc(s["title"])}">{esc(s["title"])}</h1>']
     if s["statement"]:
@@ -251,8 +250,6 @@ def section_page(e, idx, eds):
         fns = "".join(f'<li id="fn{esc(n)}" value="{esc(n)}">{t} <a href="#r{esc(n)}" class="back" aria-label="Back to text">&#8617;</a></li>'
                       for n, t in s["footnotes"])
         body.append(f'<section class="footnotes"><h2>Notes</h2><ol>{fns}</ol></section>')
-    prev_l = f'<a class="prev" href="/{e["id"]}/{secs[idx-1]["slug"]}/"><small>Previous</small>{esc(secs[idx-1]["code"])} {esc(secs[idx-1]["title"])}</a>' if idx > 0 else "<span></span>"
-    next_l = f'<a class="next" href="/{e["id"]}/{secs[idx+1]["slug"]}/"><small>Next</small>{esc(secs[idx+1]["code"])} {esc(secs[idx+1]["title"])}</a>' if idx + 1 < len(secs) else "<span></span>"
     body.append(f'<nav class="pager">{prev_l}{next_l}</nav></article>')
     title = f'{s["code"]} {s["title"]} — {e["short"]} — QSource' if s["code"] != "EndEx" else f'EndEx — {e["short"]} — QSource'
     desc = opening(s["statement"], "\n".join(body)) or f'{s["title"]} from {e["title"]}.'

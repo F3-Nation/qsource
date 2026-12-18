@@ -63,6 +63,15 @@ While the translation is being reviewed, `ES_DRAFT = True` near the top of
 and keeps them out of Google. Change it to `False` once the reviewers have
 approved the translation.
 
+## Podcast players
+
+The SoundCloud players under **Podcasts** come from
+`content/qsource/podcasts.json`. Each player appears right after the episode
+link in the page file, so if you change or remove an episode's link, change
+that episode in `podcasts.json` the same way, or the site won't build (the
+pull request will show a red ✗ with the reason). See README.md for adding a
+new episode.
+
 ## Replace a picture
 
 Pictures are in two folders. `assets/qsource/` holds the posters and other

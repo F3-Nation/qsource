@@ -50,6 +50,10 @@ El gran Líder sabe que si su amor no es grande, tampoco lo será su liderazgo.
 
 -   El legado de un gran Líder se construye sobre el amor
 
+#### Podcasts
+
+[F3 Nation](https://soundcloud.com/f3nation) · [F3 Q-Source: Disruption (F1)](https://soundcloud.com/f3nation/f3-q-source-disruption-f1)
+
 #### Recursos adicionales
 
 ![](/assets/qsource/668bee948e395d363cd492ef-d8813fd7b8.png)

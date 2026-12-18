@@ -6,7 +6,7 @@ section: "Lead Right"
 original_url: "https://f3nation.com/articulation"
 ---
 
-## Every person can Articulate, but most most people choose not to
+## Every person can Articulate, but most people choose not to
 
 An Articulated Purpose is a Visualized end-state that is substantively distinct from the Status Quo. Its accomplishment requires certain actions that, cumulatively, form a Movement along a pathway of Waypoints toward the end-state.
 
@@ -20,9 +20,9 @@ You might expect us to say now that these Articulation-obstructions are mythical
 
 ## Articulation is a Skill that improves with Practice
 
-A basic premise of F3 is that as we are a self-led Organization of Leaders. We do not bring in and pay personal trainers to lead our Workouts. We are so adamant about this principle that it forms one of the five Core Principles that form the Guardrails of our Organization. Putting this principle into practice means that every man who joins F3 ultimately finds himself leading a Workout for the first time, an event we affectionately refer to as his Virgin-Q .
+A basic premise of F3 is that we are a self-led Organization of Leaders. We do not bring in and pay personal trainers to lead our Workouts. We are so adamant about this principle that it forms one of the five Core Principles that form the Guardrails of our Organization. Putting this principle into practice means that every man who joins F3 ultimately finds himself leading a Workout for the first time, an event we affectionately refer to as his Virgin-Q.
 
-Because he has never done it before, a man’s Virgin-Q is usually a Failure, an undesirable Outcome that builds his Leadership Foundation . He may be embarrassed by his performance, but the men he is leading (who have already put their Virgin-Qs behind them) are certainly not. They have walked in those crazy shoes and know how it feels. So they tell him the truth: “yeah, that was bad, but it gets nothing but better if you are willing to keep trying”. Every time a man takes the Q, every time he Leads, he improves incrementally. All that is required is the willingness to press on and keep trying. Through Practice, the practical application of a Skill to turn head knowledge into heart knowledge, he becomes increasingly Competent. It is what a Pro does to increase his Preparedness.
+Because he has never done it before, a man’s Virgin-Q is usually a Failure, an undesirable Outcome that builds his Leadership Foundation. He may be embarrassed by his performance, but the men he is leading (who have already put their Virgin-Qs behind them) are certainly not. They have walked in those crazy shoes and know how it feels. So they tell him the truth: “yeah, that was bad, but it gets nothing but better if you are willing to keep trying”. Every time a man takes the Q, every time he Leads, he improves incrementally. All that is required is the willingness to press on and keep trying. Through Practice, the practical application of a Skill to turn head knowledge into heart knowledge, he becomes increasingly Competent. It is what a Pro does to increase his Preparedness.
 
 In Freed To Lead we call this process “The Museum Of Failure” because that is what the man who trained me called my own dumpster-fire of a Virgin-Q in the Army. He knew it was bad. I knew it was bad. Every man present knew it was bad. So that captain of mine was only being honest when he said “if we had a Museum Of Failure that performance would have its own wing.” Then he made me do it again, and again, and again until I had attained mediocrity. At which point he said, “congratulations, you have achieved minimal competence. Now go get better on your own.” And I did. I got a lot better at doing it through Practice. My Failure didn’t lead me to quit, it led me to grow.
 
@@ -66,7 +66,7 @@ A Leader can’t Influence Movement to Advantage if he doesn’t clearly Articul
 
 #### Spur
 
--   Every person can Articulate, but most most people choose not to
+-   Every person can Articulate, but most people choose not to
 
 -   Articulation is a Skill that improves with Practice
 

@@ -24,7 +24,7 @@ The goal of the King is to constantly increase 3S2T: Speed, Strength, Stamina, T
 
 There is no best or only way to Accelerate 3S2T. What works best for the individual man will be dependent on the man himself and the circumstances of time, place and age that are beyond his control. What may work for a 32 year old single man in Miami on a given day in February is unlikely to work for a 52 year old guy with four kids on that same day in Buffalo. They both have to find their own best way.
 
-But what is true for both men, and all men seeking to Accelerate, is that it works much better as a Group than as a Singleton . Together, we pool our collective knowledge for the benefit of each individual and spur one another on to places we would never reach alone. This is the power of the Shield Lock, which is the horizontal relationship between men. Together, we sharpen each other–as iron sharpens iron.
+But what is true for both men, and all men seeking to Accelerate, is that it works much better as a Group than as a Singleton. Together, we pool our collective knowledge for the benefit of each individual and spur one another on to places we would never reach alone. This is the power of the Shield Lock, which is the horizontal relationship between men. Together, we sharpen each other–as iron sharpens iron.
 
 It’s simple really. If you want to learn how to run faster, just find a faster man. And chase him until you catch him.
 

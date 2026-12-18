@@ -22,7 +22,7 @@ But, flashing forward four years (after a self-administered root canal with a ho
 
 We learn of this realization from Chuck’s “conversations” with a volleyball upon which he has finger-painted a face. So deep is his need to be part of a Group, that Chuck creates a co-member in his mind with whom to combine, who he calls Wilson. The Group (Chuck and Wilson) decides that the risk of death on the deep blue sea on a rickety raft is worth the slim possibility of finding other people. The ocean is dangerous, but not nearly as dangerous as life alone on the island.
 
-Chuck’s willingness to push his boat out into the surf and abandon the safety of his island dramatically depicts the human drive to leave a condition of temporary security in search of a more advantageous position. Group membership provides Advantage: a superior condition achieved by Movement . Just as Chuck had to move from the island to find civilization, a lonely man must move outside of himself toward another man to form a coffee-Group. Reasonable minds can debate which type of Movement is more difficult.
+Chuck’s willingness to push his boat out into the surf and abandon the safety of his island dramatically depicts the human drive to leave a condition of temporary security in search of a more advantageous position. Group membership provides Advantage: a superior condition achieved by Movement. Just as Chuck had to move from the island to find civilization, a lonely man must move outside of himself toward another man to form a coffee-Group. Reasonable minds can debate which type of Movement is more difficult.
 
 Man is hard-wired to seek the Advantage incumbent in Group membership. Different Group-types provide different Advantages. A book Club provides fellowship for literature enthusiasts. Reading is a solitary endeavor but literature can be enjoyed in combination to mutual Advantage. The provision of legal services only requires a single law license, but lawyers combine into law firms for the Advantage provided by association with other practitioners. Although they are vastly different, a book Club and a law firm are both Groups that provide Advantage for their members.
 
@@ -32,7 +32,7 @@ F3 being a leadership Group, we are primarily concerned with the composition of 
 
 ### COMMUNITIES
 
-The first Group-type is the Community, which is two or more people that voluntarily live in close Proximity . A Community is defined by the geographical Proximity of its Members , not by immutable characteristics such as skin color or gender.
+The first Group-type is the Community, which is two or more people that voluntarily live in close Proximity. A Community is defined by the geographical Proximity of its Members, not by immutable characteristics such as skin color or gender.
 
 Communities are concentric. A family is a Community whose Members live in the same house and in the closest possible Proximity. A neighborhood is a Community of families in which the Members live in relatively close Proximity. A cluster of neighborhoods form a town, which is a Community with Members living in more distant Proximity. A collection of towns form a county, which is a more distal Community–as is a state, the nation and ultimately the world.
 
@@ -50,7 +50,7 @@ The second Group-type is the Organization. An Organization is two or more people
 
 There is some obvious overlap between a Community and an Organization. For example, the residents of Idaho constitute a Community, while the employees of the governing apparatus of the State of Idaho are Members of an Organization. Idaho-the-Community and Idaho-the-Organization have some crossover. The governor of Idaho is by definition a leader in Idaho-the-Organization, but he is also a leader in Idaho-the-Community if he has impact on its Members, but then only concentrically, starting with his own family and moving outward.
 
-While this Community/Organization crossover exists, it is limited. A leader must keep clear the distinction between the two types of Groups because they are completely different organisms. Communities do not need organizing (they exist only to be, not to do) and Organizations do not need community (they exist only to do, not to be ). Thus, it is illogical to call a man a “Community Organizer”. No such thing can exist and would be unnecessary if it did. What does exist (and what is sorely necessary in both Communities and Organizations) are virtuous leaders.
+While this Community/Organization crossover exists, it is limited. A leader must keep clear the distinction between the two types of Groups because they are completely different organisms. Communities do not need organizing (they exist only to be, not to do) and Organizations do not need community (they exist only to do, not to be). Thus, it is illogical to call a man a “Community Organizer”. No such thing can exist and would be unnecessary if it did. What does exist (and what is sorely necessary in both Communities and Organizations) are virtuous leaders.
 
 While the health of a Community can be assessed by the degree of peace and harmony in which its Members dwell together, Organizations are defined by the Effectiveness with which they accomplish their Mission. Viewed through the lens of Effectiveness, there are three types of Organizations: Lizards, Bullfrogs and Leeches.
 
@@ -70,7 +70,7 @@ The final Group-type is the Team, which is two or more people who combine to per
 
 The primary difference between a Team and an Organization is that Team Members are in close Proximity while Organization Members may never even meet. The primary difference between a Team and a Community is purposefulness–a Team exists to do something while the Community exists to be something.
 
-Because the Proximity between Team Members is not for the purpose of peace and harmony but to to achieve Advantage, Team Membership is defined by active contribution made to the Team’s Effectiveness not passive conformance to its rules and mores. Unlike the Member of a Community, the Member of a Team must do something rather than just be something to enjoy good standing.
+Because the Proximity between Team Members is not for the purpose of peace and harmony but to achieve Advantage, Team Membership is defined by active contribution made to the Team’s Effectiveness not passive conformance to its rules and mores. Unlike the Member of a Community, the Member of a Team must do something rather than just be something to enjoy good standing.
 
 While Communities and Organizations can thrive regardless of their size, a Team must be big enough to accomplish the Mission yet small enough that its teamwork is vibrant and uninhibited. It is within Teams that people have the most opportunity to lead. Thus, Teams are necessary to the leadership development process of any Group.
 

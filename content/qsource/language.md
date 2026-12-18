@@ -10,7 +10,7 @@ original_url: "https://f3nation.com/language"
 
 The QSource is not a revolutionary theory of leadership. Revolutionary leadership theories are a myth because all leadership is founded upon a common set of principles that have been gradually evolving through trial and error since the first caveman led his tribe to higher ground to escape the rising flood waters.
 
-What distinguishes one leadership philosophy from another–what makes it useful in a leader’s quest to influence movement to advantage–is its manner of organization and uniqueness in Language . Because it is an outgrowth of F3, the QSource relies upon the same rich lexicon that the PAX use to communicate within F3. Any man who has posted to an F3 workout knows that F3 has a unique word or definition for any concept that we consider to be mission essential. You will find that to be so in the QSource as well.
+What distinguishes one leadership philosophy from another–what makes it useful in a leader’s quest to influence movement to advantage–is its manner of organization and uniqueness in Language. Because it is an outgrowth of F3, the QSource relies upon the same rich lexicon that the PAX use to communicate within F3. Any man who has posted to an F3 workout knows that F3 has a unique word or definition for any concept that we consider to be mission essential. You will find that to be so in the QSource as well.
 
 ## The culture denatures words to uselessness
 

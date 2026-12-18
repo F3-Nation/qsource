@@ -14,7 +14,7 @@ While Fitness is largely an inward-seeking endeavor, Fellowship is primarily out
 
 The HIM treats this skillful effort as a deliberate practice that he applies and seeks to improve upon each day of his life. To do so, he must first reject the Oprah Bomb of “work-life balance” as the cultural bromide that it is. While the HIM must work to provide for his family, his work is not wholly counter-balanced by the sum total of his other relationships–it is far less important than that.
 
-Moreover, the HIM knows that no man can put into a state of balance that which is largely outside of his Control. Only inert things, things that never change, can be balanced through the use of a scale. Unlike static matter, relationships are Dynamic and ever-changing because that is the way people are. Their needs, desires and attitudes are in a constant state of fluctuation and change. Instead of trying to balance them, the HIM uses Preparedness to stay in Relational Rhythm . His goal is not a static state of balance, but rather that of Dynamic Equilibrium, which is relational stability within the Concentrica.
+Moreover, the HIM knows that no man can put into a state of balance that which is largely outside of his Control. Only inert things, things that never change, can be balanced through the use of a scale. Unlike static matter, relationships are Dynamic and ever-changing because that is the way people are. Their needs, desires and attitudes are in a constant state of fluctuation and change. Instead of trying to balance them, the HIM uses Preparedness to stay in Relational Rhythm. His goal is not a static state of balance, but rather that of Dynamic Equilibrium, which is relational stability within the Concentrica.
 
 Maintaining Relational Rhythm is like the circus act of spinning plates on poles. The HIM knows that just as some plates need more attention than others to stay upright, some people in his Concentrica will need more care than others to stay Right. He also knows that he has no hope of Controlling either the timing or degree of care any one person will need, so he focuses instead on Preparedness by getting ready for the expected and being ready for the unexpected.
 
@@ -46,11 +46,11 @@ The M will not prosper if the HIM thinks in terms of maintaining its vitality ra
 
 – To Decelerate is to decrease the pace of Movement
 
-With this in mind, the HIM knows that he is either Accelerating or Decelerating in all of his endeavors and relationships, particularly with his wife. There is no other in-between state of nature such as “maintenance”. If you think you are maintaining, you are actually Decelerating because there is no Status Quo . That is the myth of the plateau. Thus, the HIM never thinks of maintaining his marriage. He always focuses on Accelerating it.
+With this in mind, the HIM knows that he is either Accelerating or Decelerating in all of his endeavors and relationships, particularly with his wife. There is no other in-between state of nature such as “maintenance”. If you think you are maintaining, you are actually Decelerating because there is no Status Quo. That is the myth of the plateau. Thus, the HIM never thinks of maintaining his marriage. He always focuses on Accelerating it.
 
 2.  The Culture is a Jester
 
-While the culture purports to embrace marriage it is actually a hinderance to Acceleration. It breathes truthy-sounding lies like my wife is my best friend, and we try every day to meet each other halfway, and we’re pregnant! Why does our culture resort to Oprah Bombs like these when it comes to marriage? Probably because it doesn’t believe that anything so difficult can possibly be so good. The HIM knows the inverse to be true. Virtue takes work–it is the un-Virtuous act that comes easily and “naturally”.
+While the culture purports to embrace marriage it is actually a hindrance to Acceleration. It breathes truthy-sounding lies like my wife is my best friend, and we try every day to meet each other halfway, and we’re pregnant! Why does our culture resort to Oprah Bombs like these when it comes to marriage? Probably because it doesn’t believe that anything so difficult can possibly be so good. The HIM knows the inverse to be true. Virtue takes work–it is the un-Virtuous act that comes easily and “naturally”.
 
 3.  There is no Fifty Yard Line
 

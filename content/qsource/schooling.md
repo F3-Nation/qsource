@@ -16,7 +16,7 @@ Schooling provides the common denominator all Leaders need to be Effective by im
 
 Which is not to say that a man should Lead a church picnic in the same exact manner that he would his business. A Virtuous Leader constantly micro-adjusts his style and approach to the prevailing conditions of his Group and its Mission in order to be as Effective as possible.
 
-Thus, when a Virtuous Leader claims to treat everyone “the same” what he really means is that he treats everyone fairly, because one cannot get the best out of people by treating them all the exact same way. A highly trained and motivated Sua Sponte Leader needs little more than a nudge in the right direction and access to resources. Too much guidance will do nothing but frustrate or slow him down. In contrast, a novice Leader may need significant guidance and feedback to stay on track. The Virtuous Leader gives both people what they need without violating any of the Leadership Principles .
+Thus, when a Virtuous Leader claims to treat everyone “the same” what he really means is that he treats everyone fairly, because one cannot get the best out of people by treating them all the exact same way. A highly trained and motivated Sua Sponte Leader needs little more than a nudge in the right direction and access to resources. Too much guidance will do nothing but frustrate or slow him down. In contrast, a novice Leader may need significant guidance and feedback to stay on track. The Virtuous Leader gives both people what they need without violating any of the Leadership Principles.
 
 To do this well, a man must have a fully developed Leadership Foundation, which is the integration of his thought and action. If he truly believes (i.e., thought) in the Leadership Principle of Lead By Example (for example), then that belief will be borne out by his actions. In other words, because his Leadership Foundation is sturdy he will lead by example even when (especially when) he is in the grip of the Flux or encountering Hardship. Through Practice and submission to Pain and Chaos, he will have both Accelerated his Durability and deeply integrated his thought and action such that he can Lead Right regardless of the circumstances in which he finds himself.
 
@@ -56,7 +56,7 @@ At 25 I thought I had learned all there was to know about Leadership. By 55, eve
 
 #### Socratic
 
--   Should a the theory of Leadership change over time and place?
+-   Should the theory of Leadership change over time and place?
 
 -   Can a natural born Leader be Effective without formal training?
 

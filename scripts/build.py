@@ -70,7 +70,9 @@ STRINGS = {
         previous="Previous", next="Next", in_section="In {}", earlier="Earlier versions", foundations="Foundations",
         footer=('QSource is the leadership manual of <a href="https://f3nation.com/">F3 Nation</a>, by David &ldquo;Dredd&rdquo; Redding. '
                 'The current version is based on the text published on f3nation.com. <a href="{book}">Buy the book</a>.'),
-        media_kit="Media kit", back="Back to F3Nation.com", switch_label="Español", switch_lang="es",
+        media_kit="Media kit", media="Media", media_library="Media Library", pager_label="Previous and next QPoint",
+        listen="Listen on SoundCloud", podcast_for="Podcast for {}", new_tab="(opens in a new tab)",
+        back="Back to F3Nation.com", switch_label="Español", switch_lang="es",
         switch_title="Leer en español", lang_nav="Language",
     ),
     "es": dict(
@@ -79,7 +81,10 @@ STRINGS = {
         footer=('QSource es el manual de liderazgo de <a href="https://f3nation.com/">F3 Nation</a>, por David &ldquo;Dredd&rdquo; Redding. '
                 'Esta es una traducción al español de la versión actual, publicada en inglés en f3nation.com. '
                 '<a href="{book}">Compra el libro</a> (en inglés).'),
-        media_kit="Material gráfico (en inglés)", back="Volver a F3Nation.com", switch_label="English", switch_lang="en",
+        media_kit="Material gráfico (en inglés)", media="Multimedia", media_library="Biblioteca multimedia (en inglés)",
+        pager_label="QPoint anterior y siguiente",
+        listen="Escuchar en SoundCloud", podcast_for="Podcast de {}", new_tab="(se abre en una pestaña nueva)",
+        back="Volver a F3Nation.com", switch_label="English", switch_lang="en",
         switch_title="Read in English", lang_nav="Idioma",
     ),
 }
@@ -279,6 +284,61 @@ def split_study(md):
     return bl[:at], bl[at:]
 
 
+# ---------------------------------------------------------------- podcasts
+# SoundCloud players for the current version's QPoints. Which episode goes on
+# which page is in content/qsource/podcasts.json. Each player sits right after
+# the link to its episode under "Podcasts", so the page's own links and year
+# headings stay as they are.
+
+PODCASTS_FILE = os.path.join(CONTENT, "podcasts.json")
+SOUNDCLOUD_PLAYER = ("https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F{track_id}"
+                     "&auto_play=false&show_comments=false&show_artwork=false&show_user=false")
+
+
+def load_podcasts(page_slugs):
+    """podcasts.json -> {page slug: [episode, ...]}, checked so a typo stops the build."""
+    data = json.load(open(PODCASTS_FILE, encoding="utf-8"))["pages"]
+    seen = set()
+    for slug, entry in data.items():
+        if slug not in page_slugs:
+            raise SystemExit(f"podcasts.json: no page content/qsource/{slug}.md")
+        for ep in entry["episodes"]:
+            if not re.fullmatch(r"\d+", ep["track_id"]) or ep["track_id"] in seen:
+                raise SystemExit(f"podcasts.json: {slug}: bad or repeated track_id {ep['track_id']!r}")
+            seen.add(ep["track_id"])
+    return {slug: entry["episodes"] for slug, entry in data.items()}
+
+
+def podcast_player(ep, page_title):
+    """One compact SoundCloud player (loads when scrolled near, never autoplays)
+    with a plain link to the episode in case the player can't load."""
+    year = f' ({ep["year"]})' if ep.get("year") else ""
+    label = f'{T("podcast_for").format(page_title)}: {ep["title"]}{year}'
+    src = SOUNDCLOUD_PLAYER.format(track_id=ep["track_id"])
+    return (f'<figure class="podcast" data-pagefind-ignore>'
+            f'<iframe src="{esc(src)}" title="{esc(label)}" loading="lazy" width="100%" height="166" '
+            f'scrolling="no" frameborder="no"></iframe>'
+            f'<figcaption><a href="{esc(ep["url"])}" target="_blank" rel="noopener">{T("listen")}'
+            f'<span class="visually-hidden"> {T("new_tab")}</span> <span aria-hidden="true">&#8599;</span></a></figcaption>'
+            f'</figure>')
+
+
+def render_study(bl, episodes, page):
+    """The study column, with each episode's player after the link to it."""
+    out, placed = [], set()
+    for b in bl:
+        out.append(render([b]))
+        if b[0] == "p":
+            for ep in episodes:
+                if ep["track_id"] not in placed and f'({ep["url"]})' in b[1]:
+                    out.append(podcast_player(ep, page["title"]))
+                    placed.add(ep["track_id"])
+    missing = [ep["url"] for ep in episodes if ep["track_id"] not in placed]
+    if missing:
+        raise SystemExit(f'{page["slug"]}.md: podcasts.json has episodes not linked on the page: {", ".join(missing)}')
+    return "\n".join(out)
+
+
 def first_image(bl):
     for b in bl:
         if b[0] == "p":
@@ -300,6 +360,7 @@ def image_id(src):
 import hashlib
 CSS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
 JS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "lightbox.js"), "rb").read()).hexdigest()[:10]
+MEDIA_JS_VERSION = hashlib.sha1(open(os.path.join(ROOT, "assets", "media.js"), "rb").read()).hexdigest()[:10]
 
 
 def counterpart(path):
@@ -313,7 +374,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
     title = re.sub(r" — QSource$", " | F3 QSource", title)
     url = BASE_URL + path
     P = PREFIX
-    nav = f'<a href="{P}/about/">{T("about")}</a>' + "".join(f'<a href="{P}/{s["slug"]}/">{esc(sec_name(s))}</a>' for s in SECTIONS)
+    nav = f'<a href="{P}/about/">{T("about")}</a>' + "".join(f'<a href="{P}/{s["slug"]}/">{esc(sec_name(s))}</a>' for s in SECTIONS) + f'<a href="/media/">{T("media")}</a>'
     # The language switch goes to the same page in the other language, or to
     # its home page when this page has no translation (the earlier versions).
     other = counterpart(path)
@@ -373,6 +434,7 @@ def page(title, body, desc, path, crumbs="", head_extra=""):
   <div class="wrap">
     <a class="footer-logo" href="https://f3nation.com/"><img src="/assets/img/f3-logo.svg" width="40" height="40" alt="F3 Nation"></a>
     <p>{T("footer").format(book=BOOK_URL)}</p>
+    <a class="footer-kit" href="/media/">{T("media_library")}</a>
     <a class="footer-kit" href="/media-kit/">{T("media_kit")}</a>
     <a class="button f3-back" href="https://f3nation.com/">{T("back")}</a>
   </div>
@@ -394,27 +456,13 @@ def tile(p, poster):
             f'<span class="ref">{esc(p["ref"])}</span><span class="t">{esc(p["name"])}</span></a></li>')
 
 
-def quick_nav(prev, nxt, prev_word, next_word):
-    """The small previous / next links at the top of a page (the big ones are at
-    the bottom). prev and nxt are (href, label) or None."""
-    def link(item, cls, word, arrow_before, arrow_after):
-        if not item:
-            return "<span></span>"
-        href, label = item
-        return (f'<a class="{cls}" href="{esc(href)}" title="{esc(word)}: {esc(label)}">'
-                f'{arrow_before}<span class="visually-hidden">{esc(word)}: </span>{esc(label)}{arrow_after}</a>')
-    return ('<nav class="quick-nav" aria-label="' + esc(prev_word) + ' / ' + esc(next_word) + '" data-pagefind-ignore>'
-            + link(prev, "prev", prev_word, '<span aria-hidden="true">&larr; </span>', "")
-            + link(nxt, "next", next_word, "", '<span aria-hidden="true"> &rarr;</span>') + "</nav>")
-
-
 def tiles(pages, posters):
     return '<ul class="tiles">' + "".join(tile(p, posters.get(p["slug"])) for p in pages) + "</ul>"
 
 
 # ---------------------------------------------------------------- pages
 
-def qpoint_page(p, sec, order, posters, children, earlier=()):
+def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=(), media_link=""):
     global IMAGE_ALT
     IMAGE_ALT = f'Ilustración de {p["title"]}' if LANG == "es" else f'Illustration for {p["title"]}'
     main_bl, study_bl = split_study(p["body"])
@@ -425,11 +473,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
     pager = (
         (f'<a class="prev" href="{PREFIX}/{prev_p["slug"]}/"><small>{T("previous")}</small>{esc(prev_p["ref"])} {esc(prev_p["name"])}</a>' if prev_p else "<span></span>")
         + (f'<a class="next" href="{PREFIX}/{next_p["slug"]}/"><small>{T("next")}</small>{esc(next_p["ref"])} {esc(next_p["name"])}</a>' if next_p else "<span></span>"))
-    quick = quick_nav(
-        (f'{PREFIX}/{prev_p["slug"]}/', f'{prev_p["ref"]} {prev_p["name"]}') if prev_p else None,
-        (f'{PREFIX}/{next_p["slug"]}/', f'{next_p["ref"]} {next_p["name"]}') if next_p else None,
-        T("previous"), T("next"))
-    study = f'<aside class="study" data-pagefind-body>{render(study_bl)}</aside>' if study_bl else ""
+    study = f'<aside class="study" data-pagefind-body>{render_study(study_bl, episodes, p)}{media_link}</aside>' if study_bl else ""
     in_section = ""
     if is_section and children:
         in_section = f'<section class="in-section"><h2>{esc(T("in_section").format(sec_name(sec)))}</h2>{tiles(children, posters)}</section>'
@@ -438,7 +482,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
         links = "".join(f'<a href="{esc(h)}">{esc(ed)}: {esc(code)}</a>' for ed, h, code in earlier)
         earlier_html = f'<p class="other-versions"><b>{T("earlier")}</b>{links}</p>'
     body = f"""<div class="wrap qp">
-{quick}
+<nav class="pager pager-top" aria-label="{T("pager_label")}">{pager}</nav>
 <header class="qp-head">
 <p class="code">{esc(p["ref"])}</p>
 <h1 data-pagefind-meta="title:{esc(p["ref"])} {esc(p["name"])}">{esc(p["name"])}</h1>
@@ -452,7 +496,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=()):
 {study}
 </div>
 {in_section}
-<nav class="pager">{pager}</nav>
+<nav class="pager" aria-label="Previous and next QPoint">{pager}</nav>
 </div>"""
     desc = describe(main_bl) or p["subtitle"] or f'{p["name"]}, {sec_name(sec)}, QSource.'
     path = f'{PREFIX}/{p["slug"]}/'
@@ -604,7 +648,6 @@ def load_old():
     old = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
     old.page = page
-    old.quick_nav = quick_nav
     old.BASE_URL = BASE_URL
     return old
 
@@ -631,6 +674,15 @@ def old_edition_pages(old, eds, by_name):
             out.append((path, text))
     out.append(old.author_page(eds))
     return out
+
+
+def load_media():
+    """The Media Library's builder (scripts/build_media.py)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("media", os.path.join(ROOT, "scripts", "build_media.py"))
+    media = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(media)
+    return media
 
 
 def earlier_versions(eds):
@@ -783,7 +835,8 @@ def load_content(folder):
     return intro, qpages, by_section, sec_of, section_pages, posters
 
 
-def index_and_qpoint_pages(intro, qpages, by_section, sec_of, section_pages, posters, earlier, versions_html=""):
+def index_and_qpoint_pages(intro, qpages, by_section, sec_of, section_pages, posters, earlier, versions_html="",
+                           podcasts=None, library=None):
     """The pages that exist in every language: home, about, search, Foundations and each QPoint."""
     home, about = home_page(intro, by_section, posters, section_pages, versions_html)
     pages = [home, about, search_page()]
@@ -793,7 +846,9 @@ def index_and_qpoint_pages(intro, qpages, by_section, sec_of, section_pages, pos
     for p in qpages:
         sec = sec_of[p["slug"]]
         children = [c for c in by_section[sec["name"]] if c is not p]
-        pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), [])))
+        pages.append(qpoint_page(p, sec, qpages, posters, children, earlier.get(squash(p["name"]), []),
+                                 (podcasts or {}).get(p["slug"], []),
+                                 library.qpoint_link(p["slug"], LANG) if library else ""))
     return pages
 
 
@@ -815,6 +870,7 @@ def spanish_ready(en_slugs):
 def main():
     global LANG, PREFIX, POSTER_ALT
     intro, qpages, by_section, sec_of, section_pages, posters = load_content(CONTENT)
+    podcasts = load_podcasts({p["slug"] for p in qpages})
     POSTER_ALT.update({image_id(src): f'{p["title"]} poster' for p in qpages for src in [posters[p["slug"]]] if src})
     with_es = spanish_ready({p["slug"] for p in qpages} | {intro["slug"]})
     if with_es:
@@ -828,8 +884,11 @@ def main():
     eds = old.load_editions()
     earlier = earlier_versions(eds)
     by_name = {squash(p["name"]): p for p in qpages}
-    pages = index_and_qpoint_pages(intro, qpages, by_section, sec_of, section_pages, posters, earlier, versions_section(eds))
-    pages[3:3] = [media_kit(qpages, sec_of, posters), versions_page(eds, len(qpages) + 1)]
+    library, media_page = load_media().build(CONTENT, qpages, sec_of, posters, SECTIONS, podcasts,
+                                             page, crumbs_html, MEDIA_JS_VERSION)
+    pages = index_and_qpoint_pages(intro, qpages, by_section, sec_of, section_pages, posters, earlier, versions_section(eds),
+                                   podcasts, library)
+    pages[3:3] = [media_page, media_kit(qpages, sec_of, posters), versions_page(eds, len(qpages) + 1)]
     for path, text in pages:
         write(path, text)
     old_pages = old_edition_pages(old, eds, by_name)
@@ -848,7 +907,7 @@ def main():
                        'y el Manual de 2018, están en este sitio en inglés, tal como se escribieron.</p>'
                        '<p class="more"><a href="/versions/" lang="en">About these versions &rarr;</a> &nbsp;·&nbsp; '
                        '<a href="/about-the-author/" lang="en">About the author &rarr;</a></p></section>')
-        es_pages = index_and_qpoint_pages(*es, earlier, es_versions)
+        es_pages = index_and_qpoint_pages(*es, earlier, es_versions, podcasts, library)
         for path, text in es_pages:
             write(path, text)
         LANG, PREFIX = "en", ""

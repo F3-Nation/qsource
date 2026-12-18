@@ -35,6 +35,7 @@ forwarded by swapping the domain (`f3nation.com/queen` → `/queen/`):
 | `/get-right/`, `/live-right/`, `/lead-right-q3/`, `/leave-right/` | The four quadrants (Q1–Q4) |
 | `/drp/`, `/queen/` … `/lizard-building/` | The 46 QPoints |
 | `/search/` | Search |
+| `/media/` | The Media Library: every podcast and video about QSource, with this week's QPoint, featured and recent recordings, series, creators and a filterable catalog (built by `scripts/build_media.py`) |
 | `/media-kit/` | Every QPoint poster and its Questions/Challenges cards, to download one by one or as ZIPs (built by `scripts/build.py`) |
 
 **Spanish (`/es/`).** The current version is also published in Spanish, at
@@ -65,6 +66,8 @@ counterparts in the other versions. Their text is in `content/*.json`;
 - `content/qsource-es/<page>.md`: the Spanish translation of each page, same
   names and shape (checked by `scripts/check_translation.py`); the terms are in
   `content/qsource-es-glossary.md`.
+- `content/qsource/podcasts.json`: which SoundCloud episode players go on
+  which page (see [Podcast players](#podcast-players)).
 - `assets/qsource/`: the posters and other pictures the pages use.
 - `scripts/build.py`: Markdown → HTML, into `public/` (not committed). The
   page template (header, footer, fonts), the section list and the book link
@@ -76,6 +79,74 @@ counterparts in the other versions. Their text is in `content/*.json`;
 - `scripts/import_f3nation.py`: made `content/qsource/` from that archive
   (one-time; running it again overwrites edits).
 - `tools/qsource-archive/`: the tool that made the archive.
+
+## Podcast players
+
+The f3nation.com pages embedded SoundCloud players for the *43 Feet* podcast
+episodes about each QPoint; the current version has them again. 38 episodes on
+20 pages: F1 Disruption (its recording was on the f3nation.com Q Source landing
+page) and Q1.1–Q2.7, with the 2020 and 2019 episodes in that order.
+
+- `content/qsource/podcasts.json` lists, per page, each episode's SoundCloud
+  track ID (taken from the f3nation.com player, see `archive/`), title, year
+  and SoundCloud address.
+- The page file still holds the episode link under `#### Podcasts` (and the
+  `##### 2020` / `##### 2019` headings). `scripts/build.py` puts the player
+  right after the link with the same address, with a "Listen on SoundCloud"
+  link below it. The players load only when scrolled near and never autoplay.
+- The build stops with an error if an episode in `podcasts.json` isn't linked
+  on its page, if a track ID is repeated, or if a page doesn't exist.
+- Only the current version gets players; the 2017 Handbook and 2018 Manual
+  don't.
+
+To add one: link the episode under `#### Podcasts` in the page file, then add
+it to that page's `episodes` in `podcasts.json`. The track ID is the number in
+the SoundCloud embed code (Share → Embed: `…api.soundcloud.com/tracks/<ID>…`).
+
+## Media Library
+
+`/media/` gathers every recording about QSource. Each episode in
+`podcasts.json` is in it automatically; everything else is in
+`content/qsource/media.json` (its `_about` explains each field):
+
+- `creators` and `series`: who made the recordings (with their F3 region) and
+  the podcasts or series they belong to.
+- `items`: any other recording (SoundCloud, YouTube, Apple Podcasts, Spotify
+  or Vimeo, audio or video), tagged with the QPoints it covers, its series,
+  creator and date. Sources are episode links, so each one plays in the page.
+- `featured`: the recordings at the top of the page.
+- `this_week_start`: the Monday the weekly QPoint rotation starts from (F1,
+  then one QPoint a week in reading order). The page holds every week's
+  block and `assets/media.js` shows the one for the reader's date, so no
+  weekly rebuild is needed.
+
+### Editorial standards
+
+The library stays about QSource. Recordings are chosen one at a time, from
+their title, description, chapters and transcript, never by importing a whole
+podcast feed. A recording goes in only if it:
+
+- substantively discusses QSource or one of its principles (a passing
+  mention is not enough) and is relevant to the QSource curriculum;
+- can be assigned to a QPoint, Foundation, Quadrant or QSource in general;
+- has real teaching or discussion value;
+- comes from an identifiable, credible source (an F3 region, F3 Nation, a
+  named podcast).
+
+The same episode on several platforms (SoundCloud, Apple Podcasts, Spotify,
+YouTube…) is one entry with several `sources`; a shortened or edited
+re-release is not listed again (the original is). Anything uncertain gets
+`"status": "review"` with the question in `editorial.basis`: the build checks
+it but the site never shows it, until an editor confirms it and removes the
+status. Recordings turned down are listed under `excluded`, with the reason.
+Relevance and quality come before the number of recordings.
+
+The page lists every recording without JavaScript; `assets/media.js` adds the
+in-page players (loaded only when Play is pressed, one at a time), the filters
+(Foundation/Quadrant, QPoint, series, region, format, year and text, kept in
+the address, e.g. `/media/?qpoint=queen`) and the weekly QPoint. QPoint pages
+with recordings link to their filtered view. The build stops with an error if
+an id is repeated or a QPoint, series or creator doesn't exist.
 
 ## Building locally
 

@@ -8,7 +8,7 @@ original_url: "https://f3nation.com/courage"
 
 ## Fear is a natural state that can and must be governed
 
-Courage is not the absence of fear. There is no such thing. All sane human beings have a fear mechanism that is alive and kicking at all times. Whether one believes it to be the product of devine design or random evolution, our built-in fear mechanism is what keeps us alive long enough to participate in the creation of new human beings. Without fear, we would incessantly and ignorantly blunder into harm’s way with deadly consequences. Without fear, the human race would have long ago ceased to exist.
+Courage is not the absence of fear. There is no such thing. All sane human beings have a fear mechanism that is alive and kicking at all times. Whether one believes it to be the product of divine design or random evolution, our built-in fear mechanism is what keeps us alive long enough to participate in the creation of new human beings. Without fear, we would incessantly and ignorantly blunder into harm’s way with deadly consequences. Without fear, the human race would have long ago ceased to exist.
 
 The same could be said of our inborn desire to procreate. Without the sex-drive, the continued existence of the human race would be unlikely. Yet, this instinct to copulate is not intended to rule over us. If not tempered by Virtue, the sex-drive grows into a lust that is inimical to the harmony and health of the Group.
 
