@@ -50,6 +50,10 @@ The great Leader knows that if his love is not great, then neither will be his l
 
 -   A great Leader’s legacy is built on love
 
+#### Podcasts
+
+[F3 Nation](https://soundcloud.com/f3nation) · [F3 Q-Source: Disruption (F1)](https://soundcloud.com/f3nation/f3-q-source-disruption-f1)
+
 #### Additional Resources
 
 ![](/assets/qsource/668bee948e395d363cd492ef-d8813fd7b8.png)

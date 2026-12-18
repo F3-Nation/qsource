@@ -1,0 +1,333 @@
+{
+  "_about": "SoundCloud podcast players on the current version's QPoint pages. Keyed by page (content/qsource/<page>.md). Each episode's track_id comes from the player that was embedded on the original f3nation.com page (see archive/); url is the episode's SoundCloud address, which must also be linked under 'Podcasts' on that page: scripts/build.py puts the player right after that link and stops with an error if it is missing. Episodes are listed newest first, as on the pages. year null = no year heading.",
+  "pages": {
+    "disruption": {
+      "qpoint": "DISRUPTION (F1)",
+      "episodes": [
+        {
+          "track_id": "1189090687",
+          "year": null,
+          "title": "F3 Q-Source: Disruption (F1)",
+          "url": "https://soundcloud.com/f3nation/f3-q-source-disruption-f1"
+        }
+      ]
+    },
+    "drp": {
+      "qpoint": "DRP (Q1.1)",
+      "episodes": [
+        {
+          "track_id": "751155103",
+          "year": 2020,
+          "title": "43 Feet: The daily commitments known in F3 as the DRP [Episode 81]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-daily-commitments-known-in-f3-as-the-drp-episode-81"
+        },
+        {
+          "track_id": "577418085",
+          "year": 2019,
+          "title": "Q1.1 - THE #DRP: EPISODE 34 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/q11-the-drp-episode-34-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "king": {
+      "qpoint": "KING (Q1.2)",
+      "episodes": [
+        {
+          "track_id": "756215341",
+          "year": 2020,
+          "title": "43 Feet: The King [Episode 82]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-king-episode-82"
+        },
+        {
+          "track_id": "581754708",
+          "year": 2019,
+          "title": "THE KING - Q1.2: EPISODE 35 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/the-king-q12-episode-35-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "queen": {
+      "qpoint": "QUEEN (Q1.3)",
+      "episodes": [
+        {
+          "track_id": "760339999",
+          "year": 2020,
+          "title": "43 Feet: The Queen [Episode 83]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-queen-episode-83"
+        },
+        {
+          "track_id": "584946336",
+          "year": 2019,
+          "title": "THE QUEEN - Q1.3: EPISODE 36 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/the-queen-q13-episode-36-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "jester": {
+      "qpoint": "JESTER (Q1.4)",
+      "episodes": [
+        {
+          "track_id": "763447639",
+          "year": 2020,
+          "title": "43 Feet: The Jester [Episode 84]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-jester-episode-84"
+        },
+        {
+          "track_id": "588519102",
+          "year": 2019,
+          "title": "THE JESTER - Q1.4: EPISODE 37 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/the-jester-q14-episode-37-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "m": {
+      "qpoint": "M (Q1.5)",
+      "episodes": [
+        {
+          "track_id": "771913516",
+          "year": 2020,
+          "title": "43 Feet: The M [Episode 86]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-m-episode-86"
+        },
+        {
+          "track_id": "592070214",
+          "year": 2019,
+          "title": "THE \"M\" - Q1.5: EPISODE 38 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/the-m-q15-episode-38-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "shorties": {
+      "qpoint": "SHORTIES (Q1.6)",
+      "episodes": [
+        {
+          "track_id": "774238066",
+          "year": 2020,
+          "title": "43 Feet: Shorties [Episode 87]",
+          "url": "https://soundcloud.com/f3nation/43-feet-shorties-episode-87"
+        },
+        {
+          "track_id": "595785414",
+          "year": 2019,
+          "title": "SHORTIES - Q1.6: EPISODE 39 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/shorties-q16-episode-39-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "shield-lock": {
+      "qpoint": "SHIELD LOCK (Q1.7)",
+      "episodes": [
+        {
+          "track_id": "783135220",
+          "year": 2020,
+          "title": "43 Feet: The 1st virtual 43F Podcast, with Dredd and Helmet talking Shield Lock [Episode 89]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-1st-virtual-43f-podcast-talking-shield-lock-episode-89"
+        },
+        {
+          "track_id": "599479698",
+          "year": 2019,
+          "title": "SHIELD LOCK - Q1.7: EPISODE 40 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/shield-lock-q17-episode-40-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "whetstone": {
+      "qpoint": "WHETSTONE (Q1.8)",
+      "episodes": [
+        {
+          "track_id": "789907741",
+          "year": 2020,
+          "title": "43 Feet: Dredd and Dark Helmet talking Whetstones [Episode 90]",
+          "url": "https://soundcloud.com/f3nation/43-feet-dredd-and-dark-helmet-talking-whetstones-episode-90"
+        },
+        {
+          "track_id": "602913114",
+          "year": 2019,
+          "title": "WHETSTONE - Q1.8: EPISODE 41 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/whetstone-q18-episode-41-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "mammon": {
+      "qpoint": "MAMMON (Q1.9)",
+      "episodes": [
+        {
+          "track_id": "799186663",
+          "year": 2020,
+          "title": "43 Feet: The Sustaining Relationship Between A Man And His Work [Episode 91]",
+          "url": "https://soundcloud.com/f3nation/43-feet-the-sustaining-relationship-between-a-man-and-his-work-episode-91"
+        },
+        {
+          "track_id": "606523026",
+          "year": 2019,
+          "title": "MAMMON - Q1.9: EPISODE 42 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/mammon-q19-episode-42-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "prayer": {
+      "qpoint": "PRAYER (Q1.10)",
+      "episodes": [
+        {
+          "track_id": "805545268",
+          "year": 2020,
+          "title": "43 Feet: Q-Point Prayer and a little Tiger King chatter [Episode 92]",
+          "url": "https://soundcloud.com/f3nation/43-feet-q-point-prayer-and-a-little-tiger-king-chatter-episode-92"
+        },
+        {
+          "track_id": "610748058",
+          "year": 2019,
+          "title": "PRAYER - Q1.10: EPISODE 43 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/prayer-q110-episode-43-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "study": {
+      "qpoint": "STUDY (Q1.11)",
+      "episodes": [
+        {
+          "track_id": "613219704",
+          "year": 2019,
+          "title": "STUDY - Q1.11: EPISODE 44 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/study-q111-episode-44-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "meeting": {
+      "qpoint": "MEETING (Q1.12)",
+      "episodes": [
+        {
+          "track_id": "809913844",
+          "year": 2020,
+          "title": "43 Feet: Dredd and Dark Helmet talking Q1.12 Meeting [Episode 93]",
+          "url": "https://soundcloud.com/f3nation/43-feet-dredd-and-dark-helmet-talking-q112-meeting-episode-93"
+        },
+        {
+          "track_id": "617558742",
+          "year": 2019,
+          "title": "MEETING - Q1.12: EPISODE 45 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/meeting-q112-episode-45-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "impact": {
+      "qpoint": "IMPACT (Q2.1)",
+      "episodes": [
+        {
+          "track_id": "819799531",
+          "year": 2020,
+          "title": "43 Feet: Impact as Forcible Contact To Strong Effect [Episode 95]",
+          "url": "https://soundcloud.com/f3nation/43-feet-impact-as-forcible-contact-to-strong-effect-episode-95"
+        },
+        {
+          "track_id": "623910933",
+          "year": 2019,
+          "title": "IMPACT - Q2.1: EPISODE 47 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/impact-q21-episode-47-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "influence": {
+      "qpoint": "INFLUENCE (Q2.2)",
+      "episodes": [
+        {
+          "track_id": "826202068",
+          "year": 2020,
+          "title": "43 Feet: Influence [Episode 96]",
+          "url": "https://soundcloud.com/f3nation/43-feet-influence-episode-96"
+        },
+        {
+          "track_id": "627981831",
+          "year": 2019,
+          "title": "INFLUENCE - Q2.2: EPISODE 48 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/influence-q22-episode-48-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "missionality": {
+      "qpoint": "MISSIONALITY (Q2.3)",
+      "episodes": [
+        {
+          "track_id": "829462231",
+          "year": 2020,
+          "title": "43 Feet: Serving in the High Impact Zone through Missionality [Episode 97]",
+          "url": "https://soundcloud.com/f3nation/43-feet-serving-in-the-high-impact-zone-through-missionality-episode-97"
+        },
+        {
+          "track_id": "631042347",
+          "year": 2019,
+          "title": "MISSIONALITY - Q2.3: EPISODE 49 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/missionality-q23-episode-49-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "pht": {
+      "qpoint": "POSITIVE HABIT TRANSFER (Q2.4)",
+      "episodes": [
+        {
+          "track_id": "833917870",
+          "year": 2020,
+          "title": "43 Feet: A Leadership Podcast Talking Positive Habit Transfer [Episode 98]",
+          "url": "https://soundcloud.com/f3nation/43-feet-a-leadership-podcast-talking-positive-habit-transfer-episode-98"
+        },
+        {
+          "track_id": "634715553",
+          "year": 2019,
+          "title": "POSITIVE HABIT TRANSFER (PHT) - Q2.4: EPISODE 50 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/positive-habit-transfer-pht-q24-episode-50-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "accountability": {
+      "qpoint": "ACCOUNTABILITY (Q2.5)",
+      "episodes": [
+        {
+          "track_id": "837890884",
+          "year": 2020,
+          "title": "43 Feet: Accountability [Episode 99]",
+          "url": "https://soundcloud.com/f3nation/43-feet-accountability-episode-99"
+        },
+        {
+          "track_id": "638147880",
+          "year": 2019,
+          "title": "ACCOUNTABILITY - Q2.5: EPISODE 51 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/accountability-q25-episode-51-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "correction": {
+      "qpoint": "CORRECTION (Q2.6)",
+      "episodes": [
+        {
+          "track_id": "841995010",
+          "year": 2020,
+          "title": "43 Feet: Celebrating Episode 100 with a LIVE show [Episode 100]",
+          "url": "https://soundcloud.com/f3nation/43-feet-celebrating-episode-100-with-a-live-show-episode-100"
+        },
+        {
+          "track_id": "641559975",
+          "year": 2019,
+          "title": "CORRECTION - Q2.6: EPISODE 52 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/correction-q26-episode-52-43feet-a-leadership-podcast"
+        }
+      ]
+    },
+    "targeting": {
+      "qpoint": "TARGETING (Q2.7)",
+      "episodes": [
+        {
+          "track_id": "845960290",
+          "year": 2020,
+          "title": "43 Feet: DOAH and Dredd Talking Leadership and Targeting [Episode 101]",
+          "url": "https://soundcloud.com/f3nation/43-feet-doah-and-dredd-talking-leadership-and-targeting-episode-101"
+        },
+        {
+          "track_id": "645453984",
+          "year": 2019,
+          "title": "TARGETING - Q2.7: EPISODE 53 - 43Feet: A Leadership Podcast",
+          "url": "https://soundcloud.com/f3nation/targeting-q27-episode-53-43feet-a-leadership-podcast"
+        }
+      ]
+    }
+  }
+}

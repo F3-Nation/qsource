@@ -51,6 +51,8 @@ counterparts in the other versions. Their text is in `content/*.json`;
 - `content/qsource/<page>.md`: one file per page. A header (title, subtitle,
   QSource reference, section, original f3nation.com address) and the text in
   Markdown. This is the source of truth for the pages.
+- `content/qsource/podcasts.json`: which SoundCloud episode players go on
+  which page (see [Podcast players](#podcast-players)).
 - `assets/qsource/`: the posters and other pictures the pages use.
 - `scripts/build.py`: Markdown → HTML, into `public/` (not committed). The
   page template (header, footer, fonts), the section list and the book link
@@ -62,6 +64,29 @@ counterparts in the other versions. Their text is in `content/*.json`;
 - `scripts/import_f3nation.py`: made `content/qsource/` from that archive
   (one-time; running it again overwrites edits).
 - `tools/qsource-archive/`: the tool that made the archive.
+
+## Podcast players
+
+The f3nation.com pages embedded SoundCloud players for the *43 Feet* podcast
+episodes about each QPoint; the current version has them again. 38 episodes on
+20 pages: F1 Disruption (its recording was on the f3nation.com Q Source landing
+page) and Q1.1–Q2.7, with the 2020 and 2019 episodes in that order.
+
+- `content/qsource/podcasts.json` lists, per page, each episode's SoundCloud
+  track ID (taken from the f3nation.com player, see `archive/`), title, year
+  and SoundCloud address.
+- The page file still holds the episode link under `#### Podcasts` (and the
+  `##### 2020` / `##### 2019` headings). `scripts/build.py` puts the player
+  right after the link with the same address, with a "Listen on SoundCloud"
+  link below it. The players load only when scrolled near and never autoplay.
+- The build stops with an error if an episode in `podcasts.json` isn't linked
+  on its page, if a track ID is repeated, or if a page doesn't exist.
+- Only the current version gets players; the 2017 Handbook and 2018 Manual
+  don't.
+
+To add one: link the episode under `#### Podcasts` in the page file, then add
+it to that page's `episodes` in `podcasts.json`. The track ID is the number in
+the SoundCloud embed code (Share → Embed: `…api.soundcloud.com/tracks/<ID>…`).
 
 ## Building locally
 
