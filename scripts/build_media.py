@@ -404,13 +404,18 @@ class Library:
 </section>
 </div>"""
 
-    def qpoint_link(self, slug):
-        """A link from a QPoint page's study column to its recordings here."""
+    def qpoint_link(self, slug, lang="en"):
+        """A link from a QPoint page's study column to its recordings here
+        (the library is in English; the Spanish pages link to it too)."""
         n = sum(1 for r in self.recs if slug in r["qpoints"])
         if not n:
             return ""
-        return (f'<p class="media-link"><a href="/media/?qpoint={slug}#catalog">All {n} recording{"s" if n != 1 else ""} '
-                f'in the Media Library &rarr;</a></p>')
+        if lang == "es":
+            text = (f'{"La grabación" if n == 1 else f"Las {n} grabaciones"} '
+                    f'en la Biblioteca multimedia (en inglés) &rarr;')
+        else:
+            text = f'All {n} recording{"s" if n != 1 else ""} in the Media Library &rarr;'
+        return f'<p class="media-link"><a href="/media/?qpoint={slug}#catalog">{text}</a></p>'
 
 
 def build(content_dir, qpages, sec_of, posters, sections, podcasts, page, crumbs_html, js_version, today=None):

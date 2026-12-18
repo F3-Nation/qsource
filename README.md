@@ -38,6 +38,17 @@ forwarded by swapping the domain (`f3nation.com/queen` → `/queen/`):
 | `/media/` | The Media Library: every podcast and video about QSource, with this week's QPoint, featured and recent recordings, series, creators and a filterable catalog (built by `scripts/build_media.py`) |
 | `/media-kit/` | Every QPoint poster and its Questions/Challenges cards, to download one by one or as ZIPs (built by `scripts/build.py`) |
 
+**Spanish (`/es/`).** The current version is also published in Spanish, at
+the same addresses with `/es` in front (`/es/`, `/es/queen/`, `/es/search/` …),
+built from `content/qsource-es/`. Every page has an English | Español switch
+in the header that goes to the same page in the other language (pages with no
+Spanish version, such as the 2017/2018 editions, switch to `/es/`). Search on
+a Spanish page searches the Spanish text. The translation is a draft under
+review: while `ES_DRAFT = True` in `scripts/build.py`, the Spanish pages carry
+a draft note, are marked `noindex` and are left out of the sitemap; set it to
+`False` when it is approved, which also adds `hreflang` links between the
+languages. See "Fix the Spanish translation" in [EDITING.md](EDITING.md).
+
 `/q-source`, `/q-source-index` and `/lead-right` redirect (see
 `firebase.json`).
 
@@ -52,6 +63,9 @@ counterparts in the other versions. Their text is in `content/*.json`;
 - `content/qsource/<page>.md`: one file per page. A header (title, subtitle,
   QSource reference, section, original f3nation.com address) and the text in
   Markdown. This is the source of truth for the pages.
+- `content/qsource-es/<page>.md`: the Spanish translation of each page, same
+  names and shape (checked by `scripts/check_translation.py`); the terms are in
+  `content/qsource-es-glossary.md`.
 - `content/qsource/podcasts.json`: which SoundCloud episode players go on
   which page (see [Podcast players](#podcast-players)).
 - `assets/qsource/`: the posters and other pictures the pages use.

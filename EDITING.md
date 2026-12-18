@@ -41,6 +41,28 @@ The page's poster is the picture just before the "Additional Study Materials"
 heading; everything from that heading down is the column beside the text
 (Socratic, Spur, podcasts, resources).
 
+## Fix the Spanish translation
+
+The Spanish pages (https://qsource.f3nation.com/es/…) have their own files in
+the `content/qsource-es` folder, with the same names as the English ones:
+`content/qsource-es/queen.md` is https://qsource.f3nation.com/es/queen/. Edit
+them the same way as above. Keep the page's shape the same as the English
+file (the same headings, paragraphs, list items and pictures), and leave the
+`title` and `ref` lines at the top as they are.
+
+Which F3 words stay in English, and the Spanish used for each F3 term, are in
+`content/qsource-es-glossary.md`. If you change a term there, change it on
+every page that uses it.
+
+When the English text changes, the matching Spanish file should be updated
+too. To check that the two still match in shape, run
+`python3 scripts/check_translation.py` (or ask Claude to).
+
+While the translation is being reviewed, `ES_DRAFT = True` near the top of
+`scripts/build.py` puts a "Borrador de traducción" note on every Spanish page
+and keeps them out of Google. Change it to `False` once the reviewers have
+approved the translation.
+
 ## Podcast players
 
 The SoundCloud players under **Podcasts** come from
