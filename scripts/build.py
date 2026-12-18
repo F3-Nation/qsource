@@ -391,6 +391,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=()):
         links = "".join(f'<a href="{esc(h)}">{esc(ed)}: {esc(code)}</a>' for ed, h, code in earlier)
         earlier_html = f'<p class="other-versions"><b>Earlier versions</b>{links}</p>'
     body = f"""<div class="wrap qp">
+<nav class="pager pager-top" aria-label="Previous and next QPoint">{pager}</nav>
 <header class="qp-head">
 <p class="code">{esc(p["ref"])}</p>
 <h1 data-pagefind-meta="title:{esc(p["ref"])} {esc(p["name"])}">{esc(p["name"])}</h1>
@@ -404,7 +405,7 @@ def qpoint_page(p, sec, order, posters, children, earlier=(), episodes=()):
 {study}
 </div>
 {in_section}
-<nav class="pager">{pager}</nav>
+<nav class="pager" aria-label="Previous and next QPoint">{pager}</nav>
 </div>"""
     desc = describe(main_bl) or p["subtitle"] or f'{p["name"]}, {sec["name"]}, QSource.'
     path = f'/{p["slug"]}/'

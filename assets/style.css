@@ -334,3 +334,15 @@ dialog.lightbox img {
 .study .podcast figcaption { margin-top: 4px; font: 600 13px Inter, system-ui, sans-serif; }
 .study .podcast figcaption a { text-decoration: none; }
 .study .podcast figcaption a:hover { text-decoration: underline; }
+
+/* Previous/next at the top of each QPoint page: a slim row, so the text
+   still starts high on the screen. The full-size pair stays at the bottom. */
+.pager-top { margin: 16px 0 0; gap: 12px; }
+.pager-top a { padding: 6px 12px; font-size: 13px; }
+.pager-top small { display: inline; margin-right: 6px; }
+@media (max-width: 600px) {
+  .pager.pager-top { grid-template-columns: 1fr 1fr; }
+  .pager-top a { padding: 6px 10px; }
+  .pager-top small { display: block; margin: 0; }
+  .pager.pager-top .next { text-align: right; }
+}
