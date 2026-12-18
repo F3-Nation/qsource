@@ -22,7 +22,7 @@ But, flashing forward four years (after a self-administered root canal with a ho
 
 We learn of this realization from Chuck’s “conversations” with a volleyball upon which he has finger-painted a face. So deep is his need to be part of a Group, that Chuck creates a co-member in his mind with whom to combine, who he calls Wilson. The Group (Chuck and Wilson) decides that the risk of death on the deep blue sea on a rickety raft is worth the slim possibility of finding other people. The ocean is dangerous, but not nearly as dangerous as life alone on the island.
 
-Chuck’s willingness to push his boat out into the surf and abandon the safety of his island dramatically depicts the human drive to leave a condition of temporary security in search of a more advantageous position. Group membership provides Advantage: a superior condition achieved by Movement . Just as Chuck had to move from the island to find civilization, a lonely man must move outside of himself toward another man to form a coffee-Group. Reasonable minds can debate which type of Movement is more difficult.
+Chuck’s willingness to push his boat out into the surf and abandon the safety of his island dramatically depicts the human drive to leave a condition of temporary security in search of a more advantageous position. Group membership provides Advantage: a superior condition achieved by Movement. Just as Chuck had to move from the island to find civilization, a lonely man must move outside of himself toward another man to form a coffee-Group. Reasonable minds can debate which type of Movement is more difficult.
 
 Man is hard-wired to seek the Advantage incumbent in Group membership. Different Group-types provide different Advantages. A book Club provides fellowship for literature enthusiasts. Reading is a solitary endeavor but literature can be enjoyed in combination to mutual Advantage. The provision of legal services only requires a single law license, but lawyers combine into law firms for the Advantage provided by association with other practitioners. Although they are vastly different, a book Club and a law firm are both Groups that provide Advantage for their members.
 
@@ -32,7 +32,7 @@ F3 being a leadership Group, we are primarily concerned with the composition of 
 
 ### COMMUNITIES
 
-The first Group-type is the Community, which is two or more people that voluntarily live in close Proximity . A Community is defined by the geographical Proximity of its Members , not by immutable characteristics such as skin color or gender.
+The first Group-type is the Community, which is two or more people that voluntarily live in close Proximity. A Community is defined by the geographical Proximity of its Members, not by immutable characteristics such as skin color or gender.
 
 Communities are concentric. A family is a Community whose Members live in the same house and in the closest possible Proximity. A neighborhood is a Community of families in which the Members live in relatively close Proximity. A cluster of neighborhoods form a town, which is a Community with Members living in more distant Proximity. A collection of towns form a county, which is a more distal Community–as is a state, the nation and ultimately the world.
 
