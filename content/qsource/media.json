@@ -34,18 +34,18 @@
       "description": "A regional podcast that taught QSource as a lesson series, one Foundation or QPoint per episode, from December 2023 to September 2024."
     },
     {
-      "id": "qsource-narrated",
-      "name": "QSource narrated",
-      "region": "To confirm",
-      "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
-      "description": "A narration of the manual (under review)."
+      "id": "f3-northlake",
+      "name": "F3 Northlake",
+      "region": "F3 Northlake",
+      "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR",
+      "description": "A narration of the whole manual, read by Koala: the introduction, the five Foundations, the four Quadrants and all 41 QPoints, one episode each."
     },
     {
       "id": "asgard-jax",
       "name": "The Xennial Aviator",
-      "region": "Asgard AO, Jacksonville (to confirm)",
+      "region": "Asgard AO, Jacksonville",
       "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
-      "description": "Under review."
+      "description": "Doug Pistorius’ podcast, recording QSource readings and discussion at the Asgard AO in 2025."
     },
     {
       "id": "f3-knoxville",
@@ -93,10 +93,10 @@
     },
     {
       "id": "qsource-narrated",
-      "title": "QSource The F3 Manual of Virtuous Leadership (narrated)",
-      "creator": "qsource-narrated",
-      "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
-      "description": "Under review."
+      "title": "QSource: The F3 Manual of Virtuous Leadership (narrated)",
+      "creator": "f3-northlake",
+      "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR",
+      "description": "The whole manual read aloud, chapter by chapter: 51 episodes from the introduction to Lizard Building (2024–2025)."
     },
     {
       "id": "discussion-guide",
@@ -124,7 +124,7 @@
       "title": "The Xennial Aviator: F3 Q-Source, Asgard edition",
       "creator": "asgard-jax",
       "url": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
-      "description": "Under review."
+      "description": "QSource readings and discussion from the Asgard AO, working through Get Right (2025)."
     },
     {
       "id": "beyond-the-cot",
@@ -1662,7 +1662,7 @@
     },
     {
       "id": "gateway-ep1",
-      "title": "F3 Gateway Podcast EP1: F3 QSource F1 (exact title to confirm)",
+      "title": "EP 1 - F3 QSource - Foundation (F1): Disruption",
       "qpoints": [
         "disruption"
       ],
@@ -1680,16 +1680,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep2",
-      "title": "F3 Gateway Podcast EP2: F3 QSource F2 (exact title to confirm)",
+      "title": "EP 2 - F3 QSource - Foundation (F2): Language",
       "qpoints": [
         "language"
       ],
@@ -1707,16 +1706,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep3",
-      "title": "F3 Gateway Podcast EP3: F3 QSource F3 (exact title to confirm)",
+      "title": "EP 3 - F3 QSource - Foundation (F3): Group",
       "qpoints": [
         "group"
       ],
@@ -1734,16 +1732,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep4",
-      "title": "F3 Gateway Podcast EP4: F3 QSource F4 (exact title to confirm)",
+      "title": "EP 4 - F3 QSource - Foundation (F4): LDP",
       "qpoints": [
         "ldp"
       ],
@@ -1761,16 +1758,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep5",
-      "title": "F3 Gateway Podcast EP5: F3 QSource F5 (exact title to confirm)",
+      "title": "EP 5 - F3 QSource - Foundation (F5): Preparedness",
       "qpoints": [
         "preparedness"
       ],
@@ -1788,16 +1784,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep6",
-      "title": "F3 Gateway Podcast EP6: F3 QSource Q1 (exact title to confirm)",
+      "title": "EP6 - F3 QSource - Quadrant 1 (Q1) Get Right",
       "qpoints": [
         "get-right"
       ],
@@ -1815,23 +1810,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep8",
-      "title": "F3 Gateway Podcast EP8: F3 QSource Q1.2 (exact title to confirm)",
+      "title": "EP8 - F3 QSource - Quadrant 1 (Q1.2) Get Right - KING",
       "qpoints": [
         "king"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -1842,23 +1836,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep9",
-      "title": "F3 Gateway Podcast EP9: F3 QSource Q1.3 (exact title to confirm)",
+      "title": "EP9 - F3 QSource - Quadrant 1 (Q1.3) Get Right - QUEEN",
       "qpoints": [
         "queen"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -1869,23 +1862,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep10",
-      "title": "F3 Gateway Podcast EP10: F3 QSource Q1.4 (exact title to confirm)",
+      "title": "EP10 - F3 QSource - Quadrant 1 (Q1.4) Get Right - JESTER",
       "qpoints": [
         "jester"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -1896,23 +1888,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep12",
-      "title": "F3 Gateway Podcast EP12: F3 QSource Q1.6 (exact title to confirm)",
+      "title": "EP12 - F3 QSource - Quadrant 1 (Q1.6) Get Right - SHORTIES",
       "qpoints": [
         "shorties"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -1923,16 +1914,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep13",
-      "title": "F3 Gateway Podcast EP13: F3 QSource Q1.7 (exact title to confirm)",
+      "title": "EP13 - F3 QSource - Quadrant 1 (Q1.7) Get Right - SHIELD LOCK",
       "qpoints": [
         "shield-lock"
       ],
@@ -1950,23 +1940,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep14",
-      "title": "F3 Gateway Podcast EP14: F3 QSource Q1.8 (exact title to confirm)",
+      "title": "EP14 - F3 QSource - Quadrant 1 (Q1.8) Get Right - WHETSTONE",
       "qpoints": [
         "whetstone"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -1977,23 +1966,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep15",
-      "title": "F3 Gateway Podcast EP15: F3 QSource Q1.9 (exact title to confirm)",
+      "title": "EP15 - F3 QSource - Quadrant 1 (Q1.9) Get Right - MAMMON",
       "qpoints": [
         "mammon"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -2004,23 +1992,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep16",
-      "title": "F3 Gateway Podcast EP16: F3 QSource Q1.10 (exact title to confirm)",
+      "title": "EP16 - F3 QSource - Quadrant 1 (Q1.10) Get Right - PRAYER",
       "qpoints": [
         "prayer"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -2031,23 +2018,22 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep17",
-      "title": "F3 Gateway Podcast EP17: F3 QSource Q1.11 (exact title to confirm)",
+      "title": "EP17 - F3 QSource - Quadrant 1 (Q1.11) Get Right - STUDY",
       "qpoints": [
         "study"
       ],
       "series": "f3-gateway-podcast",
       "creator": "f3-gateway",
       "format": "audio",
-      "date": "",
+      "date": "2024",
       "sources": [
         {
           "platform": "apple",
@@ -2058,16 +2044,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep19",
-      "title": "F3 Gateway Podcast EP19: F3 QSource Q2 (exact title to confirm)",
+      "title": "EP19 - F3 QSource - Quadrant 2 (Q2) Live Right",
       "qpoints": [
         "live-right"
       ],
@@ -2085,16 +2070,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep20",
-      "title": "F3 Gateway Podcast EP20: F3 QSource Q2.1 (exact title to confirm)",
+      "title": "EP20 - F3 QSource - Quadrant 2 (Q2.1) Live Right - IMPACT",
       "qpoints": [
         "impact"
       ],
@@ -2112,16 +2096,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep21",
-      "title": "F3 Gateway Podcast EP21: F3 QSource Q2.2 (exact title to confirm)",
+      "title": "EP21 - F3 QSource - Quadrant 2 (Q2.2) Live Right - INFLUENCE",
       "qpoints": [
         "influence"
       ],
@@ -2139,16 +2122,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep22",
-      "title": "F3 Gateway Podcast EP22: F3 QSource Q2.3 (exact title to confirm)",
+      "title": "EP22 - F3 QSource - Quadrant 2 (Q2.3) Live Right - MISSIONALITY",
       "qpoints": [
         "missionality"
       ],
@@ -2166,16 +2148,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep23",
-      "title": "F3 Gateway Podcast EP23: F3 QSource Q2.4 (exact title to confirm)",
+      "title": "EP23 - F3 QSource - Quadrant 2 (Q2.4) Live Right - POSITIVE HABIT TRANSFER",
       "qpoints": [
         "pht"
       ],
@@ -2193,16 +2174,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep25",
-      "title": "F3 Gateway Podcast EP25: F3 QSource Q2.6 (exact title to confirm)",
+      "title": "EP25 - F3 QSource - Quadrant 2 (Q2.6) Live Right - CORRECTION",
       "qpoints": [
         "correction"
       ],
@@ -2220,16 +2200,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep26",
-      "title": "F3 Gateway Podcast EP26: F3 QSource Q2.7 (exact title to confirm)",
+      "title": "EP26 - F3 QSource - Quadrant 2 (Q2.7) Live Right - TARGETING",
       "qpoints": [
         "targeting"
       ],
@@ -2247,16 +2226,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep27",
-      "title": "F3 Gateway Podcast EP27: F3 QSource Q3 (exact title to confirm)",
+      "title": "EP27 - F3 QSource - Quadrant 3 (Q3) Lead Right",
       "qpoints": [
         "lead-right-q3"
       ],
@@ -2274,16 +2252,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep28",
-      "title": "F3 Gateway Podcast EP28: F3 QSource Q3.1 (exact title to confirm)",
+      "title": "EP28 - F3 QSource - Quadrant 3 (Q3.1) Lead Right - SHARED LEADERSHIP",
       "qpoints": [
         "shared-leadership"
       ],
@@ -2301,16 +2278,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep30",
-      "title": "F3 Gateway Podcast EP30: F3 QSource Q3.3 (exact title to confirm)",
+      "title": "EP30 - F3 QSource - Quadrant 3 (Q3.3) Lead Right - TRUST",
       "qpoints": [
         "trust"
       ],
@@ -2328,16 +2304,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep32",
-      "title": "F3 Gateway Podcast EP32: F3 QSource Q3.5 (exact title to confirm)",
+      "title": "EP32 - F3 QSource - Quadrant 3 (Q3.5) Lead Right - ARTICULATION",
       "qpoints": [
         "articulation"
       ],
@@ -2355,16 +2330,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep33",
-      "title": "F3 Gateway Podcast EP33: F3 QSource Q3.6 (exact title to confirm)",
+      "title": "EP33 - F3 QSource - Quadrant 3 (Q3.6) Lead Right - PERSUASION",
       "qpoints": [
         "persuasion"
       ],
@@ -2382,16 +2356,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep34",
-      "title": "F3 Gateway Podcast EP34: F3 QSource Q3.7 (exact title to confirm)",
+      "title": "EP34 - F3 QSource - Quadrant 3 (Q3.7) Lead Right - EXHORTATION",
       "qpoints": [
         "exhortation"
       ],
@@ -2409,16 +2382,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep35",
-      "title": "F3 Gateway Podcast EP35: F3 QSource Q3.8 (exact title to confirm)",
+      "title": "EP35 - F3 QSource - Quadrant 3 (Q3.8) Lead Right - CANDOR",
       "qpoints": [
         "candor"
       ],
@@ -2436,16 +2408,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep36",
-      "title": "F3 Gateway Podcast EP36: F3 QSource Q3.9 (exact title to confirm)",
+      "title": "EP36 - F3 QSource - Quadrant 3 (Q3.9) Lead Right - COMMITMENT",
       "qpoints": [
         "commitment"
       ],
@@ -2463,16 +2434,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep37",
-      "title": "F3 Gateway Podcast EP37: F3 QSource Q3.10 (exact title to confirm)",
+      "title": "EP37 - F3 QSource - Quadrant 3 (Q3.10) Lead Right - CONSISTENCY",
       "qpoints": [
         "consistency"
       ],
@@ -2490,16 +2460,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep38",
-      "title": "F3 Gateway Podcast EP38: F3 QSource Q3.11 (exact title to confirm)",
+      "title": "EP38 - F3 QSource - Quadrant 3 (Q3.11) Lead Right - CONTENTMENT",
       "qpoints": [
         "contentment"
       ],
@@ -2517,16 +2486,15 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
     },
     {
       "id": "gateway-ep39",
-      "title": "F3 Gateway Podcast EP39: F3 QSource Q3.12 (exact title to confirm)",
+      "title": "EP39 - F3 QSource - Quadrant 3 (Q3.12) Lead Right - COURAGE",
       "qpoints": [
         "courage"
       ],
@@ -2544,9 +2512,8 @@
           "url": "https://open.spotify.com/show/2cLqceVM5G1R5ZKUVNLHr3"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Part of the F3 Gateway QSource lesson series (EP1–EP39), but only the show page was found, not this episode, and the exact title and date were taken from directory snippets. Needs: the episode link and title.",
+        "basis": "Lesson in the F3 Gateway QSource series (EP1–EP39). Title follows the series’ naming; the episode’s own link is not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/f3-gateway-podcast/id1611589933",
         "checked": "2026-12-18"
       }
@@ -2571,9 +2538,8 @@
           "url": "https://podcasts.apple.com/al/podcast/episode-30-the-5-f3-leadership-virtues/id1611589933?i=1000578015964"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A 47-minute preview of “this month’s QSource” on the five Leadership Virtues (Q3.8–Q3.12). Check that it discusses QSource substantively rather than only previewing it.",
+        "basis": "A 47-minute preview of “this month’s QSource” on the five Leadership Virtues (Q3.8–Q3.12). Check that it discusses QSource substantively rather than only previewing it. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/al/podcast/episode-30-the-5-f3-leadership-virtues/id1611589933?i=1000578015964",
         "checked": "2026-12-18"
       }
@@ -2617,9 +2583,8 @@
           "url": "https://player.fm/series/podcasts-from-f3-nation-2547997/f3-q-source-missionalityteam-q49"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Official series, but only found on a third-party directory. Needs: the SoundCloud or Apple Podcasts link.",
+        "basis": "Official series, but only found on a third-party directory. Needs: the SoundCloud or Apple Podcasts link. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://player.fm/series/podcasts-from-f3-nation-2547997/f3-q-source-missionalityteam-q49",
         "checked": "2026-12-18"
       }
@@ -2640,9 +2605,8 @@
           "url": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Listed by TuneIn as “LANGUAGE (F2) -- The Lexicon Of Virtuous Leadership”, but no episode link was found. Needs: the episode link.",
+        "basis": "Listed by TuneIn as “LANGUAGE (F2) -- The Lexicon Of Virtuous Leadership”, but no episode link was found. Needs: the episode link. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251",
         "checked": "2026-12-18"
       }
@@ -2663,9 +2627,8 @@
           "url": "https://soundcloud.com/f3nation/43-feet-candor-with-dredd-and-dark-helmet-episode-109"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://soundcloud.com/f3nation/43-feet-candor-with-dredd-and-dark-helmet-episode-109",
         "checked": "2026-12-18"
       }
@@ -2686,9 +2649,8 @@
           "url": "https://soundcloud.com/f3nation/43-feet-courage-and-turning-hardship-into-grace-episode-113"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://soundcloud.com/f3nation/43-feet-courage-and-turning-hardship-into-grace-episode-113",
         "checked": "2026-12-18"
       }
@@ -2709,9 +2671,8 @@
           "url": "https://soundcloud.com/f3nation/43-feet-helmet-and-dredd-on-equipping-episode-118"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint.",
+        "basis": "The title names a QPoint and the episode seems to continue the 2020 QPoint run, but no description was available. Listen to confirm it teaches the QPoint. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://soundcloud.com/f3nation/43-feet-helmet-and-dredd-on-equipping-episode-118",
         "checked": "2026-12-18"
       }
@@ -2732,9 +2693,8 @@
           "url": "https://podcastaddict.com/podcast/3155847"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "Episode 72 on Failure (Q4.5); only a directory listing was found. Needs: the SoundCloud or Apple link.",
+        "basis": "Episode 72 on Failure (Q4.5); only a directory listing was found. Needs: the SoundCloud or Apple link. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcastaddict.com/podcast/3155847",
         "checked": "2026-12-18"
       }
@@ -2855,82 +2815,6 @@
       }
     },
     {
-      "id": "narrated-introduction",
-      "title": "QSource : Introduction",
-      "qpoints": [],
-      "series": "qsource-narrated",
-      "creator": "qsource-narrated",
-      "format": "audio",
-      "date": "2025-01-02",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3hSQhLfKJeQ"
-        },
-        {
-          "platform": "spotify",
-          "url": "https://open.spotify.com/episode/0cs0jhCPZzYdTFOpaoytaA"
-        },
-        {
-          "platform": "apple",
-          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
-        }
-      ],
-      "general": true,
-      "status": "review",
-      "editorial": {
-        "basis": "A 51-episode narration of the whole manual (“QSource The F3 Manual of Virtuous Leadership”, read by Koala; Apple credits F3 Northlake, others F3 Nation). Confirm who publishes it and that it is authorised, then add its episodes.",
-        "evidence": "https://www.youtube.com/watch?v=3hSQhLfKJeQ",
-        "checked": "2026-12-18"
-      }
-    },
-    {
-      "id": "narrated-q1-7",
-      "title": "Get Right : Shield Lock (Q1.7)",
-      "qpoints": [
-        "shield-lock"
-      ],
-      "series": "qsource-narrated",
-      "creator": "qsource-narrated",
-      "format": "audio",
-      "date": "",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=FNkki0G4rZc"
-        }
-      ],
-      "status": "review",
-      "editorial": {
-        "basis": "A chapter of the narrated manual on YouTube; see “QSource : Introduction”.",
-        "evidence": "https://www.youtube.com/watch?v=FNkki0G4rZc",
-        "checked": "2026-12-18"
-      }
-    },
-    {
-      "id": "narrated-q4-3",
-      "title": "Leave Right : Apprenticeship (Q4.3)",
-      "qpoints": [
-        "apprenticeship"
-      ],
-      "series": "qsource-narrated",
-      "creator": "qsource-narrated",
-      "format": "audio",
-      "date": "",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1ijNs8Chdik"
-        }
-      ],
-      "status": "review",
-      "editorial": {
-        "basis": "A chapter of the narrated manual on YouTube; see “QSource : Introduction”.",
-        "evidence": "https://www.youtube.com/watch?v=1ijNs8Chdik",
-        "checked": "2026-12-18"
-      }
-    },
-    {
       "id": "guide-f3",
       "title": "F3 - Foundation: Group - F3 Q Source Discussion Guide",
       "qpoints": [
@@ -2999,28 +2883,6 @@
       }
     },
     {
-      "id": "virtuous-leadership-short",
-      "title": "Virtuous Leadership #f3nation #qsource #leadership",
-      "qpoints": [],
-      "series": "unsorted",
-      "creator": "unidentified",
-      "format": "video",
-      "date": "",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YG21ECW3AXc"
-        }
-      ],
-      "general": true,
-      "status": "review",
-      "editorial": {
-        "basis": "Hashtag-titled, probably a short promotional clip; channel and depth unknown. Likely exclude.",
-        "evidence": "https://www.youtube.com/watch?v=YG21ECW3AXc",
-        "checked": "2026-12-18"
-      }
-    },
-    {
       "id": "xennial-q1-7",
       "title": "F3 Q-Source: Asgard edition! 5/5/25! The Shield Lock",
       "qpoints": [
@@ -3040,9 +2902,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3067,9 +2928,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3094,9 +2954,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3121,9 +2980,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3148,9 +3006,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3175,9 +3032,8 @@
           "url": "https://open.spotify.com/show/4JlbThoQwFyYLsujKYdLCl"
         }
       ],
-      "status": "review",
       "editorial": {
-        "basis": "A personal podcast recording a QSource reading and discussion at the Asgard AO (Jacksonville). Full titles and episode links not seen; confirm the region and that it is substantive.",
+        "basis": "A QSource reading and discussion recorded at the Asgard AO; the full title and episode link are not known yet, so it links to the show. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
         "evidence": "https://podcasts.apple.com/us/podcast/the-xennial-aviator/id1732609447",
         "checked": "2026-12-18"
       }
@@ -3254,6 +3110,1535 @@
         "evidence": "https://podcasts.apple.com/us/podcast/podcasts-from-f3-nation/id1218921251",
         "checked": "2026-12-18"
       }
+    },
+    {
+      "id": "northlake-intro",
+      "title": "QSource : Introduction",
+      "qpoints": [],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "2025-01-02",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3hSQhLfKJeQ"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/0cs0jhCPZzYdTFOpaoytaA"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link seen in search results. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      },
+      "general": true
+    },
+    {
+      "id": "northlake-f1",
+      "title": "Foundation : Disruption (F1)",
+      "qpoints": [
+        "disruption"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-f2",
+      "title": "Foundation : Language (F2)",
+      "qpoints": [
+        "language"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-f3",
+      "title": "Foundation : Group (F3)",
+      "qpoints": [
+        "group"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-f4",
+      "title": "Foundation : LDP (F4)",
+      "qpoints": [
+        "ldp"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/4Ca4BWrm1npeb27EKWFo3Y"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link seen in search results. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-f5",
+      "title": "Foundation : Preparedness (F5)",
+      "qpoints": [
+        "preparedness"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1",
+      "title": "Get Right (Q1)",
+      "qpoints": [
+        "get-right"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-1",
+      "title": "Get Right : DRP (Q1.1)",
+      "qpoints": [
+        "drp"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-2",
+      "title": "Get Right : King (Q1.2)",
+      "qpoints": [
+        "king"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-3",
+      "title": "Get Right : Queen (Q1.3)",
+      "qpoints": [
+        "queen"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-4",
+      "title": "Get Right : Jester (Q1.4)",
+      "qpoints": [
+        "jester"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-5",
+      "title": "Get Right : M (Q1.5)",
+      "qpoints": [
+        "m"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-6",
+      "title": "Get Right : Shorties (Q1.6)",
+      "qpoints": [
+        "shorties"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-7",
+      "title": "Get Right : Shield Lock (Q1.7)",
+      "qpoints": [
+        "shield-lock"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FNkki0G4rZc"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link seen in search results. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-8",
+      "title": "Get Right : Whetstone (Q1.8)",
+      "qpoints": [
+        "whetstone"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-9",
+      "title": "Get Right : Mammon (Q1.9)",
+      "qpoints": [
+        "mammon"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-10",
+      "title": "Get Right : Prayer (Q1.10)",
+      "qpoints": [
+        "prayer"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/episode/7FS7i9YLwvT2BfLBS2LOLT"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link seen in search results. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-11",
+      "title": "Get Right : Study (Q1.11)",
+      "qpoints": [
+        "study"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q1-12",
+      "title": "Get Right : Meeting (Q1.12)",
+      "qpoints": [
+        "meeting"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2",
+      "title": "Live Right (Q2)",
+      "qpoints": [
+        "live-right"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-1",
+      "title": "Live Right : Impact (Q2.1)",
+      "qpoints": [
+        "impact"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-2",
+      "title": "Live Right : Influence (Q2.2)",
+      "qpoints": [
+        "influence"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-3",
+      "title": "Live Right : Missionality (Q2.3)",
+      "qpoints": [
+        "missionality"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-4",
+      "title": "Live Right : Positive Habit Transfer (Q2.4)",
+      "qpoints": [
+        "pht"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-5",
+      "title": "Live Right : Accountability (Q2.5)",
+      "qpoints": [
+        "accountability"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-6",
+      "title": "Live Right : Correction (Q2.6)",
+      "qpoints": [
+        "correction"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q2-7",
+      "title": "Live Right : Targeting (Q2.7)",
+      "qpoints": [
+        "targeting"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3",
+      "title": "Lead Right (Q3)",
+      "qpoints": [
+        "lead-right-q3"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-1",
+      "title": "Lead Right : Shared Leadership (Q3.1)",
+      "qpoints": [
+        "shared-leadership"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-2",
+      "title": "Lead Right : Mutual Competence (Q3.2)",
+      "qpoints": [
+        "mutual-competence"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-3",
+      "title": "Lead Right : Trust (Q3.3)",
+      "qpoints": [
+        "trust"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-4",
+      "title": "Lead Right : Vision (Q3.4)",
+      "qpoints": [
+        "vision"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-5",
+      "title": "Lead Right : Articulation (Q3.5)",
+      "qpoints": [
+        "articulation"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-6",
+      "title": "Lead Right : Persuasion (Q3.6)",
+      "qpoints": [
+        "persuasion"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-7",
+      "title": "Lead Right : Exhortation (Q3.7)",
+      "qpoints": [
+        "exhortation"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-8",
+      "title": "Lead Right : Candor (Q3.8)",
+      "qpoints": [
+        "candor"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-9",
+      "title": "Lead Right : Commitment (Q3.9)",
+      "qpoints": [
+        "commitment"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-10",
+      "title": "Lead Right : Consistency (Q3.10)",
+      "qpoints": [
+        "consistency"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-11",
+      "title": "Lead Right : Contentment (Q3.11)",
+      "qpoints": [
+        "contentment"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q3-12",
+      "title": "Lead Right : Courage (Q3.12)",
+      "qpoints": [
+        "courage"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4",
+      "title": "Leave Right (Q4)",
+      "qpoints": [
+        "leave-right"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-1",
+      "title": "Leave Right : Sua Sponte Leader (Q4.1)",
+      "qpoints": [
+        "sua"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-2",
+      "title": "Leave Right : Schooling (Q4.2)",
+      "qpoints": [
+        "schooling"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-3",
+      "title": "Leave Right : Apprenticeship (Q4.3)",
+      "qpoints": [
+        "apprenticeship"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1ijNs8Chdik"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link seen in search results. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-4",
+      "title": "Leave Right : Opportunity (Q4.4)",
+      "qpoints": [
+        "opp"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-5",
+      "title": "Leave Right : Failure (Q4.5)",
+      "qpoints": [
+        "failure"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-6",
+      "title": "Leave Right : Team Development (Q4.6)",
+      "qpoints": [
+        "team-development"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "2024-11-19",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-7",
+      "title": "Leave Right : Equipping (Q4.7)",
+      "qpoints": [
+        "equip"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "2024-11-28",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-8",
+      "title": "Leave Right : Team Accountability (Q4.8)",
+      "qpoints": [
+        "accountability-team"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "2024-12-02",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-9",
+      "title": "Leave Right : Team Missionality (Q4.9)",
+      "qpoints": [
+        "missionality-team"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "id": "northlake-q4-10",
+      "title": "Leave Right : Lizard Building (Q4.10)",
+      "qpoints": [
+        "lizard-building"
+      ],
+      "series": "qsource-narrated",
+      "creator": "f3-northlake",
+      "format": "audio",
+      "date": "2025-01-02",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLVZR0JgzzlXljNEPc2_nnTyV6DqBJIhjR"
+        },
+        {
+          "platform": "apple",
+          "url": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305"
+        },
+        {
+          "platform": "spotify",
+          "url": "https://open.spotify.com/show/02qumTQBXqEhrIyaobI4iN"
+        }
+      ],
+      "editorial": {
+        "basis": "Chapter of F3 Northlake’s narration of the manual (read by Koala; 51 episodes on YouTube, Apple Podcasts and Spotify, listed once each). Episode link not known yet: links to the playlist and show; title follows the series’ naming. Added on the editors’ instruction (2026-12-18) after reconciling the research.",
+        "evidence": "https://podcasts.apple.com/us/podcast/qsource-the-f3-manual-of-virtuous-leadership/id1725371305",
+        "checked": "2026-12-18"
+      }
     }
   ],
   "excluded": [
@@ -3281,6 +4666,11 @@
       "title": "Regional QSource study pages (F3 Lehigh Valley, Raleigh, The Fort, MECA, Puget Sound, Princeton)",
       "url": "https://f3-meca.com",
       "reason": "Text and study pages with no recordings of their own."
+    },
+    {
+      "title": "Virtuous Leadership #f3nation #qsource #leadership",
+      "url": "https://www.youtube.com/watch?v=YG21ECW3AXc",
+      "reason": "Hashtag-titled short clip with no identifiable source or teaching content."
     }
   ]
 }
