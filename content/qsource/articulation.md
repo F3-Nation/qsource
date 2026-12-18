@@ -6,7 +6,7 @@ section: "Lead Right"
 original_url: "https://f3nation.com/articulation"
 ---
 
-## Every person can Articulate, but most most people choose not to
+## Every person can Articulate, but most people choose not to
 
 An Articulated Purpose is a Visualized end-state that is substantively distinct from the Status Quo. Its accomplishment requires certain actions that, cumulatively, form a Movement along a pathway of Waypoints toward the end-state.
 
@@ -66,7 +66,7 @@ A Leader can’t Influence Movement to Advantage if he doesn’t clearly Articul
 
 #### Spur
 
--   Every person can Articulate, but most most people choose not to
+-   Every person can Articulate, but most people choose not to
 
 -   Articulation is a Skill that improves with Practice
 

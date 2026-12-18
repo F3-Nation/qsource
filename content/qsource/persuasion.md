@@ -72,7 +72,7 @@ My opponent realized that my witness would likely fight the accusation of perjur
 
 From that experience, I began to learn the power of small Movement. It takes less energy to initiate and builds Momentum, and it is Momentum over the long haul that achieves Advantage. It is far easier to initiate Movement toward Advantage than it is to obtain agreement with Advantage.
 
-As a result, I have learned not to expect another man to invest in my Vision until he has already begun Moving toward it. I see now (in retrospect) the sin of pride in my previous notion otherwise. That pride would lead me to frustration and anger with those who could not or would not fully acknowledge the Advantage that I (in my brilliance) had Visualized and painstakingly Articulated. Since my pride told me that I was right about everything, anyone who did not fully embrace my Vision had to be completely wrong, even (this is the self-defeating part) if they did agree with me enough to initiate some Movement. Now (again, in retrospect) I can see what a short step it is from from frustrated anger to tyrannical chicanery. Maybe there is just a little bit of Uncle Joe Stalin in me as well.
+As a result, I have learned not to expect another man to invest in my Vision until he has already begun Moving toward it. I see now (in retrospect) the sin of pride in my previous notion otherwise. That pride would lead me to frustration and anger with those who could not or would not fully acknowledge the Advantage that I (in my brilliance) had Visualized and painstakingly Articulated. Since my pride told me that I was right about everything, anyone who did not fully embrace my Vision had to be completely wrong, even (this is the self-defeating part) if they did agree with me enough to initiate some Movement. Now (again, in retrospect) I can see what a short step it is from frustrated anger to tyrannical chicanery. Maybe there is just a little bit of Uncle Joe Stalin in me as well.
 
 While tyrannical chicanery fails as a means of Influence, frustration and anger are not any more Effective, particularly where the Advantage may be in dispute but many are still willing to Move (a little bit) toward it for their own reasons.
 
@@ -106,7 +106,7 @@ One small step is all it takes.
 
 #### Socratic
 
--   Can you lie and and bully a man into doing what’s good for him?
+-   Can you lie and bully a man into doing what’s good for him?
 
 -   What is the biggest Obstacle to Movement?
 

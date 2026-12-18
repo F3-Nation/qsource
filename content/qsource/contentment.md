@@ -38,7 +38,7 @@ Moreover, it creates Groups incapable of developing the Virtuous Leaders they ne
 
 ## Preparedness trumps Control
 
-Some Truth: the rain of Adversity will fall upon the the good and bad alike. Because it invokes Hardship, the The Happiness-seeker sees the challenge of Adversity negatively, demanding to know how “bad things could happen to good people” (he, of course, assumes himself to be good). With Personal Comfort as his watchword, he will always seek to avoid Hardship and never learn to master his emotions.
+Some Truth: the rain of Adversity will fall upon the good and bad alike. Because it invokes Hardship, the Happiness-seeker sees the challenge of Adversity negatively, demanding to know how “bad things could happen to good people” (he, of course, assumes himself to be good). With Personal Comfort as his watchword, he will always seek to avoid Hardship and never learn to master his emotions.
 
 But the Joy-seeker is different. He sees challenge in a positive light, as an opportunity to become more Durable by suffering through and overcoming Hardship. He grows by overcoming challenges, Accelerating his Durability and becoming increasingly Content.
 

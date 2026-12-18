@@ -50,7 +50,7 @@ With this in mind, the HIM knows that he is either Accelerating or Decelerating 
 
 2.  The Culture is a Jester
 
-While the culture purports to embrace marriage it is actually a hinderance to Acceleration. It breathes truthy-sounding lies like my wife is my best friend, and we try every day to meet each other halfway, and we’re pregnant! Why does our culture resort to Oprah Bombs like these when it comes to marriage? Probably because it doesn’t believe that anything so difficult can possibly be so good. The HIM knows the inverse to be true. Virtue takes work–it is the un-Virtuous act that comes easily and “naturally”.
+While the culture purports to embrace marriage it is actually a hindrance to Acceleration. It breathes truthy-sounding lies like my wife is my best friend, and we try every day to meet each other halfway, and we’re pregnant! Why does our culture resort to Oprah Bombs like these when it comes to marriage? Probably because it doesn’t believe that anything so difficult can possibly be so good. The HIM knows the inverse to be true. Virtue takes work–it is the un-Virtuous act that comes easily and “naturally”.
 
 3.  There is no Fifty Yard Line
 

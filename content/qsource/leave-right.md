@@ -26,7 +26,7 @@ There are no shortcuts.
 
 ## A HIM seeks the solution to his Ultimate Life Problem
 
-A Problem is a Disadvantage that both can and must be remedied. If the Disadvantage cannot be remedied than it is not a Problem, it is a Condition to which the person or Group must learn to adapt. Likewise, if the Disadvantage (however vexing) is not something that must be remedied for full Effectiveness, than it is also not a Problem–it is a Deck Chair (rather than an Iceberg ), something that might be improved upon, but only after all the Problems have been solved.
+A Problem is a Disadvantage that both can and must be remedied. If the Disadvantage cannot be remedied than it is not a Problem, it is a Condition to which the person or Group must learn to adapt. Likewise, if the Disadvantage (however vexing) is not something that must be remedied for full Effectiveness, than it is also not a Problem–it is a Deck Chair (rather than an Iceberg), something that might be improved upon, but only after all the Problems have been solved.
 
 The HIM doesn’t waste his life flailing at Conditions that will never change no matter what he does. Nor does he fritter and waste his hours rearranging Deck Chairs while Icebergs loom ahead. That is the province of the Mascot whose objective is only to seem like a man who Influences Movement to Advantage rather than to actually be one. Instead, because he is a Virtuous Leader, the HIM focuses his time and energy on solving his ULP, that particular Problem that he was uniquely born to solve. He does this through the Effective accomplishment of his Mission.
 
@@ -82,7 +82,7 @@ If it were otherwise, I would be a Toxic in that my Mission was inconsistent or 
 
 ## Legacy is constructed through the HIM’s development of Virtuous Leaders
 
-Within the Virtuous Leader there is a strong integration of thought and action, what F3 calls the Leadership Foundation. It is the the Dynamic product of a HIM’s excellent Leadership Skills and the high degree of Leadership Virtue that he possesses. The Leadership Foundation is what the HIM relies upon to maintain Joy through Hardship and chart the proper path through the Obstacles that his Groups will periodically encounter.
+Within the Virtuous Leader there is a strong integration of thought and action, what F3 calls the Leadership Foundation. It is the Dynamic product of a HIM’s excellent Leadership Skills and the high degree of Leadership Virtue that he possesses. The Leadership Foundation is what the HIM relies upon to maintain Joy through Hardship and chart the proper path through the Obstacles that his Groups will periodically encounter.
 
 Every man is born with some innate Leadership ability, just as every man with functioning limbs has some innate athletic capability. But just as no man can reach his full athletic potential without training to develop it, neither can he can he realize his full potential as a Leader without a development process that builds his Leadership Foundation. Trying to Lead without one is like living in a house built upon shifting sand–neither will survive the heavy rains of Hardship that eventually afflict us all.
 

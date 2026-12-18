@@ -56,7 +56,7 @@ At 25 I thought I had learned all there was to know about Leadership. By 55, eve
 
 #### Socratic
 
--   Should a the theory of Leadership change over time and place?
+-   Should the theory of Leadership change over time and place?
 
 -   Can a natural born Leader be Effective without formal training?
 
